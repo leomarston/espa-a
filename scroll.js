@@ -102,7 +102,7 @@ async function recall(s,id,why){const w=W[id],st=ST.w[id]||{s:0};let ty=why;if(w
   if(ty==='mean'){const pool=new Set();const seen=(await Promise.all([...new Set([ST.day,w.day])].map(getDay))).flatMap(d=>d.blocks.filter(b=>d.n<ST.day||b===D.blocks[(D.by['w:'+id]||{b:7}).b]||b===D.blocks[0]).flatMap(b=>[...b.words.flatMap(x=>x.lines),...(b.ep?b.ep.lines:[])]));for(const x of shuf(seen))if(x.en!==l.en&&Math.abs(x.en.length-l.en.length)<12&&pool.size<2)pool.add(x.en);if(pool.size<2)ty='hear';else s.op=shuf([l.en,...pool])}
   if(ty==='pics'){const o=alike(id,3,x=>x.pic&&x.pic!==w.pic);if(o.length<3)ty='hear';else s.op=shuf([w,...o])}
   if(ty==='hear'){s.gap=l.i.findIndex(x=>x&&x.split('+').includes(id));if(s.gap<0)s.gap=toks.length-1;const right=low(toks[s.gap]),o=new Map();for(const x of shuf(alike(id,14))){const y=low(x.show.split(' ').pop());if(y!==right&&y.length>1&&!o.has(y)&&!l.t.toLowerCase().includes(y))o.set(y,1);if(o.size===2)break}s.right=right;s.op=shuf([right,...o.keys()])}
-  s.kind=ty;const single=ty==='say'&&(w.pic&&rnd(3)>0);
+  s.kind=ty;if(ty==='hear'||ty==='build')s.el.classList.add('gapq');const single=ty==='say'&&(w.pic&&rnd(3)>0);
   if(ty==='pics'||single){const c=(await getDay(w.day)).by['w:'+id];s.src=c;s.f=c.a;s.seg=[c.say[1]-.05,c.say[1]+c.say[2]+.15];s.single=true;if(ty==='pics')s.o={pic:null}}else s.seg=[Math.max(0,l.s-.25),l.e+.25];
   s.pn=rnd(5);if(s.single)s.o={pic:w.pic,picT:3,n:s.pn};s.t=s.seg[0];
   if(ty==='pics'){s.o={pic:w.pic,picT:0,n:s.pn};s.cover=true}
