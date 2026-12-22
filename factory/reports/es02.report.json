@@ -1,0 +1,20 @@
+[
+ {
+  "at": "w10/word",
+  "want": "te.",
+  "heard": "The",
+  "err": 0.5
+ },
+ {
+  "at": "w17/word",
+  "want": "a.",
+  "heard": "Uh.",
+  "err": 2.0
+ },
+ {
+  "at": "w34/2",
+  "want": "¿Más?",
+  "heard": "Must",
+  "err": 0.67
+ }
+]

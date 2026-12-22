@@ -58,7 +58,7 @@ const fsize=t=>{const n=plain(t).length;return n<16?36:n<28?31:n<44?27:n<64?23:2
 const colorOf=a=>(P.cast[a]||{}).c||'#8299B8',nameOf=a=>(P.cast[a]||{}).n||'';
 /* caption for a line; mode: '' normal, 'hide' no text yet */
 function setCap(s,l,o={}){const id=l?l.s+'|'+(o.gap??'')+(o.hide?'h':'')+(o.en===false?'n':''):'';if(s.capId===id)return;s.capId=id;const c=s.cap;if(!l){if(!o.keep)c.innerHTML='';return}
-  c.innerHTML=(nameOf(l.who)?`<div class="who" style="--wc:${colorOf(l.who)}">${esc(nameOf(l.who))}</div>`:'')+(o.hide?`<div class="t">${ic('ear')}</div>`:`<div class="t" lang="${P.lang}" style="--fs:${fsize(l.t)}px">${spans(l,o.key,o.gap)}</div>`+(ST.set.tr&&o.gap==null?`<div class="tr">${esc(latin(l.t))}</div>`:''))+`<div class="en${ST.set.en&&o.en!==false||o.en===true?'':' off'}">${esc(l.en)}</div>`+(o.after||'');s.ws=[...c.querySelectorAll('.w')];s.line=l}
+  c.innerHTML=(nameOf(l.who)?`<div class="who" style="--wc:${l.anon?'#C9CDD6':colorOf(l.who)}">${l.anon?'?':esc(nameOf(l.who))}</div>`:'')+(o.hide?`<div class="t">${ic('ear')}</div>`:`<div class="t" lang="${P.lang}" style="--fs:${fsize(l.t)}px">${spans(l,o.key,o.gap)}</div>`+(ST.set.tr&&o.gap==null?`<div class="tr">${esc(latin(l.t))}</div>`:''))+`<div class="en${ST.set.en&&o.en!==false||o.en===true?'':' off'}">${esc(l.en)}</div>`+(o.after||'');s.ws=[...c.querySelectorAll('.w')];s.line=l}
 function karaoke(s,t){const l=s.line;if(!l||!s.ws)return;for(let i=0;i<s.ws.length;i++){const w=l.w[i];if(!w)continue;const st=t>=w[2]+.05?2:t>=w[1]-.03?1:0;if(s.ws[i]._k!==st){s.ws[i]._k=st;s.ws[i].classList.toggle('now',st===1);s.ws[i].classList.toggle('said',st===2)}}}
 
 /* ---------- sections ---------- */

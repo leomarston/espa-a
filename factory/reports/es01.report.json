@@ -1,20 +1,80 @@
 [
  {
-  "at": "w05/more3",
-  "want": "Que sí.",
-  "heard": "Cassie.",
-  "err": 0.8
+  "at": "w02/2",
+  "want": "Sí. Sí, sí, sí.",
+  "heard": "See, see, si.",
+  "err": 0.62
  },
  {
-  "at": "w08/1",
-  "want": "¿Yo?",
-  "heard": "Jo?",
+  "at": "w03/3",
+  "want": "Uf. Sí.",
+  "heard": "Uffsi.",
+  "err": 0.25
+ },
+ {
+  "at": "w08/word",
+  "want": "mi.",
+  "heard": "Me.",
   "err": 0.5
  },
  {
-  "at": "w10/word",
-  "want": "muy.",
-  "heard": "Mui.",
-  "err": 0.33
+  "at": "e2/6",
+  "want": "Uy.",
+  "heard": "Oi.",
+  "err": 1.0
+ },
+ {
+  "at": "w13/2",
+  "want": "Mm. Este.",
+  "heard": "Mim este.",
+  "err": 0.17
+ },
+ {
+  "at": "w14/word",
+  "want": "y.",
+  "heard": "Yeah.",
+  "err": 3.0
+ },
+ {
+  "at": "e3/4",
+  "want": "Mi casa.",
+  "heard": "My casa.",
+  "err": 0.17
+ },
+ {
+  "at": "w19/word",
+  "want": "en.",
+  "heard": "In",
+  "err": 0.5
+ },
+ {
+  "at": "w31/2",
+  "want": "Hay, hay.",
+  "heard": "Aye aye.",
+  "err": 0.5
+ },
+ {
+  "at": "w31/word",
+  "want": "hay.",
+  "heard": "Aye.",
+  "err": 0.67
+ },
+ {
+  "at": "w32/1",
+  "want": "Inés. Cama.",
+  "heard": "Inez Kama.",
+  "err": 0.25
+ },
+ {
+  "at": "w39/word",
+  "want": "ese.",
+  "heard": "S.",
+  "err": 0.67
+ },
+ {
+  "at": "e8/7",
+  "want": "Sí hay.",
+  "heard": "CI",
+  "err": 0.8
  }
 ]

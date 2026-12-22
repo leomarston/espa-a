@@ -1,0 +1,38 @@
+[
+ {
+  "at": "w01/word",
+  "want": "hoy.",
+  "heard": "Oi.",
+  "err": 0.67
+ },
+ {
+  "at": "w03/2",
+  "want": "Hoy sí.",
+  "heard": "Oy see.",
+  "err": 0.6
+ },
+ {
+  "at": "w26/word",
+  "want": "se.",
+  "heard": "Say.",
+  "err": 1.0
+ },
+ {
+  "at": "w30/word",
+  "want": "o.",
+  "heard": "Oh.",
+  "err": 1.0
+ },
+ {
+  "at": "w38/2",
+  "want": "Hoy no.",
+  "heard": "Oy no.",
+  "err": 0.2
+ },
+ {
+  "at": "e8/1",
+  "want": "Hay luz.",
+  "heard": "Ey Lose.",
+  "err": 0.83
+ }
+]
