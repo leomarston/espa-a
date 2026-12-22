@@ -1,6 +1,7 @@
 /* Learn a language by scrolling cartoons. No accounts, no server: progress lives on this phone.
    PACK (course/pack.js) = everything about the language; course/dNN.json = one day; engine/ draws. */
 (()=>{'use strict';
+if(window.PACK.lang==='ru'&&/^#\/./.test(location.hash)){location.replace('lenta.html'+location.hash);return}
 const P=window.PACK,$=(s,r=document)=>r.querySelector(s),el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const wait=ms=>new Promise(r=>setTimeout(r,ms)),rnd=n=>Math.floor(Math.random()*n),shuf=a=>{a=a.slice();for(let i=a.length;i>1;){const j=rnd(i--);[a[i],a[j]]=[a[j],a[i]]}return a};

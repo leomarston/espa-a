@@ -1,0 +1,14 @@
+[
+ {
+  "at": "w05/word",
+  "want": "ya.",
+  "heard": "Yeah.",
+  "err": 1.0
+ },
+ {
+  "at": "w13/1",
+  "want": "El pan, dos euros.",
+  "heard": "El pan 2 euros.",
+  "err": 0.23
+ }
+]
