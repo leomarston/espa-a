@@ -1,0 +1,3751 @@
+{
+ "n": 12,
+ "blocks": [
+  {
+   "words": [
+    {
+     "id": "teléfono",
+     "clip": {
+      "set": "market",
+      "time": "day",
+      "cast": {
+       "dima": "L",
+       "prodavets": "R"
+      },
+      "props": [
+       "table@C",
+       "tel=oldphone@C on:table"
+      ],
+      "say": [
+       {
+        "who": "dima",
+        "t": "¡Genial! ¿Qué es?",
+        "en": "Awesome! What is it?",
+        "do": [
+         "look dima tel",
+         "mood dima surprised",
+         "gest dima point"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Un teléfono, hijo.",
+        "en": "A telephone, son.",
+        "do": [
+         "mood prodavets neutral",
+         "look prodavets dima",
+         "sfx ring"
+        ],
+        "after": [
+         "mood dima confused"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Me das tu número de teléfono?",
+       "Can I have your phone number?"
+      ],
+      [
+       "Está hablando por teléfono.",
+       "She's on the phone."
+      ],
+      [
+       "El teléfono ha dejado de funcionar.",
+       "The phone's stopped working."
+      ]
+     ]
+    },
+    {
+     "id": "sonar",
+     "clip": {
+      "set": "cinema",
+      "time": "night",
+      "cast": {
+       "mateo": "L",
+       "carmen": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "Señora, le está sonando el móvil.",
+        "en": "Ma'am, your phone's ringing.",
+        "do": [
+         "sfx ring",
+         "hold carmen phone",
+         "mood mateo confused",
+         "look mateo carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Ya. Déjalo sonar.",
+        "en": "I know. Let it ring.",
+        "do": [
+         "sfx ring",
+         "mood carmen smug",
+         "look carmen cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Eso que suena es tu móvil?",
+       "Is that your phone ringing?"
+      ],
+      [
+       "Esa cara me suena de algo.",
+       "That face rings a bell."
+      ],
+      [
+       "El teléfono sonó, pero nadie contestó.",
+       "The phone rang, but nobody picked up."
+      ]
+     ]
+    },
+    {
+     "id": "contestar",
+     "clip": {
+      "set": "busstopset",
+      "time": "day",
+      "cast": {
+       "lucia": "L",
+       "mateo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "Mi madre. Cuatro veces.",
+        "en": "My mother. Four times.",
+        "do": [
+         "hold lucia phonemsg",
+         "mood lucia sleepy",
+         "look lucia down"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "Pues contéstale.",
+        "en": "So answer her.",
+        "do": [
+         "mood mateo neutral",
+         "gest mateo shrug"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Contesta tú.",
+        "en": "You answer her.",
+        "do": [
+         "hold lucia none",
+         "hold mateo phonemsg",
+         "mood lucia smug",
+         "sfx whoosh"
+        ],
+        "after": [
+         "mood mateo scared"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Por qué no contestas?",
+       "Why aren't you answering?"
+      ],
+      [
+       "He llamado tres veces y no contesta nadie.",
+       "I've called three times and nobody answers."
+      ],
+      [
+       "Nadie ha contestado a mi mensaje.",
+       "Nobody has answered my message."
+      ]
+     ]
+    },
+    {
+     "id": "interesante",
+     "clip": {
+      "set": "stairwell",
+      "time": "day",
+      "cast": {
+       "carmen": "L",
+       "ines": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "carmen",
+        "t": "Ayer no salí de casa.",
+        "en": "I didn't leave the house yesterday.",
+        "do": [
+         "mood carmen smug",
+         "gest carmen chest",
+         "look carmen ines"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Qué interesante. Yo la vi en el mercado.",
+        "en": "How interesting. I saw you at the market.",
+        "do": [
+         "hold ines notebook",
+         "mood ines thinking",
+         "look ines carmen",
+         "cam ines mid"
+        ],
+        "after": [
+         "cam wide",
+         "mood carmen angry"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "He tenido una vida muy interesante.",
+       "I've had a very interesting life."
+      ],
+      [
+       "Este libro no es nada interesante.",
+       "This book isn't interesting at all."
+      ],
+      [
+       "Lo interesante viene ahora.",
+       "Now comes the interesting part."
+      ]
+     ]
+    },
+    {
+     "id": "ofrecer",
+     "clip": {
+      "set": "kitchen",
+      "time": "evening",
+      "cast": {
+       "prodavets": "L",
+       "lucia": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "¿Y no me ofreces nada?",
+        "en": "Aren't you going to offer me anything?",
+        "do": [
+         "mood prodavets sad",
+         "gest prodavets hips"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Te ofrezco agua.",
+        "en": "I can offer you water.",
+        "do": [
+         "hold lucia glass",
+         "mood lucia neutral"
+        ],
+        "after": [
+         "mood prodavets angry"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Me ofrecieron un trabajo en el hospital.",
+       "They offered me a job at the hospital."
+      ],
+      [
+       "¿Le puedo ofrecer algo?",
+       "Can I offer you anything?"
+      ],
+      [
+       "Nadie se ofreció a ayudar.",
+       "Nobody offered to help."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Suena el teléfono",
+     "en": "The phone rings"
+    },
+    "set": "livingroom",
+    "time": "morning",
+    "cast": {
+     "boris": "L",
+     "lucia": "C",
+     "mateo": "R"
+    },
+    "props": [],
+    "say": [
+     {
+      "do": [
+       "hold lucia phone",
+       "look lucia down",
+       "mood lucia smug",
+       "sfx ring"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "boris",
+      "t": "Suena el teléfono.",
+      "en": "The phone's ringing.",
+      "do": [
+       "look boris lucia",
+       "mood boris sleepy",
+       "cam boris mid"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "Lucía, que te suena el teléfono.",
+      "en": "Lucía, your phone's ringing.",
+      "do": [
+       "sfx ring",
+       "look mateo lucia",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Ya lo oigo. Es Hugo.",
+      "en": "I can hear it. It's Hugo.",
+      "do": [
+       "mood lucia smug"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "¿Y no contestas?",
+      "en": "Aren't you going to answer?",
+      "do": [
+       "mood mateo confused"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Si contesto ahora, piensa que no tengo nada que hacer.",
+      "en": "If I answer now, he'll think I've got nothing to do.",
+      "do": [
+       "look lucia mateo",
+       "cam lucia close"
+      ]
+     },
+     {
+      "do": [
+       "sfx ring",
+       "look boris mateo",
+       "look mateo cam",
+       "mood mateo thinking",
+       "cam wide"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "mateo",
+      "t": "Oficina de la señora Lucía, buenos días.",
+      "en": "Ms Lucía's office, good morning.",
+      "do": [
+       "sfx whoosh",
+       "hold lucia none",
+       "hold mateo phone",
+       "mood mateo smug",
+       "mood lucia scared",
+       "look lucia mateo",
+       "fx exclaim lucia"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "No, ahora no puede. Está en una reunión.",
+      "en": "No, she can't right now. She's in a meeting.",
+      "do": [
+       "look mateo cam",
+       "cam mateo mid"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "Señora, le ofrecen un trabajo muy interesante.",
+      "en": "Ma'am, they're offering you a very interesting job.",
+      "do": [
+       "look mateo lucia",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Dile que tengo que pensarlo.",
+      "en": "Tell him I have to think about it.",
+      "do": [
+       "mood lucia thinking",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "Dice que cuánto.",
+      "en": "She says how much.",
+      "do": [
+       "look mateo cam",
+       "mood mateo neutral",
+       "cam mateo close"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "mood lucia angry",
+       "jump lucia",
+       "sfx crash",
+       "hold mateo none",
+       "fall mateo",
+       "fx stars mateo",
+       "hold lucia phone",
+       "look boris mateo"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "lucia",
+      "t": "¿Hugo? Perdón, es que es nuevo.",
+      "en": "Hugo? Sorry, he's new.",
+      "do": [
+       "mood lucia happy",
+       "look lucia cam",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "A mí nunca me contesta nadie.",
+      "en": "Nobody ever answers me.",
+      "do": [
+       "mood boris sad",
+       "look boris cam",
+       "cam boris close"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Por qué no contesta Lucía?",
+     "en": "Why doesn't Lucía answer?",
+     "a": [
+      "Quiere parecer importante",
+      "She wants to look important"
+     ],
+     "no": [
+      [
+       "Está en una reunión",
+       "She's in a meeting"
+      ],
+      [
+       "No oye el teléfono",
+       "She can't hear the phone"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "prestar",
+     "clip": {
+      "set": "beach",
+      "time": "day",
+      "cast": {
+       "ines": "L",
+       "paco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "ines",
+        "t": "Te presto un euro. Mañana me das dos.",
+        "en": "I'll lend you a euro. Tomorrow you give me two.",
+        "do": [
+         "hold ines onecoin",
+         "mood ines neutral",
+         "look ines paco"
+        ]
+       },
+       {
+        "who": "paco",
+        "t": "Vale. Gracias, hija.",
+        "en": "OK. Thanks, love.",
+        "do": [
+         "hold ines none",
+         "hold paco onecoin",
+         "mood paco happy",
+         "sfx coin"
+        ],
+        "after": [
+         "look ines cam",
+         "mood ines smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Me prestas tu móvil un momento?",
+       "Can I borrow your phone for a second?"
+      ],
+      [
+       "Ya no le presto nada a nadie.",
+       "I don't lend anyone anything any more."
+      ],
+      [
+       "Le presté dinero a mi hermano y desapareció.",
+       "I lent my brother money and he disappeared."
+      ]
+     ]
+    },
+    {
+     "id": "elegir",
+     "clip": {
+      "set": "restaurant",
+      "time": "evening",
+      "cast": {
+       "prodavets": "L",
+       "carmen": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "¿Ha elegido ya?",
+        "en": "Have you chosen yet?",
+        "do": [
+         "hold carmen menu",
+         "look carmen down",
+         "mood carmen thinking",
+         "mood prodavets sleepy"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Elige tú. Si no me gusta, no pago.",
+        "en": "You choose. If I don't like it, I'm not paying.",
+        "do": [
+         "hold carmen none",
+         "mood carmen smug",
+         "look carmen prodavets"
+        ],
+        "after": [
+         "mood prodavets angry"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Yo no elegí a mis vecinos.",
+       "I didn't choose my neighbours."
+      ],
+      [
+       "Elige una carta sin mirar.",
+       "Pick a card without looking."
+      ],
+      [
+       "Ella eligió el vestido más caro.",
+       "She chose the most expensive dress."
+      ]
+     ]
+    },
+    {
+     "id": "estilo",
+     "clip": {
+      "set": "street",
+      "time": "morning",
+      "cast": {
+       "dima": "L",
+       "mateo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "dima",
+        "t": "¡Qué estilo, amigo!",
+        "en": "Love the style, my friend!",
+        "do": [
+         "mood dima love",
+         "gest dima point",
+         "hold mateo dress",
+         "mood mateo sleepy"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "Es que no había luz en casa.",
+        "en": "The lights were out at home.",
+        "do": [
+         "look mateo down",
+         "mood mateo confused"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Me encanta tu estilo.",
+       "I love your style."
+      ],
+      [
+       "No es mi estilo.",
+       "It's not my style."
+      ],
+      [
+       "Yo no dije nada por el estilo.",
+       "I said nothing of the sort."
+      ]
+     ]
+    },
+    {
+     "id": "negro",
+     "clip": {
+      "set": "kitchen",
+      "time": "evening",
+      "cast": {
+       "lucia": "L",
+       "mateo": "R"
+      },
+      "props": [
+       "table@C",
+       "quemado=color:black@C*0.8 on:table"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "¿Y eso negro qué es?",
+        "en": "What's that black thing?",
+        "do": [
+         "look lucia quemado",
+         "mood lucia confused",
+         "gest lucia point"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "La cena.",
+        "en": "Dinner.",
+        "do": [
+         "hold mateo fork",
+         "mood mateo smug",
+         "look mateo quemado"
+        ],
+        "after": [
+         "mood lucia scared"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Yo nunca voy de negro.",
+       "I never wear black."
+      ],
+      [
+       "¿De quién es ese gato negro?",
+       "Whose is that black cat?"
+      ],
+      [
+       "El negro te queda muy bien.",
+       "Black really suits you."
+      ]
+     ]
+    },
+    {
+     "id": "blanco",
+     "clip": {
+      "set": "forest",
+      "time": "day",
+      "cast": {
+       "ines": "L",
+       "paco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "ines",
+        "t": "¡Abuelo! ¡Está todo blanco!",
+        "en": "Grandpa! Everything's white!",
+        "do": [
+         "jump ines",
+         "mood ines happy",
+         "gest ines raise"
+        ]
+       },
+       {
+        "who": "paco",
+        "t": "¿Y quién lo ha limpiado?",
+        "en": "And who cleaned it?",
+        "do": [
+         "mood paco surprised",
+         "look paco up"
+        ],
+        "after": [
+         "look ines cam",
+         "mood ines neutral"
+        ]
+       }
+      ],
+      "weather": "snow"
+     },
+     "more": [
+      [
+       "¿Qué hay en esa caja blanca?",
+       "What's in that white box?"
+      ],
+      [
+       "¿Quién es el hombre del coche blanco?",
+       "Who's the man in the white car?"
+      ],
+      [
+       "Me preguntó y me quedé en blanco.",
+       "He asked me and my mind went blank."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Blanco o negro",
+     "en": "White or black"
+    },
+    "set": "bedroom",
+    "time": "evening",
+    "cast": {
+     "lucia": "L",
+     "carmen": "R"
+    },
+    "props": [],
+    "say": [
+     {
+      "who": "lucia",
+      "t": "¿Me presta algo para mañana? Es para un trabajo.",
+      "en": "Can you lend me something for tomorrow? It's for a job.",
+      "do": [
+       "mood lucia neutral",
+       "look lucia carmen"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "¿Blanco o negro?",
+      "en": "White or black?",
+      "do": [
+       "mood carmen smug",
+       "gest carmen hips"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Negro. Algo normal.",
+      "en": "Black. Something normal.",
+      "do": [
+       "mood lucia happy"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "Con el negro salí yo corriendo de un…",
+      "en": "I ran out of a… in the black one.",
+      "do": [
+       "gest carmen rest",
+       "mood carmen thinking",
+       "look carmen up",
+       "think carmen color:black,cinema",
+       "cam carmen mid"
+      ]
+     },
+     {
+      "do": [
+       "cam carmen close"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "lucia",
+      "t": "¿De un qué?",
+      "en": "Out of a what?",
+      "do": [
+       "mood lucia confused",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "Blanco. Mucho mejor.",
+      "en": "White. Much better.",
+      "do": [
+       "mood carmen neutral",
+       "look carmen lucia",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "Con el blanco estuve en París, y él…",
+      "en": "I wore the white one in Paris, and he…",
+      "do": [
+       "mood carmen love",
+       "look carmen up",
+       "think carmen color:white,tower",
+       "cam carmen mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Él? ¿Quién?",
+      "en": "He? Who?",
+      "do": [
+       "mood lucia love",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "Blanco, ni hablar.",
+      "en": "White's out of the question.",
+      "do": [
+       "mood carmen angry",
+       "look carmen lucia",
+       "cam carmen close"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "fx poof lucia",
+       "sfx whoosh",
+       "hold lucia captainhat",
+       "look lucia down",
+       "mood lucia scared",
+       "mood carmen love"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "lucia",
+      "t": "Carmen, que es una oficina.",
+      "en": "Carmen, it's an office.",
+      "do": [
+       "look lucia carmen",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "Es mi estilo. ¿No te gusta? Pues elige tú.",
+      "en": "It's my style. Don't you like it? Then you choose.",
+      "do": [
+       "gest carmen chest",
+       "mood carmen smug"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold lucia none",
+       "prop shoes@C drop",
+       "sfx crash",
+       "look lucia shoes",
+       "mood lucia confused",
+       "gest carmen rest"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "lucia",
+      "t": "Solo quedan unos zapatos.",
+      "en": "There's only a pair of shoes left.",
+      "do": [
+       "look lucia shoes",
+       "cam shoes mid"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "¿Ves? Qué bien eliges.",
+      "en": "See? You choose so well.",
+      "do": [
+       "mood carmen happy",
+       "look carmen lucia",
+       "cam carmen close"
+      ],
+      "after": [
+       "cam wide",
+       "unprop shoes",
+       "hold lucia shoes",
+       "look lucia cam"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Qué le presta Carmen a Lucía?",
+     "en": "What does Carmen lend Lucía?",
+     "a": [
+      "Unos zapatos",
+      "Some shoes"
+     ],
+     "no": [
+      [
+       "Un vestido blanco",
+       "A white dress"
+      ],
+      [
+       "Algo negro",
+       "Something black"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "puesto",
+     "clip": {
+      "set": "police",
+      "time": "day",
+      "cast": {
+       "ines": "L",
+       "boris": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "ines",
+        "t": "Ramón, tengo un puesto para ti.",
+        "en": "Ramón, I've got a job for you.",
+        "do": [
+         "hold ines policecap",
+         "mood ines neutral",
+         "look ines boris"
+        ]
+       },
+       {
+        "who": "boris",
+        "t": "¿Y se come bien?",
+        "en": "And is the food good?",
+        "do": [
+         "mood boris thinking",
+         "cam boris mid"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Ese puesto ya no está libre.",
+       "That job isn't free any more."
+      ],
+      [
+       "Me gusta mucho mi puesto.",
+       "I like my job a lot."
+      ],
+      [
+       "Mi abuela tenía un puesto en el mercado.",
+       "My grandmother had a stall in the market."
+      ]
+     ]
+    },
+    {
+     "id": "experiencia",
+     "clip": {
+      "set": "doctor",
+      "time": "day",
+      "cast": {
+       "dima": "L",
+       "prodavets": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "dima",
+        "t": "¿Tienes experiencia, amiga?",
+        "en": "Do you have any experience, my friend?",
+        "do": [
+         "mood dima scared",
+         "look dima prodavets",
+         "hold prodavets stethoscope"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Mucha. Con gatos.",
+        "en": "Lots. With cats.",
+        "do": [
+         "mood prodavets smug"
+        ],
+        "after": [
+         "fx sweat dima"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Busco trabajo, pero no tengo experiencia.",
+       "I'm looking for a job, but I have no experience."
+      ],
+      [
+       "Fue una experiencia muy extraña.",
+       "It was a very strange experience."
+      ],
+      [
+       "Él es joven, pero tiene experiencia.",
+       "He's young, but he has experience."
+      ]
+     ]
+    },
+    {
+     "id": "inglés",
+     "clip": {
+      "set": "airport",
+      "time": "day",
+      "cast": {
+       "prodavets": "L",
+       "carmen": "R"
+      },
+      "props": [
+       "table@C",
+       "word:HELLO@C*0.85 on:table"
+      ],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "Señora, ¿habla inglés?",
+        "en": "Ma'am, do you speak English?",
+        "do": [
+         "mood prodavets neutral"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Con las manos, muy bien.",
+        "en": "With my hands, very well.",
+        "do": [
+         "gest carmen raise",
+         "mood carmen smug",
+         "cam carmen mid"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Yo era muy mala en inglés.",
+       "I was very bad at English."
+      ],
+      [
+       "No tengo ni idea de inglés.",
+       "I don't know the first thing about English."
+      ],
+      [
+       "Leo el inglés, pero no lo hablo.",
+       "I can read English, but I don't speak it."
+      ]
+     ]
+    },
+    {
+     "id": "francés",
+     "clip": {
+      "set": "cafe",
+      "time": "morning",
+      "cast": {
+       "mateo": "L",
+       "prodavets": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "¿Esto es francés?",
+        "en": "Is this French?",
+        "do": [
+         "hold mateo croissant",
+         "mood mateo thinking",
+         "look mateo down"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Por cinco euros, sí.",
+        "en": "For five euros, yes.",
+        "do": [
+         "mood prodavets neutral",
+         "gest prodavets hips",
+         "look prodavets mateo"
+        ],
+        "after": [
+         "mood mateo surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Tú entiendes algo de francés?",
+       "Do you understand any French?"
+      ],
+      [
+       "Mi primer novio era francés.",
+       "My first boyfriend was French."
+      ],
+      [
+       "Ese profesor habla inglés y francés.",
+       "That teacher speaks English and French."
+      ]
+     ]
+    },
+    {
+     "id": "nivel",
+     "clip": {
+      "set": "classroom",
+      "time": "day",
+      "cast": {
+       "lucia": "L",
+       "ines": "R"
+      },
+      "props": [
+       "n1@C"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "Yo soy de nivel diez.",
+        "en": "I'm level ten.",
+        "do": [
+         "mood lucia smug",
+         "gest lucia chest"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Este es el uno.",
+        "en": "This is level one.",
+        "do": [
+         "mood ines neutral",
+         "look ines lucia"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Pues me quedo.",
+        "en": "Well, I'm staying.",
+        "do": [
+         "mood lucia sad",
+         "look lucia down",
+         "cam lucia mid"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Qué nivel de inglés tienes?",
+       "What's your level of English?"
+      ],
+      [
+       "Ese no es tu nivel, abuelo.",
+       "That's not your level, Grandpa."
+      ],
+      [
+       "A este equipo le falta nivel.",
+       "This team isn't at that level."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "¿Hablas inglés?",
+     "en": "Do you speak English?"
+    },
+    "set": "office",
+    "time": "day",
+    "cast": {
+     "lucia": "L",
+     "dima": "R"
+    },
+    "props": [],
+    "say": [
+     {
+      "who": "dima",
+      "t": "¡Siéntate, amiga!",
+      "en": "Have a seat, my friend!",
+      "do": [
+       "mood dima happy",
+       "gest dima point"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Dónde?",
+      "en": "Where?",
+      "do": [
+       "mood lucia confused",
+       "look lucia down"
+      ]
+     },
+     {
+      "do": [
+       "prop b1=ball@L*1.3 drop",
+       "prop b2=ball@R*1.3 drop",
+       "sfx boing",
+       "jump dima",
+       "jump lucia",
+       "mood lucia scared",
+       "cam wide"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "dima",
+      "t": "A ver. ¿Experiencia?",
+      "en": "Let's see. Experience?",
+      "do": [
+       "hold dima paper",
+       "mood dima happy"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Mucha. Casi toda.",
+      "en": "Lots. Nearly all of it.",
+      "do": [
+       "mood lucia smug"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¿Y tu último puesto?",
+      "en": "And your last job?",
+      "do": [
+       "look dima down"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "En una oficina. Tenía dos mesas.",
+      "en": "In an office. I had two desks.",
+      "do": [
+       "mood lucia smug",
+       "gest lucia raise",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¡Genial! ¿Inglés?",
+      "en": "Awesome! English?",
+      "do": [
+       "jump dima",
+       "sfx boing",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Buen nivel.",
+      "en": "Good level.",
+      "do": [
+       "look lucia up",
+       "mood lucia neutral",
+       "cam lucia close"
+      ]
+     },
+     {
+      "do": [
+       "hold dima none",
+       "hold lucia paper",
+       "sfx whoosh",
+       "look lucia down",
+       "mood lucia thinking",
+       "cam wide"
+      ],
+      "wait": 1.2
+     },
+     {
+      "do": [
+       "nod lucia",
+       "cam lucia mid"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "lucia",
+      "t": "Ja, ja. Qué bueno.",
+      "en": "Ha, ha. That's good.",
+      "do": [
+       "laugh lucia",
+       "mood lucia happy",
+       "cam lucia close"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "mood dima thinking",
+       "look dima lucia",
+       "hold lucia none",
+       "hold dima paper",
+       "spin dima",
+       "sfx whoosh"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "dima",
+      "t": "Espera, que el papel va así.",
+      "en": "Hang on, the page goes this way up.",
+      "do": [
+       "hold dima none",
+       "hold lucia paper",
+       "mood dima happy"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Ah. Así también está muy bien.",
+      "en": "Ah. It's very good this way too.",
+      "do": [
+       "look lucia down",
+       "mood lucia scared",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¿Y francés?",
+      "en": "And French?",
+      "do": [
+       "look dima lucia",
+       "cam dima mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Mejor que el inglés.",
+      "en": "Better than my English.",
+      "do": [
+       "mood lucia smug",
+       "look lucia cam",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¡Genial! El puesto es tuyo.",
+      "en": "Awesome! The job's yours.",
+      "do": [
+       "mood dima happy",
+       "gest dima clap",
+       "cam wide"
+      ],
+      "after": [
+       "fall lucia",
+       "sfx boing",
+       "mood lucia surprised"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Habla inglés Lucía?",
+     "en": "Does Lucía speak English?",
+     "a": [
+      "No, nada",
+      "No, not at all"
+     ],
+     "no": [
+      [
+       "Sí, muy bien",
+       "Yes, very well"
+      ],
+      [
+       "Mejor que Hugo",
+       "Better than Hugo"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "equipo",
+     "clip": {
+      "set": "park",
+      "time": "day",
+      "cast": {
+       "ines": "L",
+       "paco": "R"
+      },
+      "props": [
+       "ball@C*0.7"
+      ],
+      "say": [
+       {
+        "who": "ines",
+        "t": "Abuelo, estás en mi equipo.",
+        "en": "Grandpa, you're on my team.",
+        "do": [
+         "mood ines neutral",
+         "gest ines hips",
+         "look ines paco"
+        ]
+       },
+       {
+        "who": "paco",
+        "t": "¿Y quién más está?",
+        "en": "Who else is on it?",
+        "do": [
+         "mood paco happy"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Nadie más.",
+        "en": "Nobody else.",
+        "do": [
+         "look ines cam",
+         "cam ines mid"
+        ],
+        "after": [
+         "mood paco scared"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Quieres estar en mi equipo?",
+       "Do you want to be on my team?"
+      ],
+      [
+       "Somos un buen equipo.",
+       "We're a good team."
+      ],
+      [
+       "Nuestro equipo no gana nunca.",
+       "Our team never wins."
+      ]
+     ]
+    },
+    {
+     "id": "energía",
+     "clip": {
+      "set": "stairwell",
+      "time": "day",
+      "cast": {
+       "mateo": "L",
+       "carmen": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "¿De dónde saca usted tanta energía?",
+        "en": "Where do you get so much energy?",
+        "do": [
+         "fx sweat mateo",
+         "mood mateo sleepy",
+         "hold mateo suitcase",
+         "look mateo carmen",
+         "jump carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Del jamón. Del tuyo.",
+        "en": "From ham. Yours.",
+        "do": [
+         "mood carmen smug",
+         "hold mateo none",
+         "hold carmen jamon"
+        ],
+        "after": [
+         "mood mateo sad"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Hoy no tengo energía para nada.",
+       "I have no energy for anything today."
+      ],
+      [
+       "El café me da energía.",
+       "Coffee gives me energy."
+      ],
+      [
+       "Los niños están llenos de energía.",
+       "Kids are full of energy."
+      ]
+     ]
+    },
+    {
+     "id": "objetivo",
+     "clip": {
+      "set": "bartapas",
+      "time": "day",
+      "cast": {
+       "boris": "L",
+       "paco": "R"
+      },
+      "props": [
+       "table@C",
+       "jamon@C on:table"
+      ],
+      "say": [
+       {
+        "who": "boris",
+        "t": "Objetivo: el jamón.",
+        "en": "Target: the ham.",
+        "do": [
+         "look boris jamon",
+         "mood boris smug",
+         "cam boris mid"
+        ]
+       },
+       {
+        "who": "paco",
+        "t": "Manolo, que te estoy viendo.",
+        "en": "Manolo, I can see you.",
+        "do": [
+         "cam wide",
+         "mood paco angry",
+         "gest paco hips",
+         "look paco boris"
+        ],
+        "after": [
+         "look boris up"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Mi objetivo es no hacer nada.",
+       "My goal is to do nothing."
+      ],
+      [
+       "Ese no es el objetivo.",
+       "That's not the goal."
+      ],
+      [
+       "¿Cuál es el objetivo del proyecto?",
+       "What's the goal of the project?"
+      ]
+     ]
+    },
+    {
+     "id": "futuro",
+     "clip": {
+      "set": "plaza",
+      "time": "evening",
+      "cast": {
+       "prodavets": "L",
+       "lucia": "R"
+      },
+      "props": [
+       "table@C",
+       "globe@C on:table"
+      ],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "Veo tu futuro…",
+        "en": "I see your future…",
+        "do": [
+         "gest prodavets raise",
+         "mood prodavets thinking",
+         "look prodavets globe",
+         "fx sparkle globe"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "¿Y hay dinero?",
+        "en": "And is there money?",
+        "do": [
+         "mood lucia happy",
+         "look lucia prodavets"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Veinte euros menos.",
+        "en": "Minus twenty euros.",
+        "do": [
+         "gest prodavets rest",
+         "mood prodavets neutral",
+         "look prodavets lucia"
+        ],
+        "after": [
+         "mood lucia angry"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "El futuro no lo sabe nadie.",
+       "Nobody knows the future."
+      ],
+      [
+       "El futuro me da un poco de miedo.",
+       "The future scares me a bit."
+      ],
+      [
+       "¿Qué quieres hacer en el futuro?",
+       "What do you want to do in the future?"
+      ]
+     ]
+    },
+    {
+     "id": "éxito",
+     "clip": {
+      "set": "patio",
+      "time": "evening",
+      "cast": {
+       "ines": "L",
+       "boris": "C",
+       "lucia": "R"
+      },
+      "props": [
+       "chair@C"
+      ],
+      "say": [
+       {
+        "who": "ines",
+        "t": "Está todo lleno.",
+        "en": "It's a full house.",
+        "do": [
+         "hold ines box",
+         "mood ines smug",
+         "look ines cam"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "¡Qué éxito!",
+        "en": "What a success!",
+        "do": [
+         "mood lucia happy",
+         "gest lucia clap"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Hay una silla.",
+        "en": "There's one chair.",
+        "do": [
+         "mood ines neutral",
+         "look ines lucia"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "La cena fue un éxito.",
+       "Dinner was a success."
+      ],
+      [
+       "¿Cuál es el secreto de tu éxito?",
+       "What's the secret of your success?"
+      ],
+      [
+       "Este proyecto tuvo mucho éxito.",
+       "This project was a big success."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "El equipo",
+     "en": "The team"
+    },
+    "set": "office",
+    "time": "morning",
+    "cast": {
+     "lucia": "L",
+     "dima": "R",
+     "prodavets": "OFFR"
+    },
+    "props": [
+     "w1=word:ENERGÍA@C*0.75",
+     "w2=word:ÉXITO@C*0.75 on:w1",
+     "w3=word:FUTURO@C*0.75 on:w2"
+    ],
+    "say": [
+     {
+      "who": "dima",
+      "t": "¡Buenos días, equipo!",
+      "en": "Good morning, team!",
+      "do": [
+       "mood dima happy",
+       "gest dima wave"
+      ]
+     },
+     {
+      "do": [
+       "look lucia left",
+       "mood lucia confused",
+       "cam lucia mid"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "lucia",
+      "t": "¿Y el equipo dónde está?",
+      "en": "And where's the team?",
+      "do": [
+       "look lucia dima"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¡Somos nosotros! ¡Esas manos! ¡Energía!",
+      "en": "It's us! Hands up! Energy!",
+      "do": [
+       "jump dima",
+       "gest dima raise",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "gest lucia raise",
+       "gest dima raise",
+       "mood lucia scared",
+       "unprop w3",
+       "unprop w2",
+       "unprop w1",
+       "enter prodavets C walk",
+       "hold prodavets broom"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "prodavets",
+      "t": "¿Os están robando?",
+      "en": "Are you being robbed?",
+      "do": [
+       "mood prodavets neutral",
+       "look prodavets lucia",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¡Ven, amiga! Cada uno dice su objetivo de hoy.",
+      "en": "Come here, my friend! Everyone says their goal for today.",
+      "do": [
+       "gest dima rest",
+       "gest lucia rest",
+       "look dima prodavets"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Pilar, ¿tú también?",
+      "en": "Pilar, you too?",
+      "do": [
+       "mood lucia confused",
+       "look lucia prodavets"
+      ]
+     },
+     {
+      "who": "prodavets",
+      "t": "Yo ya estaba.",
+      "en": "I was here already.",
+      "do": [
+       "look prodavets lucia",
+       "gest prodavets shrug",
+       "cam prodavets mid"
+      ]
+     },
+     {
+      "who": "prodavets",
+      "t": "Mi objetivo es acabar a las diez.",
+      "en": "My goal is to finish at ten.",
+      "do": [
+       "look prodavets dima",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¡Eso es tener éxito! ¿Y el tuyo, Lucía?",
+      "en": "That's what I call success! And yours, Lucía?",
+      "do": [
+       "gest dima clap",
+       "mood dima love"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Una silla.",
+      "en": "A chair.",
+      "do": [
+       "mood lucia neutral",
+       "look lucia dima",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "En el futuro no hay sillas, amiga.",
+      "en": "There are no chairs in the future, my friend.",
+      "do": [
+       "mood dima happy",
+       "gest dima rest",
+       "cam dima mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Y dónde se sienta la gente?",
+      "en": "So where do people sit?",
+      "do": [
+       "mood lucia angry",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "do": [
+       "look dima up",
+       "mood dima thinking",
+       "look prodavets dima",
+       "look lucia dima",
+       "cam wide"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "prodavets",
+      "t": "Las diez. Ya he tenido éxito.",
+      "en": "Ten o'clock. I'm a success.",
+      "do": [
+       "mood prodavets smug",
+       "look prodavets cam",
+       "cam prodavets close"
+      ],
+      "after": [
+       "cam wide",
+       "exit prodavets right",
+       "look lucia prodavets"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Qué quiere Lucía?",
+     "en": "What does Lucía want?",
+     "a": [
+      "Una silla",
+      "A chair"
+     ],
+     "no": [
+      [
+       "Más energía",
+       "More energy"
+      ],
+      [
+       "Un equipo nuevo",
+       "A new team"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "máquina",
+     "clip": {
+      "set": "station",
+      "time": "day",
+      "cast": {
+       "lucia": "L",
+       "prodavets": "R"
+      },
+      "props": [
+       "machine@C*1.4"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "Esta máquina se ha comido mis diez euros.",
+        "en": "This machine has eaten my ten euros.",
+        "do": [
+         "mood lucia angry",
+         "gest lucia point",
+         "look lucia machine"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Ya. Come mucho.",
+        "en": "I know. It eats a lot.",
+        "do": [
+         "mood prodavets neutral",
+         "gest prodavets shrug",
+         "look prodavets machine"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Qué hace esta máquina?",
+       "What does this machine do?"
+      ],
+      [
+       "Esa máquina es más vieja que yo.",
+       "That machine is older than me."
+      ],
+      [
+       "Estoy trabajando a toda máquina.",
+       "I'm working flat out."
+      ]
+     ]
+    },
+    {
+     "id": "sistema",
+     "clip": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": {
+       "lucia": "L",
+       "mateo": "R"
+      },
+      "props": [
+       "m1=clothespile@CL*0.8",
+       "m2=clothespile@C*0.9",
+       "m3=clothespile@CR*0.8"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "¿Y esto?",
+        "en": "What's this?",
+        "do": [
+         "mood lucia angry",
+         "gest lucia hips",
+         "look lucia m2"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "Es un sistema. Sucio, limpio y casi limpio.",
+        "en": "It's a system. Dirty, clean and nearly clean.",
+        "do": [
+         "mood mateo smug",
+         "gest mateo point",
+         "look mateo m2"
+        ],
+        "after": [
+         "look lucia cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Aquí no hay ningún sistema.",
+       "There's no system here."
+      ],
+      [
+       "Yo tengo mi sistema.",
+       "I have my system."
+      ],
+      [
+       "El sistema funcionaba bien hasta ayer.",
+       "The system worked fine until yesterday."
+      ]
+     ]
+    },
+    {
+     "id": "funcionar",
+     "clip": {
+      "set": "livingroom",
+      "time": "evening",
+      "cast": {
+       "lucia": "L",
+       "carmen": "R"
+      },
+      "props": [
+       "table@C",
+       "radio@C on:table"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "Carmen, esto no funciona.",
+        "en": "Carmen, this doesn't work.",
+        "do": [
+         "look lucia radio",
+         "gest lucia point",
+         "sfx click",
+         "mood lucia angry"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "No. Pero es muy bonito.",
+        "en": "No. But it's very pretty.",
+        "do": [
+         "mood carmen smug",
+         "look carmen radio"
+        ],
+        "after": [
+         "look lucia cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Cómo funciona esto?",
+       "How does this work?"
+      ],
+      [
+       "Antes de llegar tú, todo funcionaba.",
+       "Before you came, everything worked."
+      ],
+      [
+       "El teléfono dejó de funcionar.",
+       "The phone stopped working."
+      ]
+     ]
+    },
+    {
+     "id": "internet",
+     "clip": {
+      "set": "forest",
+      "time": "day",
+      "cast": {
+       "mateo": "L",
+       "lucia": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "¿Aquí no hay internet?",
+        "en": "Is there no internet here?",
+        "do": [
+         "hold mateo phone",
+         "look mateo up",
+         "mood mateo scared"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Hay árboles, Mateo.",
+        "en": "There are trees, Mateo.",
+        "do": [
+         "mood lucia sleepy",
+         "gest lucia hips",
+         "look lucia mateo"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "En internet dicen otra cosa.",
+       "On the internet they say something else."
+      ],
+      [
+       "Lo compré por internet.",
+       "I bought it online."
+      ],
+      [
+       "No todo lo de internet es verdad.",
+       "Not everything on the internet is true."
+      ]
+     ]
+    },
+    {
+     "id": "mensaje",
+     "clip": {
+      "set": "train_inside",
+      "time": "day",
+      "cast": {
+       "mateo": "L",
+       "lucia": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "Tengo un mensaje. Es tuyo.",
+        "en": "I've got a message. It's from you.",
+        "do": [
+         "sfx ding",
+         "hold mateo phonemsg",
+         "mood mateo surprised",
+         "look mateo down"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Léelo.",
+        "en": "Read it.",
+        "do": [
+         "mood lucia sleepy",
+         "look lucia cam"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "«Cállate».",
+        "en": "\"Shut up.\"",
+        "do": [
+         "look mateo down",
+         "mood mateo sad",
+         "cam mateo mid"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Te llegó mi mensaje?",
+       "Did you get my message?"
+      ],
+      [
+       "Te dejé dos mensajes.",
+       "I left you two messages."
+      ],
+      [
+       "¿Hay algún mensaje para mí?",
+       "Is there any message for me?"
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "La máquina",
+     "en": "The machine"
+    },
+    "set": "office",
+    "time": "day",
+    "cast": {
+     "lucia": "L",
+     "dima": "OFFR",
+     "prodavets": "OFFR"
+    },
+    "props": [
+     "machine@C*1.6"
+    ],
+    "say": [
+     {
+      "who": "dima",
+      "t": "¡Hola, equipo!",
+      "en": "Hi, team!",
+      "do": [
+       "sfx ding",
+       "hold lucia phonemsg",
+       "look lucia down",
+       "mood lucia sleepy"
+      ],
+      "off": true
+     },
+     {
+      "who": "lucia",
+      "t": "Diez mensajes. Y acabo de llegar.",
+      "en": "Ten messages. And I've only just got here.",
+      "do": [
+       "look lucia cam",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "No hay internet, pero los mensajes llegan.",
+      "en": "There's no internet, but the messages get through.",
+      "do": [
+       "sfx ding",
+       "look lucia down",
+       "mood lucia angry",
+       "cam lucia close"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold lucia paper",
+       "look lucia machine",
+       "mood lucia thinking",
+       "sfx click",
+       "shake lucia"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "lucia",
+      "t": "Vamos, máquina. Una página. Solo una.",
+      "en": "Come on, machine. One page. Just one.",
+      "do": [
+       "sfx buzz",
+       "mood lucia angry",
+       "look lucia machine"
+      ]
+     },
+     {
+      "who": "prodavets",
+      "t": "¿Qué te ha hecho?",
+      "en": "What did it do to you?",
+      "do": [
+       "enter prodavets R walk",
+       "hold prodavets broom",
+       "mood prodavets neutral",
+       "look prodavets lucia"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "No funciona. Le doy el papel y me pregunta cosas.",
+      "en": "It doesn't work. I give it the paper and it asks me things.",
+      "do": [
+       "mood lucia angry",
+       "gest lucia shrug",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "prodavets",
+      "t": "¿Qué cosas?",
+      "en": "What things?",
+      "do": [
+       "cam prodavets close"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Que si lo quiero con leche.",
+      "en": "If I want it with milk.",
+      "do": [
+       "mood lucia confused",
+       "cam lucia close"
+      ]
+     },
+     {
+      "do": [
+       "look prodavets cam",
+       "cam prodavets close"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "prodavets",
+      "t": "¿Y qué le has dicho?",
+      "en": "And what did you tell it?",
+      "do": [
+       "look prodavets lucia",
+       "cam prodavets close"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Que no, claro.",
+      "en": "No, obviously.",
+      "do": [
+       "mood lucia smug",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold prodavets none",
+       "jump prodavets",
+       "sfx crash",
+       "fx stars machine"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "prodavets",
+      "t": "Aquí, abajo. El sistema funciona así.",
+      "en": "Here, down low. That's how the system works.",
+      "do": [
+       "mood prodavets neutral",
+       "gest prodavets point",
+       "look prodavets machine",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "sfx ding",
+       "hold lucia espresso",
+       "sfx splash",
+       "mood lucia surprised",
+       "look lucia down",
+       "look prodavets lucia",
+       "cam wide"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "lucia",
+      "t": "Esto es café.",
+      "en": "This is coffee.",
+      "do": [
+       "look lucia down",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "prodavets",
+      "t": "Sin leche. Como tú querías.",
+      "en": "No milk. Just how you wanted it.",
+      "do": [
+       "mood prodavets smug",
+       "look prodavets lucia",
+       "cam prodavets close"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Qué hace la máquina?",
+     "en": "What does the machine make?",
+     "a": [
+      "Café",
+      "Coffee"
+     ],
+     "no": [
+      [
+       "Mensajes",
+       "Messages"
+      ],
+      [
+       "Fotos",
+       "Photos"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "ganar",
+     "clip": {
+      "set": "beach",
+      "time": "day",
+      "cast": {
+       "ines": "OFFL",
+       "paco": "OFFL"
+      },
+      "props": [
+       "trophy@RR*0.8"
+      ],
+      "say": [
+       {
+        "who": "ines",
+        "t": "¡He ganado!",
+        "en": "I won!",
+        "do": [
+         "enter ines R hop",
+         "jump ines",
+         "mood ines happy",
+         "gest ines raise"
+        ]
+       },
+       {
+        "who": "paco",
+        "t": "¿Estábamos corriendo?",
+        "en": "Were we running?",
+        "do": [
+         "enter paco L walk",
+         "fx sweat paco",
+         "mood paco confused",
+         "look paco ines"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Quién ha ganado?",
+       "Who won?"
+      ],
+      [
+       "En este bar se gana poco.",
+       "You don't earn much in this bar."
+      ],
+      [
+       "Gana más que su jefe.",
+       "She earns more than her boss."
+      ]
+     ]
+    },
+    {
+     "id": "celebrar",
+     "clip": {
+      "set": "kitchen",
+      "time": "evening",
+      "cast": {
+       "mateo": "L",
+       "lucia": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "¿Qué celebramos?",
+        "en": "What are we celebrating?",
+        "do": [
+         "hold lucia bdaycake",
+         "mood lucia happy",
+         "mood mateo surprised",
+         "look mateo lucia"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Que hoy has limpiado el baño.",
+        "en": "That you cleaned the bathroom today.",
+        "do": [
+         "mood lucia smug",
+         "fx confetti lucia"
+        ],
+        "after": [
+         "mood mateo smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Lo celebramos con vino?",
+       "Shall we celebrate with wine?"
+      ],
+      [
+       "Esto no se celebra.",
+       "You don't celebrate this."
+      ],
+      [
+       "Ayer celebramos su último día.",
+       "Yesterday we celebrated his last day."
+      ]
+     ]
+    },
+    {
+     "id": "fiesta",
+     "clip": {
+      "set": "stairwell",
+      "time": "night",
+      "cast": {
+       "lucia": "L",
+       "carmen": "C",
+       "boris": "OFFR"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "¿Hay una fiesta?",
+        "en": "Is there a party?",
+        "do": [
+         "mood lucia sleepy",
+         "sfx music",
+         "hold carmen partyhat",
+         "mood carmen happy",
+         "fx notes carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Pequeña. Solo Ramón y yo.",
+        "en": "A small one. Just Ramón and me.",
+        "do": [
+         "enter boris R walk",
+         "mood carmen smug",
+         "look carmen lucia"
+        ],
+        "after": [
+         "dance boris",
+         "mood lucia surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "No me gustan las fiestas.",
+       "I don't like parties."
+      ],
+      [
+       "A una fiesta se llega tarde.",
+       "You turn up late to a party."
+      ],
+      [
+       "¿Quién os invitó a la fiesta?",
+       "Who invited you two to the party?"
+      ]
+     ]
+    },
+    {
+     "id": "suerte",
+     "clip": {
+      "set": "plaza",
+      "time": "day",
+      "cast": {
+       "mateo": "L",
+       "ines": "R"
+      },
+      "props": [
+       "onecoin@C*0.7"
+      ],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "¡Un euro! ¡Qué suerte!",
+        "en": "A euro! How lucky!",
+        "do": [
+         "look mateo onecoin",
+         "mood mateo happy",
+         "gest mateo point"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Sí. Lo estaba buscando.",
+        "en": "Yes. I was looking for it.",
+        "do": [
+         "unprop onecoin",
+         "hold ines onecoin",
+         "sfx coin",
+         "mood ines neutral",
+         "look ines mateo"
+        ],
+        "after": [
+         "mood mateo sad"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Hoy no es mi día de suerte.",
+       "It's not my lucky day today."
+      ],
+      [
+       "¡Buena suerte el viernes!",
+       "Good luck on Friday!"
+      ],
+      [
+       "Con suerte, llegamos antes de la cena.",
+       "With luck, we'll get there before dinner."
+      ]
+     ]
+    },
+    {
+     "id": "copa",
+     "clip": {
+      "set": "restaurant",
+      "time": "night",
+      "cast": {
+       "dima": "L",
+       "carmen": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "dima",
+        "t": "¿Una copa, amiga?",
+        "en": "A drink, my friend?",
+        "do": [
+         "hold dima wineglass",
+         "mood dima happy",
+         "look dima carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Una copa, sí. Contigo, no.",
+        "en": "A drink, yes. With you, no.",
+        "do": [
+         "hold dima none",
+         "hold carmen wineglass",
+         "sfx whoosh",
+         "mood carmen smug"
+        ],
+        "after": [
+         "mood dima sad"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Quieres otra copa?",
+       "Do you want another drink?"
+      ],
+      [
+       "Esta copa no está limpia.",
+       "This glass isn't clean."
+      ],
+      [
+       "Por la noche sale a tomar una copa.",
+       "In the evenings she goes out for a drink."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Suerte",
+     "en": "Luck"
+    },
+    "set": "bartapas",
+    "time": "evening",
+    "cast": {
+     "lucia": "L",
+     "paco": "R",
+     "mateo": "OFFL"
+    },
+    "props": [],
+    "say": [
+     {
+      "who": "lucia",
+      "t": "Paco, hoy pago yo. Ya gano dinero.",
+      "en": "Paco, I'm paying today. I'm earning money now.",
+      "do": [
+       "hold lucia wallet",
+       "mood lucia smug"
+      ]
+     },
+     {
+      "who": "paco",
+      "t": "¿Pagar? Esto se celebra.",
+      "en": "Pay? This calls for a party.",
+      "do": [
+       "mood paco happy",
+       "gest paco raise"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold lucia none",
+       "hold paco partyhat",
+       "sfx pop",
+       "fx confetti paco",
+       "sfx cheer",
+       "mood lucia surprised"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "mateo",
+      "t": "¿Y esta fiesta? ¿Es por mí?",
+      "en": "What's the party? Is it for me?",
+      "do": [
+       "enter mateo C walk",
+       "mood mateo happy"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Es por mí. Tengo trabajo.",
+      "en": "It's for me. I've got a job.",
+      "do": [
+       "mood lucia smug",
+       "gest lucia chest",
+       "look lucia mateo"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "¿De verdad, de verdad?",
+      "en": "For real this time?",
+      "do": [
+       "mood mateo thinking",
+       "look mateo lucia",
+       "cam mateo close"
+      ]
+     },
+     {
+      "who": "paco",
+      "t": "Tres copas. De las buenas.",
+      "en": "Three glasses. The good ones.",
+      "do": [
+       "hold paco wineglass",
+       "hold lucia wineglass",
+       "hold mateo wineglass",
+       "cam wide",
+       "mood lucia happy"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "Por Lucía. Y por su suerte.",
+      "en": "To Lucía. And her good luck.",
+      "do": [
+       "mood mateo happy",
+       "look mateo lucia"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Suerte? Fue por mi inglés.",
+      "en": "Luck? It was thanks to my English.",
+      "do": [
+       "mood lucia smug",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "who": "mateo",
+      "t": "¿Tú hablas inglés?",
+      "en": "You speak English?",
+      "do": [
+       "mood mateo surprised",
+       "cam mateo mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Ellos creen que sí.",
+      "en": "They think so.",
+      "do": [
+       "hold mateo none",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "paco",
+      "t": "¿Y qué empresa es?",
+      "en": "And what company is it?",
+      "do": [
+       "hold paco plate",
+       "mood paco happy",
+       "look paco lucia",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Nido.",
+      "en": "Nido.",
+      "do": [
+       "look lucia paco",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold paco none",
+       "prop roto=plate@CR*0.9 drop",
+       "sfx crash",
+       "mood paco scared",
+       "jump mateo",
+       "look lucia roto",
+       "look mateo roto"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "paco",
+      "t": "¿Tortilla?",
+      "en": "Tortilla?",
+      "do": [
+       "look paco cam",
+       "fx sweat paco",
+       "cam paco close"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Pero si no has dicho nada.",
+      "en": "But you haven't said anything.",
+      "do": [
+       "mood lucia confused",
+       "look lucia paco",
+       "look mateo paco",
+       "cam lucia mid"
+      ],
+      "after": [
+       "look paco up",
+       "cam paco close"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Por qué hay una fiesta?",
+     "en": "Why is there a party?",
+     "a": [
+      "Lucía tiene trabajo",
+      "Lucía has a job"
+     ],
+     "no": [
+      [
+       "Mateo ha terminado el libro",
+       "Mateo has finished the book"
+      ],
+      [
+       "Paco vende el bar",
+       "Paco is selling the bar"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "proyecto",
+     "clip": {
+      "set": "patio",
+      "time": "day",
+      "cast": {
+       "ines": "L",
+       "paco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "ines",
+        "t": "Mi proyecto: una casa para Ramón.",
+        "en": "My project: a house for Ramón.",
+        "do": [
+         "hold ines floorplan",
+         "mood ines smug",
+         "look ines paco"
+        ]
+       },
+       {
+        "who": "paco",
+        "t": "¿Y quién la hace?",
+        "en": "And who's building it?",
+        "do": [
+         "mood paco happy"
+        ]
+       },
+       {
+        "do": [
+         "look ines paco",
+         "look paco cam",
+         "mood paco scared",
+         "cam paco mid"
+        ],
+        "wait": 1.2
+       }
+      ]
+     },
+     "more": [
+      [
+       "Tengo un proyecto nuevo.",
+       "I have a new project."
+      ],
+      [
+       "Ese proyecto está muerto.",
+       "That project is dead."
+      ],
+      [
+       "El proyecto no se terminó nunca.",
+       "The project was never finished."
+      ]
+     ]
+    },
+    {
+     "id": "documento",
+     "clip": {
+      "set": "balcony",
+      "time": "day",
+      "cast": {
+       "dima": "L",
+       "carmen": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "dima",
+        "t": "Es solo un documento, amiga.",
+        "en": "It's just a document, my friend.",
+        "do": [
+         "hold dima document",
+         "mood dima happy",
+         "look dima carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "A ver.",
+        "en": "Let me see.",
+        "do": [
+         "hold dima none",
+         "hold carmen document",
+         "mood carmen neutral",
+         "look carmen down"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Ya está.",
+        "en": "There you go.",
+        "do": [
+         "hold carmen tornpaper",
+         "sfx crash",
+         "mood carmen smug",
+         "look carmen dima"
+        ],
+        "after": [
+         "mood dima sad"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Falta un documento.",
+       "There's a document missing."
+      ],
+      [
+       "Yo no firmo ningún documento.",
+       "I'm not signing any document."
+      ],
+      [
+       "No puedo abrir el documento.",
+       "I can't open the document."
+      ]
+     ]
+    },
+    {
+     "id": "información",
+     "clip": {
+      "set": "park",
+      "time": "evening",
+      "cast": {
+       "mateo": "L",
+       "ines": "R"
+      },
+      "props": [
+       "bench@C"
+      ],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "Necesito información.",
+        "en": "I need information.",
+        "do": [
+         "hold mateo newspaper",
+         "look mateo left",
+         "mood mateo thinking"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "¿De un euro o de dos?",
+        "en": "One-euro or two-euro?",
+        "do": [
+         "hold ines notebook",
+         "mood ines neutral",
+         "look ines cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿De dónde sacaste esa información?",
+       "Where did you get that information?"
+      ],
+      [
+       "Esa información es mía.",
+       "That information is mine."
+      ],
+      [
+       "Ahí no hay ninguna información.",
+       "There's no information there."
+      ]
+     ]
+    },
+    {
+     "id": "privado",
+     "clip": {
+      "set": "busstopset",
+      "time": "day",
+      "cast": {
+       "lucia": "L",
+       "prodavets": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "Pilar, que esto es privado.",
+        "en": "Pilar, this is private.",
+        "do": [
+         "gest lucia phone",
+         "mood lucia angry",
+         "look lucia prodavets"
+        ]
+       },
+       {
+        "who": "prodavets",
+        "t": "Ya, ya. Por eso escucho.",
+        "en": "I know, I know. That's why I'm listening.",
+        "do": [
+         "mood prodavets smug",
+         "look prodavets cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Podemos hablar en privado?",
+       "Can we talk in private?"
+      ],
+      [
+       "Eso es su vida privada. Yo no digo nada.",
+       "That's her private life. I'm saying nothing."
+      ],
+      [
+       "Lo siento, eso es privado.",
+       "Sorry, that's private."
+      ]
+     ]
+    },
+    {
+     "id": "archivo",
+     "clip": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": {
+       "lucia": "L",
+       "ines": "R"
+      },
+      "props": [
+       "f1=folder@C",
+       "f2=folder@C on:f1",
+       "f3=folder@C on:f2",
+       "f4=folder@C on:f3"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "¿Hay un archivo con mi nombre?",
+        "en": "Is there a file with my name on it?",
+        "do": [
+         "mood lucia surprised",
+         "look lucia f3"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Hay cuatro.",
+        "en": "There are four.",
+        "do": [
+         "mood ines neutral",
+         "look ines lucia"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "¿Dónde está mi archivo?",
+       "Where's my file?"
+      ],
+      [
+       "Ese archivo no se toca.",
+       "Nobody touches that file."
+      ],
+      [
+       "He perdido el archivo con las imágenes.",
+       "I've lost the file with the pictures."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Es privado",
+     "en": "It's private"
+    },
+    "set": "office",
+    "time": "day",
+    "cast": {
+     "lucia": "L",
+     "dima": "R"
+    },
+    "props": [
+     "table@C"
+    ],
+    "say": [
+     {
+      "who": "dima",
+      "t": "Tu primer proyecto, amiga.",
+      "en": "Your first project, my friend.",
+      "do": [
+       "prop archivo=folder@C on:table drop",
+       "mood dima happy",
+       "gest dima point",
+       "look lucia archivo"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Un archivo? ¿Lo abro?",
+      "en": "A file? Shall I open it?",
+      "do": [
+       "mood lucia happy",
+       "look lucia archivo"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¡No, no! Es información privada.",
+      "en": "No, no! It's private information.",
+      "do": [
+       "jump dima",
+       "mood dima scared",
+       "gest dima raise",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Y cómo trabajo sin abrirlo?",
+      "en": "So how do I work without opening it?",
+      "do": [
+       "mood lucia confused",
+       "gest lucia shrug"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Buena pregunta.",
+      "en": "Good question.",
+      "do": [
+       "gest dima rest",
+       "mood dima thinking",
+       "look dima up",
+       "cam dima close"
+      ]
+     },
+     {
+      "do": [
+       "look lucia dima",
+       "look dima cam",
+       "cam wide"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "lucia",
+      "t": "Pues explícame qué es.",
+      "en": "Then explain to me what it is.",
+      "do": [
+       "mood lucia neutral"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Un edificio viejo. Muy viejo.",
+      "en": "An old building. Very old.",
+      "do": [
+       "mood dima happy",
+       "look dima lucia",
+       "cam dima mid"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Se firma un documento, sale la gente, ¡y entra el hotel!",
+      "en": "You sign a document, the people go out and the hotel comes in!",
+      "do": [
+       "gest dima raise",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Qué gente?",
+      "en": "What people?",
+      "do": [
+       "mood lucia thinking"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Nadie. Cuatro señoras y un gato.",
+      "en": "Nobody. Four old ladies and a cat.",
+      "do": [
+       "gest dima shrug",
+       "cam dima mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿Y el gato también tiene que firmar?",
+      "en": "Does the cat have to sign too?",
+      "do": [
+       "mood lucia smug",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "laugh lucia",
+       "laugh dima",
+       "mood lucia happy",
+       "mood dima happy"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "dima",
+      "t": "¡El gato! Genial.",
+      "en": "The cat! Awesome.",
+      "do": [
+       "look dima lucia",
+       "cam dima mid"
+      ]
+     },
+     {
+      "do": [
+       "sfx ring",
+       "gest dima phone",
+       "cam wide",
+       "exit dima right",
+       "look lucia dima"
+      ],
+      "wait": 1.2
+     },
+     {
+      "do": [
+       "look lucia archivo",
+       "mood lucia thinking",
+       "cam archivo mid"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "lucia",
+      "t": "Privado.",
+      "en": "Private.",
+      "do": [
+       "look lucia cam",
+       "mood lucia smug",
+       "cam lucia close"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Qué quiere hacer Hugo?",
+     "en": "What does Hugo want to do?",
+     "a": [
+      "Un hotel",
+      "A hotel"
+     ],
+     "no": [
+      [
+       "Una casa para gatos",
+       "A house for cats"
+      ],
+      [
+       "Un bar para señoras",
+       "A bar for ladies"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "dirección",
+     "clip": {
+      "set": "carinside",
+      "time": "night",
+      "cast": {
+       "mateo": "L",
+       "prodavets": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "Buenas noches. ¿Dirección?",
+        "en": "Good evening. Address?",
+        "do": [
+         "mood prodavets neutral",
+         "look prodavets cam"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "La tuya. Somos vecinos.",
+        "en": "Yours. We're neighbours.",
+        "do": [
+         "mood mateo sleepy",
+         "look mateo prodavets"
+        ],
+        "after": [
+         "look prodavets mateo"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Escribe aquí tu dirección.",
+       "Write your address here."
+      ],
+      [
+       "Esta no es mi dirección.",
+       "This isn't my address."
+      ],
+      [
+       "Íbamos en dirección al mercado.",
+       "We were heading for the market."
+      ]
+     ]
+    },
+    {
+     "id": "reconocer",
+     "clip": {
+      "set": "station",
+      "time": "day",
+      "cast": {
+       "mateo": "L",
+       "carmen": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "mateo",
+        "t": "¿Cómo me ha reconocido?",
+        "en": "How did you recognise me?",
+        "do": [
+         "hold mateo newspaper",
+         "mood mateo scared",
+         "look mateo carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Por los zapatos, hijo.",
+        "en": "By your shoes, dear.",
+        "do": [
+         "mood carmen smug",
+         "look carmen down"
+        ],
+        "after": [
+         "look mateo down"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Perdón, no te reconocí.",
+       "Sorry, I didn't recognise you."
+      ],
+      [
+       "¿No me reconoces?",
+       "Don't you recognise me?"
+      ],
+      [
+       "Reconozco que tienes razón.",
+       "I admit you're right."
+      ]
+     ]
+    },
+    {
+     "id": "imagen",
+     "clip": {
+      "set": "doctor",
+      "time": "day",
+      "cast": {
+       "prodavets": "L",
+       "dima": "R"
+      },
+      "props": [
+       "c_black@C"
+      ],
+      "say": [
+       {
+        "who": "prodavets",
+        "t": "¿Qué ves en esta imagen?",
+        "en": "What do you see in this picture?",
+        "do": [
+         "hold prodavets notebook",
+         "mood prodavets neutral",
+         "look prodavets dima"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "¡Un hotel!",
+        "en": "A hotel!",
+        "do": [
+         "mood dima love",
+         "look dima c_black",
+         "gest dima point"
+        ],
+        "after": [
+         "look prodavets cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "La imagen se ve muy mal.",
+       "The picture's really bad."
+      ],
+      [
+       "Me gusta mucho esta imagen.",
+       "I really like this picture."
+      ],
+      [
+       "La imagen está en blanco y negro.",
+       "The picture is in black and white."
+      ]
+     ]
+    },
+    {
+     "id": "propio",
+     "clip": {
+      "set": "cafe",
+      "time": "morning",
+      "cast": {
+       "lucia": "L",
+       "mateo": "R"
+      },
+      "props": [
+       "table@C",
+       "mio=cup@C on:table"
+      ],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "¿No tienes tu propio café?",
+        "en": "Don't you have your own coffee?",
+        "do": [
+         "hold mateo espresso",
+         "drink mateo",
+         "mood lucia angry",
+         "look lucia mateo"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "Sí. Pero el tuyo está mejor.",
+        "en": "Yes. But yours is better.",
+        "do": [
+         "mood mateo smug",
+         "look mateo lucia"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Quiero tener mi propio negocio.",
+       "I want to have my own business."
+      ],
+      [
+       "Yo soy mi propio jefe.",
+       "I'm my own boss."
+      ],
+      [
+       "El testigo lo vio con sus propios ojos.",
+       "The witness saw it with his own eyes."
+      ]
+     ]
+    },
+    {
+     "id": "sentido",
+     "clip": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "lucia": "L",
+       "mateo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "lucia",
+        "t": "Esto no tiene ningún sentido.",
+        "en": "This makes no sense at all.",
+        "do": [
+         "hold lucia map",
+         "look lucia down",
+         "mood lucia confused"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "Es que es de Sevilla.",
+        "en": "That's because it's of Seville.",
+        "do": [
+         "mood mateo neutral",
+         "gest mateo shrug"
+        ],
+        "after": [
+         "mood lucia angry",
+         "look lucia mateo"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Lo que dices no tiene sentido.",
+       "What you're saying makes no sense."
+      ],
+      [
+       "¿Qué sentido tiene?",
+       "What's the point?"
+      ],
+      [
+       "Nada de esto tiene sentido.",
+       "None of this makes sense."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Mi propia casa",
+     "en": "My own house"
+    },
+    "set": "office",
+    "time": "evening",
+    "cast": {
+     "lucia": "L"
+    },
+    "props": [
+     "table@CR",
+     "archivo=folder@CR on:table"
+    ],
+    "say": [
+     {
+      "who": "lucia",
+      "t": "Sí, mamá. Esta oficina es de verdad.",
+      "en": "Yes, mum. This office is a real one.",
+      "do": [
+       "gest lucia phone",
+       "mood lucia happy"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Tengo puesto, proyecto… Silla, todavía no.",
+      "en": "I've got a job, a project… No chair yet.",
+      "do": [
+       "mood lucia smug",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "¿El proyecto? No puedo, mamá. Es privado.",
+      "en": "The project? I can't, mum. It's private.",
+      "do": [
+       "look lucia archivo",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "look lucia left",
+       "look lucia right",
+       "mood lucia thinking",
+       "cam lucia mid"
+      ],
+      "wait": 1.4
+     },
+     {
+      "do": [
+       "cam archivo mid",
+       "swap archivo document",
+       "sfx whoosh"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "lucia",
+      "t": "A ver… Dirección: calle del Gato, seis.",
+      "en": "Let's see… Address: calle del Gato, six.",
+      "do": [
+       "hold lucia document",
+       "unprop archivo",
+       "look lucia down",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "do": [
+       "mood lucia confused",
+       "cam lucia close"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "lucia",
+      "t": "No, mamá, no es contigo. Es que no tiene sentido.",
+      "en": "No, mum, not you. It's just, this makes no sense.",
+      "do": [
+       "gest lucia phone",
+       "cam lucia close"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "Esta dirección la pongo yo en mis cartas.",
+      "en": "That's the address I write on my own letters.",
+      "do": [
+       "look lucia down",
+       "mood lucia scared",
+       "cam wide"
+      ]
+     },
+     {
+      "cut": {
+       "set": "balcony",
+       "time": "day",
+       "cast": {
+        "lucia": "OFFL",
+        "boris": "L",
+        "mateo": "R"
+       },
+       "props": []
+      }
+     },
+     {
+      "who": "lucia",
+      "t": "Y en la imagen sale un gato.",
+      "en": "And there's a cat in the picture.",
+      "do": [
+       "sfx click",
+       "look boris cam",
+       "mood boris smug",
+       "hold mateo socks",
+       "look mateo down",
+       "cam wide"
+      ],
+      "off": true
+     },
+     {
+      "who": "lucia",
+      "t": "Yo reconozco esa cara.",
+      "en": "I recognise that face.",
+      "do": [
+       "cam boris close",
+       "look boris cam"
+      ],
+      "off": true
+     },
+     {
+      "who": "lucia",
+      "t": "Y esa ropa es mía.",
+      "en": "And those clothes are mine.",
+      "do": [
+       "cam mateo mid",
+       "look mateo cam",
+       "mood mateo happy"
+      ],
+      "off": true
+     },
+     {
+      "cut": {
+       "set": "office",
+       "time": "night",
+       "cast": {
+        "lucia": "C"
+       },
+       "props": []
+      }
+     },
+     {
+      "who": "lucia",
+      "t": "Es mi propia casa.",
+      "en": "It's my own house.",
+      "do": [
+       "hold lucia document",
+       "mood lucia scared",
+       "look lucia cam",
+       "cam lucia close"
+      ]
+     },
+     {
+      "do": [
+       "look lucia down",
+       "cam lucia xclose"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "lucia",
+      "t": "¿Eh? Sí, mamá, sigo aquí.",
+      "en": "Huh? Yes, mum, I'm still here.",
+      "do": [
+       "hold lucia none",
+       "gest lucia phone",
+       "mood lucia neutral",
+       "cam lucia mid"
+      ]
+     },
+     {
+      "who": "lucia",
+      "t": "No, nada. Que hoy me llevo el trabajo a casa.",
+      "en": "No, nothing. I'm just taking my work home today.",
+      "do": [
+       "look lucia cam",
+       "mood lucia sad",
+       "cam lucia close"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "¿Qué edificio es?",
+     "en": "Which building is it?",
+     "a": [
+      "La casa de Lucía",
+      "Lucía's home"
+     ],
+     "no": [
+      [
+       "La casa de Hugo",
+       "Hugo's home"
+      ],
+      [
+       "La oficina vieja",
+       "The old office"
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

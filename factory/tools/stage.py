@@ -6,7 +6,7 @@ SLOTS = 'LL L CL C CR R RR OFFL OFFR'.split()
 MOODS = 'neutral happy sad angry surprised scared sleepy love thinking smug confused'.split()
 GESTS = 'rest wave point raise shrug hips chest phone cover clap'.split()
 FX = 'hearts splash stars confetti sweat anger question exclaim zzz notes poof sparkle dust'.split()
-SFX = 'pop ding door knock ring boing whoosh crash splash click buzz cheer gasp meow bark coin steps'.split()
+SFX = 'music pop ding door knock ring boing whoosh crash splash click buzz cheer gasp meow bark coin steps'.split()
 TIMES = 'day evening night morning'.split(); WEATHER = 'none rain snow'.split()
 SIMPLE = {'jump': .5, 'shake': .5, 'nod': .6, 'no': .7, 'spin': .7, 'laugh': 1.5, 'cry': 2.2, 'dance': 2.4, 'sleep': .4, 'wake': .4, 'fall': .5, 'faint': .7}
 OUT = {'street', 'park', 'busstopset', 'station', 'dacha', 'forest', 'beach', 'market', 'plaza', 'piazza', 'vicolo', 'patio', 'balcony'}

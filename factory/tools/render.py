@@ -123,7 +123,7 @@ def scene(sc, tag, wc):
         if e['a'] == 'sfx': m.add(sfx.get(e['f']), e['t'])
         elif e['a'] == 'prop' and e['t'] > .2: m.add(sfx.get('pop'), e['t'], .5)
         elif e['a'] == 'cut': m.add(sfx.get('whoosh'), max(0, e['t'] - .1), .7)
-    return m, [e for e in ev if e['a'] != 'sfx'], [line(r, s, x['who'], x['en'], **({'off': 1} if x.get('off') else {})) for r, (s, _), x in zip(R_, spans, sp)], T
+    return m, [e for e in ev if e['a'] != 'sfx'], [line(r, s, x['who'], x['en'], **{k: 1 for k in ('off', 'anon') if x.get(k)}) for r, (s, _), x in zip(R_, spans, sp)], T
 D = load(L, f'day{N:02d}.json'); PL = next(d for d in plan(L)['days'] if d['n'] == N); of = f'{a.out}/d{N:02d}.json'
 old = json.load(open(of)) if only and os.path.exists(of) else None; res = {'n': N, 'title': PL['title'], 'blocks': []}; k = 0; t0 = time.time(); total = 0
 for bi, b in enumerate(D['blocks']):

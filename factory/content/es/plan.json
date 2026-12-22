@@ -1,1 +1,5575 @@
-{"lang": "es", "title": "t", "logline": "", "grammar": [], "days": [{"n": 1, "title": {"t": "Agua", "en": "Water"}, "arc": "", "blocks": [{"words": ["hola", "qu\u00e9", "casa", "no", "s\u00ed"], "ep": {}}, {"words": ["querer", "agua", "yo", "un", "muy"], "ep": {}}]}, {"n": 2, "title": {"t": "M\u00e1s agua", "en": "More water"}, "arc": "", "blocks": []}]}
+{
+ "lang": "es",
+ "title": "Tercero izquierda",
+ "logline": "Two strangers arrive at the same flat in Cádiz with the same key, and both have paid. The owner, who never makes a mistake, gives them everything except an answer to one question: what is behind the locked door in the living room?",
+ "bible": [
+  "HOW TO READ THE BEATS: lines in «» are safe to use as they are, they fit the words known in that block; everything else is direction, so if a joke needs a word that is not taught yet, show it instead of saying it.",
+  "STAGE: some episodes list four people; never more than three are on screen, the fourth waits off screen, is only heard, or comes for the last beat.",
+  "HOUSE: an old white building in Cádiz, two minutes from the sea. Ground floor: Paco's bar (bartapas) and the patio. First floor: Pilar. Second: Paco and Inés. Third floor (stairwell): on the left the flat Lucía and Mateo share, on the right Carmen's. The locked door is a door prop at RR in their livingroom; at night there is light and music behind it.",
+  "BEHIND THE DOOR (opened on day 15): Carmen's old costumes and the only copy of a film from fifty years ago, 'Una reina en la luna', a very cheap space film: she is the queen of the moon. Carmen comes in at night through her own wardrobe, on the other side of the wall, and watches it alone with the cat. Staging: the secret room is always the set 'bedroom' at night with crown, box, newspaper and moon props (its wardrobe is the way to Carmen's flat); pictures from the film are the set 'paper' with moon, planet and star props.",
+  "CARMEN VIDAL: a star for one week. On the opening night, half a century ago, she ran away with the film. Day 16 she tells three false versions. The truth comes on day 24: they had put another woman's voice over hers without telling her. Tomás knew and said nothing.",
+  "RAMÓN (actor id boris) speaks Spanish; everybody hears 'miau', so nobody ever answers him, and he says the truth from day 1. Fair clue all along: Carmen talks to him and always seems to answer the right thing, or shuts the door just when he is about to tell. Only in the very last episode does she admit it. No writer may let another person understand him.",
+  "PACO offers tortilla exactly when he lies. Lucía works this out on day 9; from then on everybody uses it as a lie detector. He never lets anyone pay; the unpaid bills save the house on day 30.",
+  "INÉS sells information for one euro and keeps the coins in a box. PILAR has a different job in every place (never explained; at most a dry 'los martes'). HUGO says ¡genial! MATEO arrives late. CARMEN: 'Yo no me equivoco nunca.'",
+  "WHO KNOWS WHAT: Lucía's office is shut from day 3; she admits it on day 10 and everybody knew. Viewers learn on day 4 that Mateo is a journalist; Lucía learns it on day 19. Lucía starts at Nido on day 12, sees that 'the old building' is hers at the end of that day; Mateo learns it on day 19. Carmen knew both secrets from the beginning (day 20).",
+  "MONEY: Carmen owes the bank 20,000 euros and has until the end of the month (she tells only the cat, day 6). That is why she let the flat twice. Nido wants to buy the building for a hotel. On day 11 Paco signs a paper from Hugo without reading it; on day 28 it turns out he sold a bar that is not his.",
+  "TOMÁS writes to Carmen every week, no name on the envelope. She has never opened one letter; she keeps them all in a box. Seen from far on day 7, on a bench on day 10, found on day 17, turns out to be Hugo's grandfather on day 21, meets Carmen on day 23.",
+  "LUCÍA AND MATEO: the line on the floor (day 2, back on day 19, gone on day 30). Almost a kiss on days 7 and 14, always interrupted. No sugar: they show it by stealing each other's bread.",
+  "TIME: days 1–7 are one week, Monday to Sunday. Days 8–21 cover the next weeks loosely; do not name a weekday there unless the beat does. From day 22 (a Monday) the day number is the countdown: the bank closes the case at the end of day 30, the big night is day 29.",
+  "OFF-SCREEN PEOPLE are only a phone in somebody's hand: Lucía's mother, Mateo's boss Elena, Inés's mother on her ship."
+ ],
+ "grammar": [
+  {
+   "day": 1,
+   "focus": "soy / estoy / tengo / quiero",
+   "allowed": [
+    "present of the taught verbs for yo, tú, él/ella only (soy eres es · estoy estás está · tengo tienes tiene · quiero quieres quiere)",
+    "un/una, el/la, mi/tu + noun",
+    "hay",
+    "questions with qué, quién, dónde",
+    "no + verb"
+   ]
+  },
+  {
+   "day": 2,
+   "focus": "ir, poder, hacer, decir, saber",
+   "allowed": [
+    "present yo/tú/él plus vamos, tenemos, somos, estamos",
+    "me/te das, me/te digo",
+    "lo/la + verb (lo hago)",
+    "si + present",
+    "plurals",
+    "por favor",
+    "voy a + place"
+   ]
+  },
+  {
+   "day": 3,
+   "focus": "gustar, tener que, llamarse",
+   "allowed": [
+    "me gusta / te gusta / le gusta with nouns and infinitives",
+    "tengo que + infinitive",
+    "quiero / puedo + infinitive",
+    "me llamo, te llamas, se llama",
+    "usted + él form",
+    "¿por qué? porque",
+    "el primer día",
+    "nunca + verb"
+   ]
+  },
+  {
+   "day": 4,
+   "focus": "all persons of the present",
+   "allowed": [
+    "present tense in all persons of the taught verbs",
+    "mío, tuyo",
+    "le + verb",
+    "double negatives (no hay nadie, no sé nada)",
+    "cada + noun",
+    "todavía no",
+    "ya",
+    "sin + infinitive"
+   ]
+  },
+  {
+   "day": 5,
+   "focus": "vosotros, one-word commands",
+   "allowed": [
+    "vosotros and nosotros forms",
+    "tú commands of taught verbs: mira, espera, ven, corta, calla, come, pon, dame",
+    "lo, la, los, las as objects",
+    "nos, os",
+    "¿cuánto es?",
+    "numbers"
+   ]
+  },
+  {
+   "day": 6,
+   "focus": "ir a + infinitive",
+   "allowed": [
+    "voy a hacer, va a vender, vamos a ver",
+    "reflexives me quedo, me voy, se va",
+    "debo + infinitive",
+    "mejor que",
+    "hasta luego"
+   ]
+  },
+  {
+   "day": 7,
+   "focus": "weather, family, estar + -ando/-iendo",
+   "allowed": [
+    "hace sol, hace calor",
+    "está lloviendo-type forms of taught verbs",
+    "más / menos … que",
+    "mayor",
+    "volver, ir, venir with a, de, desde",
+    "se parece a"
+   ]
+  },
+  {
+   "day": 8,
+   "focus": "commands with pronouns",
+   "allowed": [
+    "dámelo, dímelo, míralo, siéntate",
+    "no te muevas as a fixed phrase",
+    "conmigo, contigo, para mí, para ti",
+    "lo siento",
+    "ninguno, ni… ni…",
+    "acabo de + infinitive once acabar is taught"
+   ]
+  },
+  {
+   "day": 9,
+   "focus": "first past: hice, fui, vi, dije",
+   "allowed": [
+    "preterite of taught verbs for yo, tú, él/ella (hablé, comió, fui, hice, dijo, tuvo, vino, estuvo, vio, puso)",
+    "ayer, anoche",
+    "he/has/ha + participle in short lines"
+   ]
+  },
+  {
+   "day": 10,
+   "focus": "past in all persons; he visto",
+   "allowed": [
+    "preterite in all persons",
+    "present perfect (he perdido, has visto, hemos hecho)",
+    "ya lo sabía / lo sabíamos as fixed forms",
+    "hace dos días"
+   ]
+  },
+  {
+   "day": 11,
+   "focus": "imperfect: era, estaba, tenía",
+   "allowed": [
+    "imperfect of ser, estar, tener, haber, hacer, saber, querer, ir",
+    "había",
+    "era de noche",
+    "mientras + imperfect",
+    "present perfect freely"
+   ]
+  },
+  {
+   "day": 12,
+   "focus": "both pasts together",
+   "allowed": [
+    "imperfect of all taught verbs next to the preterite",
+    "estaba + -ando",
+    "antes de / después de + infinitive",
+    "se + verb (se abre, se vende)"
+   ]
+  },
+  {
+   "day": 13,
+   "focus": "prometer: the simple future",
+   "allowed": [
+    "future of common verbs: seré, tendré, haré, habrá, será, iré, podré",
+    "hay que + infinitive",
+    "lo mejor es…",
+    "más de, menos de"
+   ]
+  },
+  {
+   "day": 14,
+   "focus": "me gustaría, podría, debería",
+   "allowed": [
+    "conditional of gustar, poder, deber, querer, ser, tener, decir",
+    "sino",
+    "cualquier + noun"
+   ]
+  },
+  {
+   "day": 15,
+   "focus": "había visto; se dice",
+   "allowed": [
+    "past perfect of common verbs",
+    "impersonal se",
+    "todo lo que, lo que",
+    "long numbers with cien and mil"
+   ]
+  },
+  {
+   "day": 16,
+   "focus": "storytelling",
+   "allowed": [
+    "all past tenses mixed",
+    "según ella, según él",
+    "relative clauses with que, donde, quien",
+    "cuando + past",
+    "casi + past"
+   ]
+  },
+  {
+   "day": 17,
+   "focus": "distance and time",
+   "allowed": [
+    "desde hace, llevar + time + -ando",
+    "echar de menos",
+    "doler like gustar",
+    "me acuerdo de",
+    "al lado de, lejos de, a la derecha de"
+   ]
+  },
+  {
+   "day": 18,
+   "focus": "quiero que vengas",
+   "allowed": [
+    "subjunctive present in set uses only: quiero que, para que, no creo que, que tengas suerte, cuando llegue",
+    "negative commands no digas, no toques, no te vayas",
+    "por and para freely"
+   ]
+  },
+  {
+   "day": 19,
+   "focus": "no me digas; accusations",
+   "allowed": [
+    "negative commands freely",
+    "aunque + indicative",
+    "como si nada",
+    "me has mentido-type perfects",
+    "tú sabías que…",
+    "double object pronouns me lo, te lo, se lo"
+   ]
+  },
+  {
+   "day": 20,
+   "focus": "espero que…, es mejor que…",
+   "allowed": [
+    "espero que, es mejor que, puede que + subjunctive",
+    "resulta que",
+    "seguir + -ando",
+    "volver a + infinitive",
+    "si + present, future"
+   ]
+  },
+  {
+   "day": 21,
+   "focus": "party talk",
+   "allowed": [
+    "que cumplas, que lo pases bien",
+    "vamos a + suggestions, ¿por qué no…?",
+    "al + infinitive",
+    "hasta que + past"
+   ]
+  },
+  {
+   "day": 22,
+   "focus": "formal usted, polite requests",
+   "allowed": [
+    "usted commands: firme, espere, siéntese, dígame, perdone",
+    "se le ha…",
+    "ha sido, ha estado",
+    "antes de que venga"
+   ]
+  },
+  {
+   "day": 23,
+   "focus": "si pudiera, quisiera",
+   "allowed": [
+    "imperfect subjunctive only in quisiera, si pudiera, si fuera, si tuviera, como si fuera",
+    "eras más alto",
+    "ya no",
+    "todavía + imperfect"
+   ]
+  },
+  {
+   "day": 24,
+   "focus": "si tuviera…, haría…",
+   "allowed": [
+    "si + imperfect subjunctive + conditional with common verbs",
+    "past passive with fue + participle in one or two lines",
+    "lo que pasó es que",
+    "me habría gustado as a fixed phrase"
+   ]
+  },
+  {
+   "day": 25,
+   "focus": "everything together",
+   "allowed": [
+    "all of the above",
+    "orders to a group (poneos, hablad, venid, callad)",
+    "cuando + subjunctive for the future",
+    "hay que",
+    "que nadie toque nada"
+   ]
+  },
+  {
+   "day": 26,
+   "focus": "all forms, longer scenes",
+   "allowed": [
+    "everything learned",
+    "12–20 lines",
+    "running gags may be quoted word for word from earlier days"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": {
+    "t": "La llave",
+    "en": "The key"
+   },
+   "arc": "Lucía and Mateo, two strangers with a suitcase each, arrive at the same flat in Cádiz with the same key. The owner, Carmen, sees no mistake. By night they share a coffee, a cat and one bed, and there is a door nobody wants to talk about.",
+   "blocks": [
+    {
+     "words": [
+      "hola",
+      "sí",
+      "no",
+      "yo",
+      "tú"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Tú?",
+       "en": "You?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Lucía is about to open the door when Mateo comes up the stairs, out of breath, also with a suitcase. Each politely lets the other go first, «¿Yo? No, no. ¡Tú!», until both lift a hand to the lock and both hands hold a key."
+     }
+    },
+    {
+     "words": [
+      "ser",
+      "quién",
+      "mi",
+      "llave",
+      "el"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mi llave",
+       "en": "My key"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "«¿Quién eres tú?» They hold the two keys side by side: exactly the same. «Es mi llave.» «No. Es mi llave.» Both pull at the door handle at the same time and fall into the flat."
+     }
+    },
+    {
+     "words": [
+      "casa",
+      "tu",
+      "este",
+      "y",
+      "qué"
+     ],
+     "ep": {
+      "title": {
+       "t": "Esta es mi casa",
+       "en": "This is my house"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "They race to put things down first: her suitcase, his hat, her lamp, his guitar. «¿Y esto qué es?» «Mi casa.» In the end she sits on his suitcase and he is standing in her flowers."
+     }
+    },
+    {
+     "words": [
+      "estar",
+      "dónde",
+      "aquí",
+      "en",
+      "señora"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Dónde está la señora?",
+       "en": "Where is the lady?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "They argue about where the owner is and who she is. «¿Dónde está la señora Carmen?» She has been standing behind them for some time with her fan. «Aquí. En mi casa.»"
+     }
+    },
+    {
+     "words": [
+      "tener",
+      "un",
+      "problema",
+      "gracias",
+      "pero"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un problema",
+       "en": "One problem"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Lucía explains to Carmen that there is a problem and points at Mateo. Carmen looks at him, looks at her: «¿Un problema? No. Tú tienes un Mateo.» She says «Gracias» as if they had given her something, and goes, taking Lucía's flowers."
+     }
+    },
+    {
+     "words": [
+      "querer",
+      "café",
+      "con",
+      "leche",
+      "también"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un café con leche",
+       "en": "A white coffee"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Down in the bar both order the same thing at the same time. Paco cannot say no to anybody but has only one coffee: he gives the coffee to Lucía and the milk to Mateo. They look at each other's cup and nobody shares."
+     }
+    },
+    {
+     "words": [
+      "hay",
+      "cama",
+      "señor",
+      "gato",
+      "solo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un señor en la cama",
+       "en": "A gentleman in the bed"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "carmen",
+       "boris"
+      ],
+      "beat": "There is only one bed, and Carmen says Ramón is in it. «¿Quién es Ramón? ¿Un señor?» Lucía takes a shoe as a weapon and pulls back the blanket. A fat grey cat: «Hola. ¿Y tú quién eres?» She hears only miau."
+     }
+    },
+    {
+     "words": [
+      "bueno",
+      "noche",
+      "puerta",
+      "ese",
+      "nada"
+     ],
+     "ep": {
+      "title": {
+       "t": "Esa puerta",
+       "en": "That door"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Night. Lucía sees a door in the living room that her key does not fit. Carmen: «¿Qué puerta?» «¡Esa!» «No hay nada. Buenas noches.» When she has gone, Ramón, alone in front of the door: «Sí hay.» Light goes on under it."
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": {
+    "t": "Una semana",
+    "en": "One week"
+   },
+   "arc": "Neither of them moves out: both have paid and neither has money for anything else. They agree on one week, cut the flat in two and learn how the house works: Inés sells answers, Paco answers with tortilla, and at night there is music behind the door.",
+   "blocks": [
+    {
+     "words": [
+      "día",
+      "cómo",
+      "muy",
+      "bien",
+      "mal"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Cómo estás?",
+       "en": "How are you?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "Morning. Lucía slept in the bed and is «¡Muy bien!»; Mateo slept on the chair with the cat on his face. «Buenos días. ¿Cómo estás?» He opens one eye: «Mal. Muy mal.» Ramón, stretching: «Yo muy bien.»"
+     }
+    },
+    {
+     "words": [
+      "por favor",
+      "agua",
+      "me",
+      "dar",
+      "te"
+     ],
+     "ep": {
+      "title": {
+       "t": "Agua, por favor",
+       "en": "Water, please"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Lucía has breakfast with coffee, milk, cake; everything has her name on it. Mateo asks for one thing after another, more and more politely. «¿Me das agua, por favor?» She thinks for a long time and gives him the glass from the flower vase."
+     }
+    },
+    {
+     "words": [
+      "pagar",
+      "dinero",
+      "para",
+      "de",
+      "todo"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Y mi dinero?",
+       "en": "And my money?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "They ring at Carmen's door for their money back. She opens in a new hat, new gloves, new scarf. «¿Qué dinero?» «¡El dinero para la casa!» «Es todo para la casa.» She looks at her hat. The door closes."
+     }
+    },
+    {
+     "words": [
+      "ir",
+      "a",
+      "si",
+      "poder",
+      "semana"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿A dónde vas?",
+       "en": "Where are you going?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Each waits for the other to leave. «¿A dónde vas?» «A la puerta. ¿Y tú?» Nobody can go: no money, no plan. «Si tú no vas, yo no voy.» They shake hands: one week. Then neither lets go of the hand first."
+     }
+    },
+    {
+     "words": [
+      "dos",
+      "parte",
+      "mesa",
+      "silla",
+      "vale"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tu parte y mi parte",
+       "en": "Your half and my half"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "Lucía draws a line across the floor. The table falls on her side, the chair on his, so she eats standing and he sits in front of nothing. «¿Vale?» «Vale.» Ramón lies down exactly on the line."
+     }
+    },
+    {
+     "words": [
+      "saber",
+      "decir",
+      "algo",
+      "euro",
+      "hablar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Yo sé algo",
+       "en": "I know something"
+      },
+      "set": "patio",
+      "cast": [
+       "mateo",
+       "ines"
+      ],
+      "beat": "Inés, nine, very serious, sits behind a small table with a box. «Yo sé algo.» It costs one euro. Mateo pays. «La señora Carmen habla con el gato.» «¿Y?» «Y nada.» She closes the box."
+     }
+    },
+    {
+     "words": [
+      "tortilla",
+      "comer",
+      "hacer",
+      "más",
+      "lo"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Más tortilla?",
+       "en": "More tortilla?"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "They ask Paco what is behind the door. He looks at the ceiling, at his shoes. «¿Qué puerta? ¿Tortilla?» Every new question brings another plate, until they can't see him behind the plates. «La hago yo», he says, very small."
+     }
+    },
+    {
+     "words": [
+      "oír",
+      "música",
+      "ahora",
+      "alguien",
+      "dormir"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Lo oyes?",
+       "en": "Do you hear it?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Night, each on his own side, both awake. «No puedo dormir.» «¿Oyes eso?» Music, very old, very low, from behind the door that is nothing. «Ahora hay alguien.» They hold hands across the line, notice it, and let go."
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": {
+    "t": "El primer día",
+    "en": "The first day"
+   },
+   "arc": "Lucía's first day at her new job in Cádiz: the office is empty and there is no job. She tells nobody. Mateo says he is writing a book, which is not true either. And under the door there is light again.",
+   "blocks": [
+    {
+     "words": [
+      "hoy",
+      "mañana",
+      "trabajo",
+      "primero",
+      "hora"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Qué hora es?",
+       "en": "What time is it?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Still dark. Lucía has been sitting there dressed, bag on her knees, for hours. «¿Qué hora es?» Mateo, asleep: «Es la una.» A bit later: «¿Y ahora?» «Las dos.» Then she nods off too. Sun, birds. «¡La hora! ¡Hoy es mi primer día!» She runs out with his jacket on. He turns over: «Yo trabajo mañana.»"
+     }
+    },
+    {
+     "words": [
+      "calle",
+      "oficina",
+      "buscar",
+      "ver",
+      "por"
+     ],
+     "ep": {
+      "title": {
+       "t": "La oficina",
+       "en": "The office"
+      },
+      "set": "street",
+      "cast": [
+       "lucia",
+       "prodavets"
+      ],
+      "beat": "Lucía runs up and down the street with a paper: she is looking for an office. Pilar is sweeping. «¿Ves esa puerta?» «Veo una puerta.» «Es la oficina.» Lucía has walked past it four times. Pilar takes her broom and goes in by the same door."
+     }
+    },
+    {
+     "words": [
+      "trabajar",
+      "jefe",
+      "nadie",
+      "nuevo",
+      "que"
+     ],
+     "ep": {
+      "title": {
+       "t": "No hay nadie",
+       "en": "There's nobody"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "prodavets"
+      ],
+      "beat": "An empty office: boxes, one chair, one phone on the floor. Pilar again, now behind the desk. «El jefe no está. No hay nadie.» «Soy la nueva.» «Yo también soy nueva.» Pilar gives her a box with a plant: her first and last day."
+     }
+    },
+    {
+     "words": [
+      "llamar",
+      "mamá",
+      "gustar",
+      "mucho",
+      "adiós"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sí, mamá",
+       "en": "Yes, mum"
+      },
+      "set": "park",
+      "cast": [
+       "lucia",
+       "boris"
+      ],
+      "beat": "On a park bench, the box on her knees, Lucía's phone rings: mother. «Sí, mamá. El trabajo me gusta mucho.» The more she lies the bigger the boss, the window, the table. She hangs up. Ramón beside her: «Muy bien. ¿Y ahora qué?»"
+     }
+    },
+    {
+     "words": [
+      "libro",
+      "escribir",
+      "creer",
+      "su",
+      "usted"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un libro de gatos",
+       "en": "A book about cats"
+      },
+      "set": "livingroom",
+      "cast": [
+       "mateo",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Carmen walks in without knocking while Mateo is writing. He sits on the notebook. «Escribo un libro.» «¿Usted? No lo creo.» «Es de… gatos.» Carmen looks at him, then at Ramón: «¿Y tú qué crees?» as if waiting for the answer."
+     }
+    },
+    {
+     "words": [
+      "se",
+      "nombre",
+      "él",
+      "ella",
+      "o"
+     ],
+     "ep": {
+      "title": {
+       "t": "Él se llama Manolo",
+       "en": "His name is Manolo"
+      },
+      "set": "patio",
+      "cast": [
+       "paco",
+       "prodavets",
+       "ines",
+       "boris"
+      ],
+      "beat": "Paco calls the cat Manolo, Pilar calls him Príncipe, Inés says Ramón; each of them has just given him breakfast. «¿Es él o ella?» asks Pilar, suddenly unsure. While they argue about his name he eats the third plate."
+     }
+    },
+    {
+     "words": [
+      "cansado",
+      "por qué",
+      "porque",
+      "pregunta",
+      "otro"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Por qué estás aquí?",
+       "en": "Why are you here?"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "mateo",
+       "paco"
+      ],
+      "beat": "Evening. Lucía comes in at the hour office people come home. Mateo asks polite questions about her day and she gets every answer from what stands on the bar: her boss is called… «Se llama… Ramón.» «¿Otra pregunta?» she says, tired. Paco puts tortilla in front of her: he knows."
+     }
+    },
+    {
+     "words": [
+      "luz",
+      "abrir",
+      "nunca",
+      "siempre",
+      "esperar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Hay luz",
+       "en": "There's a light"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "Night. Light under the door. «¿Abres tú?» «Yo nunca abro puertas. Espero.» They push each other forward by turns. When Lucía finally touches the handle the light goes out, and on the other side somebody else's hand lets go of it."
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": {
+    "t": "Lo tuyo y lo mío",
+    "en": "Yours and mine"
+   },
+   "arc": "Living together: one bathroom, one fridge, one floor. A letter without a name comes for Carmen, and she puts it in a box with a hundred others. Mateo talks on the phone about a story, and we begin to see that he is not here by chance.",
+   "blocks": [
+    {
+     "words": [
+      "entrar",
+      "salir",
+      "baño",
+      "minuto",
+      "ya"
+     ],
+     "ep": {
+      "title": {
+       "t": "¡Ya salgo!",
+       "en": "I'm coming out!"
+      },
+      "set": "bathroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Lucía waits with a towel. From inside: «¡Un minuto!» It is the fifth minute like that. When Mateo finally comes out, Carmen walks past both of them in a dressing gown, goes in and locks: «Un minuto.»"
+     }
+    },
+    {
+     "words": [
+      "mío",
+      "tuyo",
+      "pan",
+      "comida",
+      "poner"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿De quién es este pan?",
+       "en": "Whose bread is this?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "Lucía goes through the fridge: this is mine, this is yours. At the back something green on a plate. «No es mío.» «¿Es tuyo?» Nobody will put a hand on it. Ramón takes it with one paw: «Es mío. Es mi comida.»"
+     }
+    },
+    {
+     "words": [
+      "carta",
+      "leer",
+      "sin",
+      "dejar",
+      "cada"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una carta sin nombre",
+       "en": "A letter with no name"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ines"
+      ],
+      "beat": "A letter slides under the door, no name on it, only «Para Carmen». Mateo wants to open it, Lucía finds that terrible and holds it up to the lamp to read it anyway. Inés, in the doorway: «Hay una cada semana.» And holds out her hand for a euro."
+     }
+    },
+    {
+     "words": [
+      "le",
+      "llevar",
+      "caja",
+      "mismo",
+      "persona"
+     ],
+     "ep": {
+      "title": {
+       "t": "La caja",
+       "en": "The box"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Lucía brings Carmen the letter. Carmen does not even look at it: she opens a big box, and it is full of the same envelopes, all closed. «¿Son de la misma persona?» «¿Qué persona?» says Carmen and shuts the box. Ramón: «Yo le leo una, si quieres.»"
+     }
+    },
+    {
+     "words": [
+      "tomar",
+      "tarde",
+      "venir",
+      "después",
+      "vez"
+     ],
+     "ep": {
+      "title": {
+       "t": "Otra vez aquí",
+       "en": "Here again"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco",
+       "mateo"
+      ],
+      "beat": "Eleven in the morning and Lucía is 'at work' behind a newspaper with two holes, on her third coffee. Paco: «¿Otra vez?» «Vengo después del trabajo.» «Pero no es tarde.» Mateo sits down with his back to her newspaper; now neither can leave."
+     }
+    },
+    {
+     "words": [
+      "vivir",
+      "vecino",
+      "piso",
+      "año",
+      "vida"
+     ],
+     "ep": {
+      "title": {
+       "t": "Toda la vida",
+       "en": "All my life"
+      },
+      "set": "stairwell",
+      "cast": [
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "Mateo asks Pilar about the neighbours. She has lived here all her life and tells him everything about every floor, shoes, dinners, dreams, until he says the name Carmen. «¿Carmen? Vive aquí.» First time ever that Pilar has nothing to add, and the lift doors close on her smile."
+     }
+    },
+    {
+     "words": [
+      "móvil",
+      "necesitar",
+      "tiempo",
+      "historia",
+      "todavía"
+     ],
+     "ep": {
+      "title": {
+       "t": "La historia",
+       "en": "The story"
+      },
+      "set": "balcony",
+      "cast": [
+       "mateo",
+       "lucia"
+      ],
+      "beat": "Mateo on the balcony, low voice, to his boss: «Necesito tiempo, Elena. La historia es buena. Todavía no lo sabe nadie.» Lucía comes out with the washing. Without a pause: «Sí, mamá. Yo también. Adiós, mamá.» Lucía, touched, gives him half of her bread."
+     }
+    },
+    {
+     "words": [
+      "mano",
+      "pie",
+      "miedo",
+      "tocar",
+      "grande"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿De quién es esta mano?",
+       "en": "Whose hand is this?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Dark. Both cross the line in secret, she for his chocolate, he for her blanket, and bump into each other. «¿Me tocas el pie?» «No es mi mano.» Light: Carmen stands between them, eating the chocolate. «Buenas noches.» She goes. The front door was locked."
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": {
+    "t": "La cena",
+    "en": "Dinner"
+   },
+   "arc": "With the last of the money they buy one enormous ham. Lucía and Mateo try to cook for two and end up with the whole building at a table with two chairs. Paco almost says who Carmen used to be, and at night the voice behind the door sings Carmen's song, but it is not Carmen's voice.",
+   "blocks": [
+    {
+     "words": [
+      "hambre",
+      "cocina",
+      "lista",
+      "comprar",
+      "huevo"
+     ],
+     "ep": {
+      "title": {
+       "t": "La lista",
+       "en": "The list"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "«Tengo hambre.» «No hay nada.» One egg, sitting alone in the fridge. Lucía writes a shopping list for a proper kitchen; Mateo adds things behind her back. When she reads it out it says bread, eggs, water, guitar."
+     }
+    },
+    {
+     "words": [
+      "mercado",
+      "queso",
+      "jamón",
+      "cuánto",
+      "tres"
+     ],
+     "ep": {
+      "title": {
+       "t": "En el mercado",
+       "en": "At the market"
+      },
+      "set": "market",
+      "cast": [
+       "lucia",
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "Pilar is behind the cheese at the market. Lucía asks how much everything is; Mateo tastes everything. «¿Cuánto es?» «El queso, tres euros. Lo que come él…» Pilar counts. Mateo has already got a whole ham under his arm."
+     }
+    },
+    {
+     "words": [
+      "caro",
+      "pequeño",
+      "bolsa",
+      "cuatro",
+      "verdad"
+     ],
+     "ep": {
+      "title": {
+       "t": "Es muy caro",
+       "en": "It's very expensive"
+      },
+      "set": "street",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "On the way home they do the sums: one very expensive ham, one small bag, four euros left for the week. «Es un jamón pequeño.» It is as tall as she is. «¿Es bueno, verdad?» He tries to carry it like a baby; a dog follows them."
+     }
+    },
+    {
+     "words": [
+      "cena",
+      "invitar",
+      "nuestro",
+      "cuándo",
+      "nos"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Cuándo es la cena?",
+       "en": "When is dinner?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "They want to get past Carmen's door quietly, but a ham is hard to hide. «¿Una cena? ¿Nos invitas?» «No es una…» «¿Cuándo?» She has already told Paco, Inés and Pilar down the stairs. «Nuestro jamón», says Mateo sadly."
+     }
+    },
+    {
+     "words": [
+      "ayudar",
+      "así",
+      "como",
+      "cortar",
+      "fuego"
+     ],
+     "ep": {
+      "title": {
+       "t": "Así no",
+       "en": "Not like that"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Lucía orders, Mateo cuts: «Así no. Así, como yo.» Carmen comes to help, that is, to sit. While they argue about how to cut bread there is smoke behind them. «¿Fuego? ¿Eso es como tú lo haces?» says Carmen and fans it."
+     }
+    },
+    {
+     "words": [
+      "sentar",
+      "sitio",
+      "vino",
+      "plato",
+      "rico"
+     ],
+     "ep": {
+      "title": {
+       "t": "No hay sitio",
+       "en": "There's no room"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "paco",
+       "prodavets"
+      ],
+      "beat": "One table, two chairs, six people. Everybody sits on something: a suitcase, a box, the guitar. There are two plates, so they pass them round like at a bus stop. Paco has brought wine: «¡Qué rico!» he says about the burnt thing, and offers tortilla."
+     }
+    },
+    {
+     "words": [
+      "casado",
+      "novio",
+      "vosotros",
+      "nosotros",
+      "os"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Sois novios?",
+       "en": "Are you a couple?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Carmen, over her glass: «¿Y vosotros? ¿Estáis casados?» «¡No!» both at once. «¿Novios?» «¡No!» «¿Y qué sois?» Silence; they look at each other. «Nosotros… comemos.» Carmen: «Yo os veo muy bien.»"
+     }
+    },
+    {
+     "words": [
+      "cantar",
+      "bonito",
+      "voz",
+      "callar",
+      "antes"
+     ],
+     "ep": {
+      "title": {
+       "t": "Canta muy bonito",
+       "en": "She sings beautifully"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "paco",
+       "carmen"
+      ],
+      "beat": "Everyone else has gone. Paco, warm from the wine, hears Carmen humming: «Canta muy bonito. Antes, ella…» «Paco. Calla.» He fills his own mouth with tortilla. Later, in the dark, Lucía hears the same song behind the door, in another woman's voice."
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": {
+    "t": "¡Genial!",
+    "en": "Great!"
+   },
+   "arc": "A young man in a hoodie arrives in a new car and loves everything: the building, the bar, the cat. Hugo from the company Nido wants to turn the house into a hotel. Carmen says no, and tells only the cat that she owes the bank twenty thousand euros and has one month.",
+   "blocks": [
+    {
+     "words": [
+      "chico",
+      "guapo",
+      "coche",
+      "fuera",
+      "llegar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Llega un chico",
+       "en": "A guy arrives"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "carmen",
+       "ines"
+      ],
+      "beat": "Three heads over the balcony: a car stops down there and a handsome young man gets out. Inés reports like on the radio: «Llega un coche. Sale un chico. Está fuera.» Carmen: «¿Es guapo?» «Lleva una caja.» «Muy guapo», Carmen decides, and goes to put on lipstick."
+     }
+    },
+    {
+     "words": [
+      "encantar",
+      "edificio",
+      "empresa",
+      "genial",
+      "amigo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Hola, amigo",
+       "en": "Hello, friend"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "Hugo comes up the stairs taking photos of cracks and mailboxes. «¡Me encanta el edificio! ¡Genial!» He calls Mateo «amigo», the lift «amigo». The lift door falls off. «¡Genial!» Pilar: «¿Es de una empresa o está mal?»"
+     }
+    },
+    {
+     "words": [
+      "vender",
+      "bar",
+      "negocio",
+      "mejor",
+      "pensar"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Vendes el bar?",
+       "en": "Are you selling the bar?"
+      },
+      "set": "bartapas",
+      "cast": [
+       "dima",
+       "paco"
+      ],
+      "beat": "Hugo asks Paco if he sells the bar. Paco cannot say no: «No… sí… es un negocio… pienso…» He gives him tortilla, then a second one, to win time. Hugo writes down 'yes'. «No, no, es solo tortilla», says Paco to the closed door."
+     }
+    },
+    {
+     "words": [
+      "hotel",
+      "millón",
+      "viejo",
+      "hasta",
+      "luego"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un hotel",
+       "en": "A hotel"
+      },
+      "set": "patio",
+      "cast": [
+       "dima",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Hugo offers Carmen a million euros and shows her his little cardboard hotel. She walks round it slowly with her fan, picks up the tiny plastic lady at the pool. «¿Soy yo?» «Es viejo, el edificio», says Hugo. «Yo también. Hasta luego.» She keeps the little lady."
+     }
+    },
+    {
+     "words": [
+      "tarjeta",
+      "número",
+      "perfecto",
+      "oportunidad",
+      "quizá"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mi número",
+       "en": "My number"
+      },
+      "set": "plaza",
+      "cast": [
+       "dima",
+       "lucia"
+      ],
+      "beat": "Lucía sits in the square at eleven in the morning, 'working'. Hugo sits down at her table: «Tú y yo, ¡perfecto!» He gives her his card, «Es una oportunidad», and writes his number on it, although it is printed there. «Ya tengo trabajo», she says too loudly. «Quizá…» he says and leaves her the bill."
+     }
+    },
+    {
+     "words": [
+      "banco",
+      "mes",
+      "veinte",
+      "mil",
+      "deber"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un mes",
+       "en": "One month"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "boris"
+      ],
+      "beat": "Carmen alone with the cat and a letter from the bank. For once she does not act. «Debo veinte mil euros, Ramón. Tengo un mes.» «¿Y qué vas a hacer?» he asks. «No sé qué voy a hacer», she says, right on time, and gives him her dinner."
+     }
+    },
+    {
+     "words": [
+      "último",
+      "quedar",
+      "lunes",
+      "claro",
+      "entonces"
+     ],
+     "ep": {
+      "title": {
+       "t": "El último día",
+       "en": "The last day"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Sunday is the last day of the week they agreed on. Two suitcases stand by the door since the morning. «Entonces… el lunes te vas.» «Claro. ¿Y tú?» «Claro.» Both unpack behind the other's back. At night two empty suitcases: «Me quedo hasta el lunes.» «¿Qué lunes?»"
+     }
+    },
+    {
+     "words": [
+      "secreto",
+      "guardar",
+      "detrás",
+      "pared",
+      "entre"
+     ],
+     "ep": {
+      "title": {
+       "t": "Todos tienen un secreto",
+       "en": "Everyone has a secret"
+      },
+      "set": "bedroom",
+      "cast": [
+       "ines",
+       "boris"
+      ],
+      "beat": "Inés in bed with a torch and her notebook: Mateo has a secret, Lucía has a secret, grandfather has one and it smells of onion. She draws the flat: here the door, here the wall. «Y detrás de la pared…» she draws Carmen's flat. Ramón, between her feet: «Muy bien. ¿Y ahora?» She turns off the light."
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": {
+    "t": "Domingo",
+    "en": "Sunday"
+   },
+   "arc": "A Sunday at the beach with everybody. Pilar thinks she knows Carmen's face from somewhere, Lucía's family is all doctors, Inés's mother is far away on a ship, and a man on a small boat has been looking at Carmen since the morning, or for much longer.",
+   "blocks": [
+    {
+     "words": [
+      "domingo",
+      "sol",
+      "mar",
+      "calor",
+      "gente"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mucho calor",
+       "en": "Very hot"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Too hot to sit, too hot to argue. Mateo fans himself with the fridge door. «Hoy es domingo. Hay sol. Hay mar.» «Hay gente», says Lucía. Carmen appears with a hat like an umbrella and three bags: «¿Vamos?» Nobody has invited anybody."
+     }
+    },
+    {
+     "words": [
+      "frío",
+      "azul",
+      "dentro",
+      "correr",
+      "segundo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Está fría",
+       "en": "It's cold"
+      },
+      "set": "beach",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Mateo says the sea is wonderful, with one toe in it. «¿Está fría?» «No. Es azul.» He needs a second. And another second. Lucía runs past him, straight in, screams, and tells him with blue lips: «Está muy bien. Ven dentro.»"
+     }
+    },
+    {
+     "words": [
+      "parecer",
+      "famoso",
+      "conocer",
+      "cara",
+      "mundo"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Nos conocemos?",
+       "en": "Do we know each other?"
+      },
+      "set": "beach",
+      "cast": [
+       "carmen",
+       "prodavets"
+      ],
+      "beat": "Pilar sells cold drinks on the beach and stops in front of Carmen's sunshade. «Su cara… ¿Usted es famosa? Se parece a…» «Todo el mundo se parece a alguien.» Carmen pulls the hat down to her chin and buys all the ice cream so that Pilar has to go."
+     }
+    },
+    {
+     "words": [
+      "familia",
+      "padre",
+      "hermano",
+      "mayor",
+      "médico"
+     ],
+     "ep": {
+      "title": {
+       "t": "Todos son médicos",
+       "en": "They're all doctors"
+      },
+      "set": "beach",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Lucía gets a photo from home: father, doctor; mother, doctor; big brother, doctor, on a horse. «¿Y tú?» «Yo soy… la hermana.» Mateo looks at the photo for a long time. «Él también parece médico.» He means the horse. She laughs with her nose, for the first time."
+     }
+    },
+    {
+     "words": [
+      "madre",
+      "abuela",
+      "hijo",
+      "lejos",
+      "volver"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mi madre está lejos",
+       "en": "My mother is far away"
+      },
+      "set": "beach",
+      "cast": [
+       "ines",
+       "paco"
+      ],
+      "beat": "Inés builds a ship in the sand, with the exact number of windows. Her mother works on one. «Está lejos. ¿Cuándo vuelve?» «¿Mi hija? Vuelve… mañana. ¿Tortilla?» says Paco. Inés eats it and draws one more window."
+     }
+    },
+    {
+     "words": [
+      "barco",
+      "hombre",
+      "mirar",
+      "hacia",
+      "desde"
+     ],
+     "ep": {
+      "title": {
+       "t": "El hombre del barco",
+       "en": "The man on the boat"
+      },
+      "set": "beach",
+      "cast": [
+       "ines",
+       "boris",
+       "ded"
+      ],
+      "beat": "Inés has a telescope made of newspaper. Out there a small boat, on it an old man who looks here, always here. «¿Desde cuándo?» «Desde siempre», says Ramón. The man lifts his cap towards somebody. Inés turns round: behind her there is only Carmen, and Carmen is looking hard at an ice cream."
+     }
+    },
+    {
+     "words": [
+      "perder",
+      "zapato",
+      "encontrar",
+      "ropa",
+      "cosa"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Dónde está mi zapato?",
+       "en": "Where is my shoe?"
+      },
+      "set": "beach",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "Time to go home and Mateo has one shoe. They look everywhere, under every towel, in every bag. «No encuentro mi zapato. Es mi zapato bueno.» «¿Y este no es bueno?» The other shoe sails out to sea with a crab in it. Ramón: «Yo lo veo. Pero nadie me pregunta.»"
+     }
+    },
+    {
+     "words": [
+      "cerca",
+      "casi",
+      "ojo",
+      "momento",
+      "cielo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Algo en el ojo",
+       "en": "Something in your eye"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Evening, sand in their hair. «Tienes algo en el ojo.» «¿Aquí?» «No, más cerca.» For a moment the whole sky holds its breath, and they are almost… «Buenas noches», says Carmen from the next balcony, eating their ham. «Yo no veo nada.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": {
+    "t": "Las llaves",
+    "en": "The keys"
+   },
+   "arc": "Operation Door. Inés has a plan and a price. They steal ten keys, hide under a bed and follow the cat. Carmen is always one step ahead, and gives them, with a smile, a key that opens the rubbish room.",
+   "blocks": [
+    {
+     "words": [
+      "idea",
+      "plan",
+      "acuerdo",
+      "conmigo",
+      "entender"
+     ],
+     "ep": {
+      "title": {
+       "t": "El plan",
+       "en": "The plan"
+      },
+      "set": "patio",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ines"
+      ],
+      "beat": "Inés has drawn a plan with arrows. Mateo talks to Carmen, Lucía looks for the key, the cat waits outside. «¿De acuerdo?» «¿Y tú?» «Yo soy la idea.» They sign. Mateo has not understood anything: «Entiendo todo. ¿Voy contigo o conmigo?»"
+     }
+    },
+    {
+     "words": [
+      "cuál",
+      "probar",
+      "ninguno",
+      "ni",
+      "diez"
+     ],
+     "ep": {
+      "title": {
+       "t": "Diez llaves",
+       "en": "Ten keys"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ines"
+      ],
+      "beat": "A box with ten keys, borrowed from Paco. «¿Cuál es?» «Prueba esta.» Ni esta, ni esta. Every key makes a new noise and none opens the door. The tenth goes in, turns, and stays in there. Lucía slowly puts the box behind her back."
+     }
+    },
+    {
+     "words": [
+      "pedir",
+      "ti",
+      "mí",
+      "poco",
+      "escuchar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un poco de leche",
+       "en": "A little milk"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "The plan starts: Lucía rings at Carmen's and asks for a little milk so Mateo can slip in behind her. «¿Para ti?» «Para mí.» «¿Más?» «Un poco.» Carmen fills her a glass, a cup, a pot, very slowly, and never once looks round, but says: «Escucha. ¿No oyes algo?»"
+     }
+    },
+    {
+     "words": [
+      "bajo",
+      "mover",
+      "cabeza",
+      "ahí",
+      "silencio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Bajo la cama",
+       "en": "Under the bed"
+      },
+      "set": "bedroom",
+      "cast": [
+       "mateo",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Mateo lies under Carmen's bed among a hundred shoes. Carmen sits down on it, right over his head, and phones: «No, nada. Hay un hombre bajo mi cama. Sí, ahí.» Ramón puts his nose in: «No te muevas. Lo haces muy mal.»"
+     }
+    },
+    {
+     "words": [
+      "dios",
+      "sentir",
+      "explicar",
+      "malo",
+      "razón"
+     ],
+     "ep": {
+      "title": {
+       "t": "Lo siento",
+       "en": "I'm sorry"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Carmen lifts the blanket. «Explícame esto.» «Dios mío… busco a Ramón.» Ramón is on Carmen's knees. «¿Hay una buena razón?» «Hay una mala», says Lucía from the wardrobe. Carmen thinks it over: «La mala me gusta más.»"
+     }
+    },
+    {
+     "words": [
+      "cuenta",
+      "cerveza",
+      "cinco",
+      "seis",
+      "menos"
+     ],
+     "ep": {
+      "title": {
+       "t": "La cuenta",
+       "en": "The bill"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco",
+       "mateo"
+      ],
+      "beat": "Lucía wants to pay, for once. «Son cinco cervezas.» Paco: «No, no. Seis menos seis.» She puts money on the bar, he puts it back in her pocket, she in his apron, he in the cat. Behind him on a shelf there is a thick book: twenty years of unpaid bills."
+     }
+    },
+    {
+     "words": [
+      "regalo",
+      "sorpresa",
+      "basura",
+      "abajo",
+      "reír"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un regalo",
+       "en": "A present"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Carmen brings a present in a small box: a key. «¿La llave?» «Una llave.» They run to the door: no. It opens a small door downstairs, behind it the rubbish. A note on the bin, in beautiful writing: «Sorpresa.» From above, somebody laughs for a long time."
+     }
+    },
+    {
+     "words": [
+      "seguir",
+      "cuidado",
+      "animal",
+      "camino",
+      "saltar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sigue al gato",
+       "en": "Follow the cat"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "Every night at the same hour Ramón goes out. «Sigue al gato.» «Es solo un animal.» He walks along the wall, waits politely for them, jumps. «Cuidado. ¿Saltáis o no?» They don't. Last picture: a window, film light on his face: «Buenas noches, Carmen.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": {
+    "t": "Anoche",
+    "en": "Last night"
+   },
+   "arc": "What happened last night? Mateo wakes up in the wrong place, Inés tells the truth about the house in front of her class, and a photo of a beautiful young woman goes from hand to hand. Lucía discovers Paco's secret language: tortilla means a lie.",
+   "blocks": [
+    {
+     "words": [
+      "ayer",
+      "anoche",
+      "pasar",
+      "recordar",
+      "seguro"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Qué pasó anoche?",
+       "en": "What happened last night?"
+      },
+      "set": "patio",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ines"
+      ],
+      "beat": "Mateo wakes up in the patio in a flower pot, one shoe. «¿Qué pasó?» «Ayer seguiste al gato.» «¿Seguro?» He remembers nothing after the wall. Inés has photos and a price list. In the last one he is asking the lift for its telephone number."
+     }
+    },
+    {
+     "words": [
+      "jueves",
+      "colegio",
+      "clase",
+      "profesor",
+      "niño"
+     ],
+     "ep": {
+      "title": {
+       "t": "Los jueves soy profesora",
+       "en": "On Thursdays I'm a teacher"
+      },
+      "set": "classroom",
+      "cast": [
+       "ines",
+       "prodavets"
+      ],
+      "beat": "School. The teacher is ill and in comes Pilar. «¿Usted también es profesora?» «Los jueves.» Today every child talks about one thing. The others have a horse, a boat, a hamster. Inés unrolls a map: «Mi casa. Hay una puerta.» The class goes very quiet."
+     }
+    },
+    {
+     "words": [
+      "mentira",
+      "contar",
+      "ellos",
+      "foto",
+      "mujer"
+     ],
+     "ep": {
+      "title": {
+       "t": "Todo mentira",
+       "en": "All lies"
+      },
+      "set": "classroom",
+      "cast": [
+       "ines",
+       "prodavets"
+      ],
+      "beat": "Inés presents her neighbours to the class, one picture each: «Él cuenta que escribe. Ella cuenta que trabaja. Mi abuelo cuenta que todo está bien.» Last comes an old photo she found in the lift: a beautiful woman in a crown. Pilar drops her chalk: «¿Quién es esa mujer?»"
+     }
+    },
+    {
+     "words": [
+      "joven",
+      "hermoso",
+      "sacar",
+      "esconder",
+      "tan"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tan joven",
+       "en": "So young"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "ines"
+      ],
+      "beat": "Paco sees the photo in Inés's hand. «¿De dónde la sacaste?» So young, so beautiful. He has to hide it quickly: under his apron, under a plate, in the bread. A customer orders bread. Paco has to eat round the photo, crying a little: the onion, he says."
+     }
+    },
+    {
+     "words": [
+      "vestido",
+      "rojo",
+      "color",
+      "responder",
+      "descubrir"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tortilla",
+       "en": "Tortilla"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco",
+       "mateo"
+      ],
+      "beat": "Lucía in a terrible red dress. «Paco, ¿te gusta mi vestido?» «Sí. ¿Tortilla?» She stops. She has discovered something. «¿Cómo te llamas?» «Paco.» No tortilla. «¿Te gusta el color?» «Mucho. ¿Tortilla?» He puts both hands over his mouth."
+     }
+    },
+    {
+     "words": [
+      "preguntar",
+      "siete",
+      "ocho",
+      "lleno",
+      "tanto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ocho preguntas",
+       "en": "Eight questions"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco"
+      ],
+      "beat": "The interview. One question, one plate. «¿Carmen es famosa?» Tortilla. «¿Hay una persona detrás de la puerta?» Tortilla. After seven plates Lucía is so full she cannot ask the eighth. Paco, wet with sweat: «¿Otra pregunta?» «No puedo tanto.»"
+     }
+    },
+    {
+     "words": [
+      "empezar",
+      "página",
+      "palabra",
+      "mitad",
+      "terminar"
+     ],
+     "ep": {
+      "title": {
+       "t": "La primera página",
+       "en": "The first page"
+      },
+      "set": "livingroom",
+      "cast": [
+       "mateo",
+       "boris"
+      ],
+      "beat": "Mateo has to write at last. He begins with one word: «Ella». He looks at it. He takes it out. He makes coffee. He sharpens the pencil. Half a page, then Ramón sits down on it. Mateo thanks him. Hours later: «Terminé.» The page says «Ella.»"
+     }
+    },
+    {
+     "words": [
+      "falta",
+      "robar",
+      "haber",
+      "oscuro",
+      "policía"
+     ],
+     "ep": {
+      "title": {
+       "t": "Falta una foto",
+       "en": "A photo is missing"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "boris"
+      ],
+      "beat": "Somewhere dark, with one candle, an old album: one photo is missing. We see only Carmen's hands. «Me han robado.» She lifts the phone to call the police, thinks of what they would find here, and puts it down. Ramón, very interested in the ceiling: «Yo no he sido.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": {
+    "t": "Todos lo sabían",
+    "en": "Everyone knew"
+   },
+   "arc": "Lucía's lie falls down. She tells the truth to a stranger on a bench, a tree is full of spies, and her mother wants to see the office on video. Paco's bar becomes an office for ten minutes. When she finally admits it, everybody already knew.",
+   "blocks": [
+    {
+     "words": [
+      "viernes",
+      "temprano",
+      "levantar",
+      "despertar",
+      "nueve"
+     ],
+     "ep": {
+      "title": {
+       "t": "A las nueve",
+       "en": "At nine"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Friday, early. Lucía gets up in the dark for the job she hasn't got, jacket on top, pyjamas below. Mateo, half asleep: «Son las nueve.» «¿Ya?» «No. Pero te despiertas mejor.» At the door she notices she is wearing two different shoes, and goes anyway: who is going to see them?"
+     }
+    },
+    {
+     "words": [
+      "triste",
+      "extraño",
+      "consejo",
+      "alguno",
+      "llorar"
+     ],
+     "ep": {
+      "title": {
+       "t": "En el banco",
+       "en": "On the bench"
+      },
+      "set": "park",
+      "cast": [
+       "lucia",
+       "ded"
+      ],
+      "beat": "An old man with a cap sits down on her bench and says nothing for a long time. So she says it: there is no job, she is not all right, nobody knows. She cries a little. «¿Tiene algún consejo?» He thinks. «El pan está mejor por la mañana.» We know him from the boat."
+     }
+    },
+    {
+     "words": [
+      "allí",
+      "árbol",
+      "espalda",
+      "exactamente",
+      "mientras"
+     ],
+     "ep": {
+      "title": {
+       "t": "Detrás del árbol",
+       "en": "Behind the tree"
+      },
+      "set": "park",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Mateo has followed Carmen to the park to see what she does. He hides behind a tree and finds Lucía there on her bench. While he watches Lucía, he feels a fan on his shoulder: Carmen, behind the same tree. «¿Qué ves?» «Exactamente lo mismo que tú.» Nobody moves."
+     }
+    },
+    {
+     "words": [
+      "tal",
+      "reunión",
+      "duro",
+      "importante",
+      "contento"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una reunión importante",
+       "en": "An important meeting"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "«¿Qué tal hoy?» He knows; she doesn't know he knows. He gives her chances: a hard day? tired feet? She builds higher: an important meeting, her boss very pleased, a prize. «¿Y el banco?» slips out. «¿Qué banco?» «El banco. El del dinero.» Both chew."
+     }
+    },
+    {
+     "words": [
+      "sábado",
+      "vídeo",
+      "llamada",
+      "matar",
+      "imposible"
+     ],
+     "ep": {
+      "title": {
+       "t": "Por vídeo",
+       "en": "On video"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "paco"
+      ],
+      "beat": "Lucía's phone: mother. «¿Un vídeo? ¿El sábado? ¿Mi oficina?» She agrees to everything in a high voice and hangs up. «Me mata. Es imposible.» Mateo looks at the wall, at the table, at Paco with a napkin on his shoulder. Paco puts the napkin down and sits up straight: «¿A qué hora empiezo?»"
+     }
+    },
+    {
+     "words": [
+      "ordenador",
+      "papel",
+      "trabajador",
+      "director",
+      "normal"
+     ],
+     "ep": {
+      "title": {
+       "t": "La oficina de Paco",
+       "en": "Paco's office"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "mateo",
+       "paco",
+       "ines"
+      ],
+      "beat": "The bar turns into an office: hams covered with paper, a computer made of a pizza box, Mateo in a tie, tied like a shoe. «Yo soy el director.» «No, tú eres un trabajador normal.» Inés has already sat down in the director's chair and does not intend to move."
+     }
+    },
+    {
+     "words": [
+      "tranquilo",
+      "realidad",
+      "acabar",
+      "preocupar",
+      "perdón"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mamá, tranquila",
+       "en": "Relax, mum"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "The call. Everything works for one minute. Then Carmen walks through the picture: «Paco, una cerveza.» Then a ham falls. Lucía looks at the little screen and stops. «Mamá. No tengo trabajo. En realidad se acabó el primer día. Perdón.» Long silence in the phone. «No te preocupes tú», we read on her face."
+     }
+    },
+    {
+     "words": [
+      "pues",
+      "además",
+      "culpa",
+      "limpiar",
+      "hecho"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ya lo sabíamos",
+       "en": "We already knew"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco",
+       "prodavets"
+      ],
+      "beat": "She turns round: «Tengo que deciros algo.» «Ya lo sabíamos.» All of them. «¿Desde cuándo?» Pilar: «Yo limpio esa oficina.» «Además, el primer día volviste con una caja», says Paco. «¿Hay más secretos?» asks Lucía. Everybody looks into their glass."
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": {
+    "t": "El crimen de la tortilla",
+    "en": "The tortilla crime"
+   },
+   "arc": "Somebody has stolen the tortilla Paco made for the town's big contest. Inspector Inés investigates, everybody has a bad alibi, and Judge Carmen sends the wrong man to prison, that is, to the bathroom. While all are busy, Paco signs a paper from Hugo without reading it.",
+   "blocks": [
+    {
+     "words": [
+      "crimen",
+      "víctima",
+      "sangre",
+      "muerto",
+      "desaparecer"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Está muerto?",
+       "en": "Is he dead?"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "ines"
+      ],
+      "beat": "Paco lies on the floor of the bar next to something red. «¿Está muerto?» Inés puts a finger into the red and tastes it: not blood, tomato. She writes it down all the same: «Hay una víctima.» Paco opens one eye: «Mi tortilla. Ha desaparecido.» On the bar, an empty plate, still warm."
+     }
+    },
+    {
+     "words": [
+      "investigar",
+      "testigo",
+      "respuesta",
+      "tonto",
+      "caso"
+     ],
+     "ep": {
+      "title": {
+       "t": "El testigo",
+       "en": "The witness"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "boris"
+      ],
+      "beat": "Inés questions Ramón, the only witness, under a lamp. He confesses everything in order: who, when, with which fork. «Fue Carmen, a las nueve.» «Miau, miau», she writes. «El testigo no tiene respuesta.» «Eres muy lista para todo menos para esto», he says and would like a lawyer."
+     }
+    },
+    {
+     "words": [
+      "martes",
+      "miércoles",
+      "hospital",
+      "durante",
+      "tienda"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Dónde estaba usted?",
+       "en": "Where were you?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ines",
+       "prodavets"
+      ],
+      "beat": "Pilar's alibi. «¿Dónde estaba el martes?» «El martes, en la tienda.» «¿Y el miércoles?» «Durante el día en el hospital, después en la oficina.» The list gets longer than Inés's page. «¿Y usted cuándo duerme?» Pilar stops, thinks about it for the first time in years."
+     }
+    },
+    {
+     "words": [
+      "prueba",
+      "sucio",
+      "limpio",
+      "dedo",
+      "boca"
+     ],
+     "ep": {
+      "title": {
+       "t": "La prueba",
+       "en": "The proof"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ines",
+       "mateo"
+      ],
+      "beat": "Mateo comes home at the wrong moment, chewing. «Los dedos.» Dirty. «La boca.» He opens it a very little. «Es queso.» Inés lifts something yellow from his beard with two fingers and puts it into a bag: «Prueba número uno.» It is cheese. She writes 'tortilla' on the bag."
+     }
+    },
+    {
+     "words": [
+      "juez",
+      "juicio",
+      "abogado",
+      "defender",
+      "justicia"
+     ],
+     "ep": {
+      "title": {
+       "t": "El juicio",
+       "en": "The trial"
+      },
+      "set": "patio",
+      "cast": [
+       "carmen",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Trial in the patio. Carmen is the judge and has already put on a black dress. Lucía defends Mateo: «Es tonto, pero no roba.» «Gracias, abogada.» The judge asks questions only about the taste: was it good? a little more salt? Lucía looks at the judge for a moment too long."
+     }
+    },
+    {
+     "words": [
+      "cárcel",
+      "libre",
+      "condición",
+      "regla",
+      "romper"
+     ],
+     "ep": {
+      "title": {
+       "t": "La cárcel",
+       "en": "The prison"
+      },
+      "set": "bathroom",
+      "cast": [
+       "ines",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Verdict: prison until dinner. The bathroom is the prison, and the rule is no songs. Mateo lies in the empty bath like a king, with a pillow and the hot water, and does not want to be free. Outside a queue grows. Carmen: «Bueno. Rompo la regla. ¡Libre!» «No, gracias.»"
+     }
+    },
+    {
+     "words": [
+      "firmar",
+      "contrato",
+      "línea",
+      "detalle",
+      "rápido"
+     ],
+     "ep": {
+      "title": {
+       "t": "Firma aquí",
+       "en": "Sign here"
+      },
+      "set": "bartapas",
+      "cast": [
+       "dima",
+       "paco"
+      ],
+      "beat": "Everyone is at the trial, so Hugo finds Paco alone and sad. «¿Un contrato? ¿Lo leo?» «Es solo un detalle. Una línea.» He holds out the pen, very fast, very friendly, and Paco cannot say no. He signs. «¿Lo has leído?» «Claro. ¿Tortilla?» There is none. He looks at the plate, then at the paper."
+     }
+    },
+    {
+     "words": [
+      "suelo",
+      "cerrar",
+      "resolver",
+      "tras",
+      "verdadero"
+     ],
+     "ep": {
+      "title": {
+       "t": "Caso cerrado",
+       "en": "Case closed"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ines",
+       "lucia"
+      ],
+      "beat": "Night. Inés follows little yellow bits across the floor, up the stairs, through the flat, to the locked door: they go on behind it. She lies down and looks under. A fork. She knows now who the real thief is, writes «Caso cerrado», and asks Lucía for two euros."
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": {
+    "t": "Un trabajo nuevo",
+    "en": "A new job"
+   },
+   "arc": "Hugo calls: he needs somebody like Lucía. She goes in Carmen's shoes, says she speaks everything, and gets the job. One day she is happy. Then she opens the file of the project she is to work on and sees her own balcony.",
+   "blocks": [
+    {
+     "words": [
+      "teléfono",
+      "sonar",
+      "contestar",
+      "interesante",
+      "ofrecer"
+     ],
+     "ep": {
+      "title": {
+       "t": "Suena el teléfono",
+       "en": "The phone rings"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "The phone rings and Lucía knows the number: Hugo. She lets it ring so as not to seem interested; Mateo answers for her as her secretary, in a voice like a queen. «Le ofrece un trabajo muy interesante.» «¿Cuánto?» he asks into the phone. She takes it from him with her foot."
+     }
+    },
+    {
+     "words": [
+      "prestar",
+      "elegir",
+      "estilo",
+      "negro",
+      "blanco"
+     ],
+     "ep": {
+      "title": {
+       "t": "Blanco o negro",
+       "en": "White or black"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "carmen"
+      ],
+      "beat": "Carmen lends her clothes for the interview: for each jacket there is a story she won't finish. «Blanco no. Negro… no.» In the end Lucía stands there like a star from another century. «Es mi estilo», says Carmen. «Ahora elige tú», and hands her the only thing left: the same shoes."
+     }
+    },
+    {
+     "words": [
+      "puesto",
+      "experiencia",
+      "inglés",
+      "francés",
+      "nivel"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Habla usted inglés?",
+       "en": "Do you speak English?"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "dima"
+      ],
+      "beat": "Interview, both on big rubber balls. «¿Experiencia?» «Mucha.» «¿Inglés?» «Buen nivel.» Hugo hands her a page in English. She reads it for a long time, nods, even laughs once. He turns the page the right way up. «¿Y francés?» «Mejor.» «¡Genial! El puesto es tuyo.»"
+     }
+    },
+    {
+     "words": [
+      "equipo",
+      "energía",
+      "objetivo",
+      "futuro",
+      "éxito"
+     ],
+     "ep": {
+      "title": {
+       "t": "El equipo",
+       "en": "The team"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "dima",
+       "prodavets"
+      ],
+      "beat": "First morning. On the walls: ENERGÍA, ÉXITO, FUTURO. Hugo has the team stand in a circle, and each says a goal for the day. Pilar, cleaning cloth in hand, is in the circle too: «Mi objetivo es limpiar esto»: the window. Applause. Lucía: «El mío es… ¿una silla?»"
+     }
+    },
+    {
+     "words": [
+      "máquina",
+      "sistema",
+      "funcionar",
+      "internet",
+      "mensaje"
+     ],
+     "ep": {
+      "title": {
+       "t": "La máquina",
+       "en": "The machine"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "prodavets"
+      ],
+      "beat": "Lucía has no internet, no chair and a message every four seconds: «¡Hola, equipo!» She fights with the big machine, thinking it is the printer. It works at last and gives her a coffee, on her paper. Pilar kicks it once, softly, on the left: «El sistema funciona así.»"
+     }
+    },
+    {
+     "words": [
+      "ganar",
+      "celebrar",
+      "fiesta",
+      "suerte",
+      "copa"
+     ],
+     "ep": {
+      "title": {
+       "t": "Suerte",
+       "en": "Luck"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "mateo",
+       "paco"
+      ],
+      "beat": "Lucía has a real job and pays for the first time, or tries to. «¡Hay que celebrar!» Paco makes a party for three with paper hats. Mateo lifts his glass: «¿Y qué empresa es?» «Nido.» Paco lets a plate fall. «¿Tortilla?» he says to nobody."
+     }
+    },
+    {
+     "words": [
+      "proyecto",
+      "documento",
+      "información",
+      "privado",
+      "archivo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Es privado",
+       "en": "It's private"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "dima"
+      ],
+      "beat": "Hugo puts a grey file on her table, two fingers on it: «Es tu proyecto. Pero es privado.» «¿Qué es?» «Un edificio viejo. ¡Genial! Sale la gente, entra el hotel.» «¿Qué gente?» «Cuatro señoras y un gato.» She laughs with him. The file stays closed till he has gone."
+     }
+    },
+    {
+     "words": [
+      "dirección",
+      "reconocer",
+      "imagen",
+      "propio",
+      "sentido"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mi propia casa",
+       "en": "My own house"
+      },
+      "set": "office",
+      "cast": [
+       "lucia"
+      ],
+      "beat": "Lucía alone, evening. She opens the file: a street, a number, an address she writes on her own letters. «No tiene sentido.» In the photo a fat cat looks straight at her from the balcony, and beside him, very small, someone hangs out washing. She recognises her own socks."
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": {
+    "t": "La reunión",
+    "en": "The meeting"
+   },
+   "arc": "A meeting of all the neighbours: sell or not sell? First they need a president. Paco promises everything to everybody, the cat has the last vote, Hugo shows his film with happy people, and Lucía spends the whole evening behind a plant.",
+   "blocks": [
+    {
+     "words": [
+      "comunidad",
+      "miembro",
+      "nota",
+      "mandar",
+      "tercero"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una nota en la puerta",
+       "en": "A note on the door"
+      },
+      "set": "stairwell",
+      "cast": [
+       "carmen",
+       "prodavets",
+       "ines"
+      ],
+      "beat": "A note by the lift: meeting of the community today. Under it other people have written. Third floor: «¿Quién manda aquí?» First floor: «Yo no.» Second floor, in a child's hand: «¿Hay comida?» Carmen reads it all, takes the pen, corrects one accent and signs as a member 'since always'."
+     }
+    },
+    {
+     "words": [
+      "presidente",
+      "elección",
+      "votar",
+      "contra",
+      "partido"
+     ],
+     "ep": {
+      "title": {
+       "t": "El presidente",
+       "en": "The president"
+      },
+      "set": "patio",
+      "cast": [
+       "paco",
+       "prodavets",
+       "carmen"
+      ],
+      "beat": "Nobody wants to be president, so there must be an election. Pilar against Paco. «Yo no quiero», says Paco. «¿Votáis contra mí?» asks Pilar, hurt. «No, contra él.» «¡Gracias!» says Paco. Carmen has a party of her own, with one member."
+     }
+    },
+    {
+     "words": [
+      "prometer",
+      "cambiar",
+      "político",
+      "gobierno",
+      "pueblo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Lo prometo",
+       "en": "I promise"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "ines"
+      ],
+      "beat": "Paco on a chair, his first speech, a towel for a flag. «Cambiaré el…» What do you want? A lift? «Lo prometo.» Less noise? More music? «Lo prometo.» Inés writes a list: the two things cannot both be done. «Eso es política», he says, very surprised. «¿El gobierno es esto?»"
+     }
+    },
+    {
+     "words": [
+      "voto",
+      "mayoría",
+      "derecho",
+      "repetir",
+      "total"
+     ],
+     "ep": {
+      "title": {
+       "t": "El último voto",
+       "en": "The last vote"
+      },
+      "set": "patio",
+      "cast": [
+       "paco",
+       "prodavets",
+       "ines",
+       "boris"
+      ],
+      "beat": "They count: two for Paco, two for Pilar. «No hay mayoría.» «Repetimos.» Two and two. Someone in the house has not voted: Ramón. Has he the right? A plate of ham left, a plate of cheese right. He walks slowly past both, sits down on the ballot box and falls asleep. Total: president Ramón."
+     }
+    },
+    {
+     "words": [
+      "presentar",
+      "ciudad",
+      "centro",
+      "precio",
+      "mejorar"
+     ],
+     "ep": {
+      "title": {
+       "t": "El centro de la ciudad",
+       "en": "The centre of town"
+      },
+      "set": "patio",
+      "cast": [
+       "dima",
+       "carmen",
+       "prodavets"
+      ],
+      "beat": "Hugo presents: a cloth on the wall, pictures of the town centre, white, empty, clean, everyone smiling with a glass. «Vamos a mejorar Cádiz.» «¿Dónde está el bar?» «¡Aquí! Bajo el agua.» It is a swimming pool. «¿Y nosotros?» «El precio es genial.» Carmen: «En la foto no hay nadie viejo.»"
+     }
+    },
+    {
+     "words": [
+      "discutir",
+      "opinión",
+      "gritar",
+      "respeto",
+      "orden"
+     ],
+     "ep": {
+      "title": {
+       "t": "Más respeto",
+       "en": "More respect"
+      },
+      "set": "patio",
+      "cast": [
+       "paco",
+       "prodavets",
+       "carmen"
+      ],
+      "beat": "All of them at once. Paco for the lift, Pilar against the noise of people who are against the noise, somebody is still shouting about 1998. «¡Un poco de orden!» shouts the only one who has not said anything. «En mi opinión…» begins Carmen, and it goes quiet, and she eats her olive first."
+     }
+    },
+    {
+     "words": [
+      "planta",
+      "cubrir",
+      "evitar",
+      "raro",
+      "flor"
+     ],
+     "ep": {
+      "title": {
+       "t": "La planta",
+       "en": "The plant"
+      },
+      "set": "patio",
+      "cast": [
+       "lucia",
+       "mateo",
+       "dima"
+      ],
+      "beat": "Hugo must not see Lucía here, the others must not know she works for him. So since the beginning she has been standing behind a plant, flowers in her hair. The plant moves to the right when Hugo moves to the right. «Qué planta tan rara», says Mateo and gives it some water."
+     }
+    },
+    {
+     "words": [
+      "decidir",
+      "fecha",
+      "contrario",
+      "enemigo",
+      "sobre"
+     ],
+     "ep": {
+      "title": {
+       "t": "Hasta esa fecha",
+       "en": "Until that date"
+      },
+      "set": "stairwell",
+      "cast": [
+       "carmen",
+       "dima"
+      ],
+      "beat": "The rest are still arguing below. Hugo to Carmen, for once quietly: he has talked to the bank. He knows the amount and he knows the date. «No soy tu enemigo. Al contrario.» «Todavía no lo he decidido», says Carmen. Her hand, on the stair rail, is not quite still. Above them, a plant is listening."
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": {
+    "t": "No es una cita",
+    "en": "It's not a date"
+   },
+   "arc": "Mateo asks Lucía out, and both insist that it is not a date. In the restaurant each wants to confess one thing, and both choose the same second. In the rain they almost say it. At home the locked door has a golden key in it: Carmen has forgotten it.",
+   "blocks": [
+    {
+     "words": [
+      "nervioso",
+      "intentar",
+      "forma",
+      "difícil",
+      "fácil"
+     ],
+     "ep": {
+      "title": {
+       "t": "Es fácil",
+       "en": "It's easy"
+      },
+      "set": "bathroom",
+      "cast": [
+       "mateo",
+       "boris"
+      ],
+      "beat": "Mateo practises in front of the mirror, with a toothbrush for a flower. «Es muy fácil. ¿Quieres salir conmigo?» His voice breaks. Ramón, on the washing machine, plays Lucía: «No.» Again, another way, one hand on the wall: the shelf comes down. «Inténtalo sin las manos», says Ramón."
+     }
+    },
+    {
+     "words": [
+      "cita",
+      "depender",
+      "trato",
+      "sino",
+      "simplemente"
+     ],
+     "ep": {
+      "title": {
+       "t": "Depende",
+       "en": "It depends"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "«Mañana salgo. Tú también sales. Es simplemente… el mismo sitio.» «¿Es una cita?» «Depende.» «¿De qué?» «No es una cita, sino un trato: yo hablo y tú pagas.» «No es una cita», she agrees, and both say good night and walk into the same flat."
+     }
+    },
+    {
+     "words": [
+      "pelo",
+      "tratar",
+      "mostrar",
+      "demasiado",
+      "ambos"
+     ],
+     "ep": {
+      "title": {
+       "t": "Demasiado",
+       "en": "Too much"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "Carmen gives both of them advice, in two rooms. To Lucía: «No muestres nada.» To Mateo: «Muéstralo todo.» Hair up. Hair down. When they come out both look so elegant and so strange that neither recognises the other at first. Carmen, pleased: «Demasiado. Perfecto.»"
+     }
+    },
+    {
+     "words": [
+      "servir",
+      "carne",
+      "especial",
+      "preferir",
+      "favorito"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Tú otra vez?",
+       "en": "You again?"
+      },
+      "set": "restaurant",
+      "cast": [
+       "lucia",
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "The waitress is Pilar. She serves with one hand and listens with both ears. «El especial de la casa es la carne.» «No como carne.» «Entonces el especial es la carne sin carne.» She lights a second candle, then a third. «¿Para una cita?» «¡No!» A violin starts."
+     }
+    },
+    {
+     "words": [
+      "serio",
+      "justo",
+      "importar",
+      "continuar",
+      "adelante"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tengo que decirte algo",
+       "en": "I have to tell you something"
+      },
+      "set": "restaurant",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Both begin at the same moment: «Tengo que decirte algo.» «Tú.» «No, adelante, tú.» «¿Es serio?» «No importa. Bueno, sí.» They count to three and say it together, and exactly then behind them somebody drops twenty plates. «¿Qué has dicho?» «Nada. ¿Y tú?» «Nada.»"
+     }
+    },
+    {
+     "words": [
+      "bajar",
+      "caer",
+      "servicio",
+      "peor",
+      "salida"
+     ],
+     "ep": {
+      "title": {
+       "t": "Bajo la mesa",
+       "en": "Under the table"
+      },
+      "set": "restaurant",
+      "cast": [
+       "lucia",
+       "mateo",
+       "dima",
+       "prodavets"
+      ],
+      "beat": "Hugo comes in. Lucía drops her napkin, then her fork, then herself. From under the table: «¿Por dónde está la salida?» Hugo greets Mateo: «¡Amigo! ¿Estás solo?» Mateo feels a hand on his shoe. «Solo. Muy solo.» Hugo sits down with him. Pilar serves Lucía her dessert on the floor."
+     }
+    },
+    {
+     "words": [
+      "lluvia",
+      "brazo",
+      "corazón",
+      "junto",
+      "caminar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Bajo la lluvia",
+       "en": "In the rain"
+      },
+      "set": "street",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "It rains and they have one umbrella, which opens on one side only. Each gives the other the good half, so both get wet. She takes his arm, only because of the puddles. «¿Oyes eso?» «Es la lluvia.» «No, eso.» «Es mi corazón. O un coche.»"
+     }
+    },
+    {
+     "words": [
+      "olvidar",
+      "delante",
+      "único",
+      "pronto",
+      "cualquiera"
+     ],
+     "ep": {
+      "title": {
+       "t": "La llave en la puerta",
+       "en": "The key in the door"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "They come home whispering, their faces very close, and over her shoulder he sees it: in the locked door there is a key. Golden. Carmen has forgotten it. «Puede volver en cualquier momento.» «Es la única oportunidad.» Ramón lies down in front of the door: «Ya era hora.» She turns the key."
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": {
+    "t": "Detrás de la puerta",
+    "en": "Behind the door"
+   },
+   "arc": "The door opens. Behind it is a small cinema: a crown, a silver dress, old newspapers and a film called 'Una reina en la luna'. The queen is Carmen, fifty years ago, and the boy soldier next to her looks very much like somebody downstairs. Then they notice that Carmen is standing behind them.",
+   "blocks": [
+    {
+     "words": [
+      "habitación",
+      "paso",
+      "increíble",
+      "antiguo",
+      "imaginar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un paso",
+       "en": "One step"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "The door opens by itself the last bit. A dark room, dust in the light of a phone. One step. One more. «Es… increíble.» «¿Qué es?» «No lo sé, tú estás delante.» In front of them stands a woman in a long dress. Mateo screams. It has no head: an old costume on a stand."
+     }
+    },
+    {
+     "words": [
+      "reina",
+      "piedra",
+      "falso",
+      "peso",
+      "oro"
+     ],
+     "ep": {
+      "title": {
+       "t": "La reina",
+       "en": "The queen"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "A box of treasure: gold, stones, a crown. Lucía puts it on; the queen of what? «¡Qué peso!» «Es oro.» He bites it: plastic. «Es falso. Todo es falso.» Then she sees herself in the mirror with it, and does not take it off again until tomorrow."
+     }
+    },
+    {
+     "words": [
+      "película",
+      "luna",
+      "artista",
+      "actuar",
+      "estrella"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una reina en la luna",
+       "en": "A queen on the moon"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "A poster behind a sheet: a beautiful woman on the moon, two dogs with aerials, a pot for a helmet. «¿Una película?» «'Una reina en la luna'», she reads. «¿Quién es la artista? Es una estrella.» They clean the dust off the name, letter by letter. C. A. R."
+     }
+    },
+    {
+     "words": [
+      "periódico",
+      "noticia",
+      "artículo",
+      "época",
+      "prensa"
+     ],
+     "ep": {
+      "title": {
+       "t": "La noticia",
+       "en": "The news"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "They carry the old newspapers out to the lamp, half a century of dust: the star Carmen Vidal, one week famous, then gone, with the film. «Una noticia así…», says Lucía. Mateo already knows every article by heart and plays surprised, badly: «¡No! ¿La prensa? ¿En serio?» She looks at him one second too long."
+     }
+    },
+    {
+     "words": [
+      "cine",
+      "escena",
+      "personaje",
+      "espacio",
+      "planeta"
+     ],
+     "ep": {
+      "title": {
+       "t": "La primera escena",
+       "en": "The first scene"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "They put on the machine. Cut to the film (set paper, moon, stars on strings, a space ship like a coffee pot). Enter the queen. «Es ella.» «Shh.» The picture shakes, a character walks into the moon and holds it so it won't fall. Ramón has sat down in the best chair with practice: «Ahora viene lo bueno.»"
+     }
+    },
+    {
+     "words": [
+      "soldado",
+      "tío",
+      "ejército",
+      "rey",
+      "guardia"
+     ],
+     "ep": {
+      "title": {
+       "t": "El niño soldado",
+       "en": "The boy soldier"
+      },
+      "set": "paper",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Inside the film: in the queen's army there are three soldiers, a king with a carpet and a guard who is a boy of eight. The boy looks into the camera, and offers the queen something on a plate. «Esa cara…» «¿Quién es?» They bend forward. «¿Eso es… tortilla?» Both at once: «¡Paco!»"
+     }
+    },
+    {
+     "words": [
+      "confianza",
+      "permiso",
+      "atrás",
+      "merecer",
+      "jamás"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Con permiso de quién?",
+       "en": "With whose permission?"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "carmen"
+      ],
+      "beat": "The light goes on. Carmen in the doorway, in a dressing gown, very straight. «¿Quién os ha dado permiso?» No joke this time. «Yo os di mi confianza. Y una cama.» Lucía takes a step back and still has the crown on her head. «Eso», says Carmen, «no te lo mereces.»"
+     }
+    },
+    {
+     "words": [
+      "recuerdo",
+      "feliz",
+      "edad",
+      "quitar",
+      "igual"
+     ],
+     "ep": {
+      "title": {
+       "t": "Era yo",
+       "en": "It was me"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Only Lucía has stayed. Carmen takes the crown off her head, not hard, and looks at it. «Era feliz. A tu edad. Es igual.» She puts it on for a moment. The machine is still running and throws the young face over the old one. Then she turns it off: «Mañana. Mañana os lo cuento todo.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": {
+    "t": "Tres historias",
+    "en": "Three stories"
+   },
+   "arc": "Why did Carmen run away with the film? She tells it three times, and every time it is a completely different story, with war, horses and doctors. Paco admits he was the boy soldier. And the letters without a name were written by the man who directed the film.",
+   "blocks": [
+    {
+     "words": [
+      "guerra",
+      "arma",
+      "país",
+      "luchar",
+      "huir"
+     ],
+     "ep": {
+      "title": {
+       "t": "La primera historia",
+       "en": "The first story"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Carmen on the sofa, everybody on the floor. «Había una guerra. Tuve que huir del país, de noche, con la película bajo el vestido.» We see it: Carmen running with a sword, searchlights. «¿Qué guerra?» asks Mateo softly. «En ese año no había guerra.» Carmen drinks some water. «Pues había una.»"
+     }
+    },
+    {
+     "words": [
+      "caballo",
+      "isla",
+      "casar",
+      "matrimonio",
+      "esposa"
+     ],
+     "ep": {
+      "title": {
+       "t": "La segunda historia",
+       "en": "The second story"
+      },
+      "set": "beach",
+      "cast": [
+       "carmen",
+       "dima",
+       "lucia"
+      ],
+      "beat": "Next morning: it was love. A very rich man, an island, a white horse. We see it, and he has Hugo's face because Hugo has just walked past. «Quería casarse conmigo.» «¿Y te casaste?» «Con el caballo, casi.» «¿Y su esposa?» Carmen shuts her fan: «¿Qué esposa?»"
+     }
+    },
+    {
+     "words": [
+      "enfermedad",
+      "morir",
+      "salud",
+      "ángel",
+      "muerte"
+     ],
+     "ep": {
+      "title": {
+       "t": "La tercera historia",
+       "en": "The third story"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "lucia",
+       "ines"
+      ],
+      "beat": "Now it was an illness. The doctor gave her one week to live; she wanted to die by the sea, like an angel. We see it: Carmen in bed, violins, a hand to her forehead, she dies three times and each time better. «Pero estás viva.» «Tengo muy buena salud.» Inés: «Entonces el médico era muy malo.»"
+     }
+    },
+    {
+     "words": [
+      "según",
+      "cierto",
+      "varios",
+      "punto",
+      "diferente"
+     ],
+     "ep": {
+      "title": {
+       "t": "Según ella",
+       "en": "According to her"
+      },
+      "set": "patio",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ines"
+      ],
+      "beat": "Inés has all three stories on one wall, with red crosses. According to the first it was night. According to the second it was summer. «¿Hay algo igual en las tres?» «Un punto: siempre se va sola y siempre lleva la película.» Lucía: «Y nunca dice que alguien la buscó.» Nobody writes that down."
+     }
+    },
+    {
+     "words": [
+      "crecer",
+      "obra",
+      "público",
+      "demás",
+      "capaz"
+     ],
+     "ep": {
+      "title": {
+       "t": "¡Mi reina, ya vienen!",
+       "en": "My queen, they're coming!"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "ines"
+      ],
+      "beat": "They put the photo of the boy soldier on the bar. Paco reaches for the tortilla, stops, gives up. «Era yo. Tenía ocho años.» One line in the whole film; he still practises it in the cold room. He gets on a chair: «¡Mi reina, ya vienen!» His public, two people, claps. Inés: «¿Quién viene?» He has forgotten the rest."
+     }
+    },
+    {
+     "words": [
+      "periodista",
+      "publicar",
+      "duda",
+      "siguiente",
+      "aunque"
+     ],
+     "ep": {
+      "title": {
+       "t": "El periodista",
+       "en": "The journalist"
+      },
+      "set": "balcony",
+      "cast": [
+       "mateo",
+       "boris"
+      ],
+      "beat": "Elena on the phone: this week or never. «Tengo la historia. Tengo la foto. Tengo una duda.» He listens. «Aunque sea la mejor historia del año. Son… mis vecinos.» He puts the phone in the flowerpot. It goes on talking. Ramón: «Publica que hace falta más jamón.» Mateo waters the phone."
+     }
+    },
+    {
+     "words": [
+      "ayuda",
+      "aceptar",
+      "situación",
+      "permitir",
+      "sufrir"
+     ],
+     "ep": {
+      "title": {
+       "t": "Necesito ayuda",
+       "en": "I need help"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "carmen"
+      ],
+      "beat": "Carmen, by the way, peeling an orange: a friend of hers owes money, a lot. Lucía, by the way: a friend of hers works for somebody bad. «¿Y tu amiga qué va a hacer?» «No lo sé. ¿Y la tuya?» «No acepta ayuda.» They share the orange. Each knows exactly who the two friends are."
+     }
+    },
+    {
+     "words": [
+      "dirigir",
+      "relación",
+      "existir",
+      "dato",
+      "significar"
+     ],
+     "ep": {
+      "title": {
+       "t": "La misma mano",
+       "en": "The same hand"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ines",
+       "carmen"
+      ],
+      "beat": "A new letter. Inés puts it next to the back of the old photo: 'para mi reina', the same writing. «El hombre que dirigió la película escribe las cartas.» «Ese hombre no existe», says Carmen. «¿Qué relación tenía con usted?» Carmen, already at the door, too quickly: «Ninguna. ¿Qué significa eso?» It means one euro."
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": {
+    "t": "Querida Carmen",
+    "en": "Dear Carmen"
+   },
+   "arc": "Who brings the letters? The trail leads over Pilar, a bus, a field and the wrong village to the harbour, to an old man on a small boat: Tomás. For half a century he has lived two hundred steps from Carmen and has never rung her bell.",
+   "blocks": [
+    {
+     "words": [
+      "traer",
+      "enviar",
+      "negar",
+      "profesional",
+      "acordar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Secreto profesional",
+       "en": "Professional secret"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ines",
+       "prodavets",
+       "lucia"
+      ],
+      "beat": "They wait for the messenger behind the lift. Four in the morning, steps: Pilar, in a postwoman's cap. «¿También trabaja de…?» «¿Quién le envía esto a Carmen?» «No me acuerdo. Secreto profesional.» Inés lays down one euro. Pilar lays down two: «Y tú no me has visto.»"
+     }
+    },
+    {
+     "words": [
+      "autobús",
+      "subir",
+      "izquierda",
+      "derecha",
+      "vuelta"
+     ],
+     "ep": {
+      "title": {
+       "t": "A la derecha",
+       "en": "On the right"
+      },
+      "set": "street",
+      "cast": [
+       "lucia",
+       "ines",
+       "prodavets"
+      ],
+      "beat": "They follow Pilar's bus to see where the letters come from. Inés gives orders from the back seat: left, no, right, the other right. After two rounds of the whole town the bus stops where they got in. The driver takes off her cap: Pilar. «¿Una vuelta más?»"
+     }
+    },
+    {
+     "words": [
+      "campo",
+      "norte",
+      "sur",
+      "lado",
+      "perro"
+     ],
+     "ep": {
+      "title": {
+       "t": "En el campo",
+       "en": "In the country"
+      },
+      "set": "busstopset",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ines"
+      ],
+      "beat": "Wrong bus. No houses, no sea. «El mar está al sur.» «Aquí todo es sur.» The map is upside down; the dog that has been following Mateo since the ham looks at them, sighs and walks off. «¿Vamos detrás del perro?» «Es el único que sabe a dónde va.»"
+     }
+    },
+    {
+     "words": [
+      "capitán",
+      "costa",
+      "vista",
+      "marchar",
+      "aire"
+     ],
+     "ep": {
+      "title": {
+       "t": "El capitán",
+       "en": "The captain"
+      },
+      "set": "beach",
+      "cast": [
+       "lucia",
+       "ines",
+       "ded"
+      ],
+      "beat": "A small boat, a cap, a man who mends a net. «¿Es usted el capitán?» «Soy el que está en el barco.» From his chair you see the sea on one side, and on the other, exactly between two roofs, one balcony: theirs. Lucía knows him: «El banco. El pan por la mañana.» He starts the engine. It doesn't start."
+     }
+    },
+    {
+     "words": [
+      "recibir",
+      "esperanza",
+      "querido",
+      "medio",
+      "amor"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mil cartas",
+       "en": "A thousand letters"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "lucia",
+       "ines"
+      ],
+      "beat": "Inside there is one table, one lamp, one pen. «Querida Carmen» on a page, nothing else yet. «¿Cuántas ha escrito?» «Una cada semana. Media vida.» «¿Y ella responde?» «No.» «¿Y tiene esperanza?» He looks for his glasses; they are on his head. «Es lunes. Los lunes escribo.»"
+     }
+    },
+    {
+     "words": [
+      "cuidar",
+      "hogar",
+      "referir",
+      "echar",
+      "doler"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Todavía canta?",
+       "en": "Does she still sing?"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "lucia"
+      ],
+      "beat": "He wants to ask one thing and asks ten others: is the roof all right, is somebody looking after her, does her knee hurt. «¿A quién se refiere?» asks Lucía, to hear him say it. The name takes him a long time. «A Carmen. ¿Todavía canta?» «Por la noche.» «La echo de menos» is not said; he pours salt in his coffee."
+     }
+    },
+    {
+     "words": [
+      "metro",
+      "largo",
+      "lugar",
+      "fuerza",
+      "valor"
+     ],
+     "ep": {
+      "title": {
+       "t": "Son dos calles",
+       "en": "It's two streets"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "lucia",
+       "ines"
+      ],
+      "beat": "Inés has measured it: from his boat to her door it is nine hundred steps. «Es muy largo», says Tomás. «Son nueve minutos.» He stands up, puts on a jacket, takes three steps along the sand, looks at the house. No strength left in the legs, he says. Sits down again. «Otro año, quizá.» Inés gives him back his euro."
+     }
+    },
+    {
+     "words": [
+      "radio",
+      "canción",
+      "fin",
+      "mantener",
+      "entero"
+     ],
+     "ep": {
+      "title": {
+       "t": "Falta el fin",
+       "en": "The end is missing"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Mateo has come late and in the wrong boat. On the old radio somebody plays the song from the film; Tomás turns it off with his foot. «Nadie ha visto la película entera.» «Ella la tiene.» «Ella no tiene el fin.» He opens a tin for biscuits: a short piece of film. «Lo tengo yo.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": {
+    "t": "Presión",
+    "en": "Pressure"
+   },
+   "arc": "Everyone is pulling. Hugo wants results from Lucía, Elena wants a story from Mateo, the bank wants its money from Carmen. Each lies to the others about it at breakfast. And Inés, who knows both secrets, sells one to each of them.",
+   "blocks": [
+    {
+     "words": [
+      "presión",
+      "resultado",
+      "conseguir",
+      "cliente",
+      "opción"
+     ],
+     "ep": {
+      "title": {
+       "t": "Resultados",
+       "en": "Results"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "dima"
+      ],
+      "beat": "Hugo's smile has got smaller. «El cliente quiere el edificio esta semana. Quiero que consigas la firma de esa señora.» «¿Y si no hay otra opción…?» «¡Siempre hay opción! No hay otra.» A man in the photo on his desk, with a beard and a cap, looks away. Lucía does not see it yet."
+     }
+    },
+    {
+     "words": [
+      "tema",
+      "interés",
+      "montón",
+      "revisar",
+      "original"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un montón de gente",
+       "en": "Loads of people"
+      },
+      "set": "livingroom",
+      "cast": [
+       "mateo",
+       "boris"
+      ],
+      "beat": "Elena has announced the story before he has written it: a heap of people want to read it. «Es un tema de mucho interés», reads Mateo from his phone. He revises the page: takes out Carmen's name, then the street, then Paco. What is left: 'Había una vez una mujer'. Ramón: «El original era mejor. Decía 'Ella'.»"
+     }
+    },
+    {
+     "words": [
+      "cantidad",
+      "aún",
+      "suficiente",
+      "pobre",
+      "central"
+     ],
+     "ep": {
+      "title": {
+       "t": "No es suficiente",
+       "en": "It's not enough"
+      },
+      "set": "office",
+      "cast": [
+       "carmen",
+       "prodavets"
+      ],
+      "beat": "The bank. Behind the glass: Pilar, who acts as if they had never met. Carmen empties her bag on the counter: rings, coins, Hugo's little plastic lady. Pilar counts twice, slowly. «Aún no es suficiente.» «¿Cuánto falta?» Pilar writes it on a paper, turns it round. «Tiene que ir a la oficina central.» «¿Quién está ahí?» «Yo, por la tarde.»"
+     }
+    },
+    {
+     "words": [
+      "venta",
+      "producto",
+      "televisión",
+      "excelente",
+      "unidad"
+     ],
+     "ep": {
+      "title": {
+       "t": "Todo a cinco euros",
+       "en": "Everything for five euros"
+      },
+      "set": "plaza",
+      "cast": [
+       "carmen",
+       "paco",
+       "lucia"
+      ],
+      "beat": "Carmen sells things in the square: a lamp, her hats, the television. She would like people to think it is just for fun. «¡Excelente producto! ¡Cinco euros la unidad!» Lucía buys the television and has nowhere to put it. In the evening it stands before Carmen's door again with a ribbon. Paco has bought the lamp. Twice."
+     }
+    },
+    {
+     "words": [
+      "partir",
+      "pertenecer",
+      "idiota",
+      "error",
+      "final"
+     ],
+     "ep": {
+      "title": {
+       "t": "Al final",
+       "en": "At the end"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "prodavets"
+      ],
+      "beat": "Paco has finally read the paper he signed. He reads out the last line: from the first of the month the bar belongs to Nido. «¿Pertenece? ¿Qué es pertenece?» He knows what it means. «Soy un idiota.» «Es un error», says Pilar. «Un error es una tortilla sin sal.» He goes on serving coffee. Nobody dares to pay, nobody dares not to."
+     }
+    },
+    {
+     "words": [
+      "desayuno",
+      "ocupado",
+      "vaso",
+      "sueño",
+      "realmente"
+     ],
+     "ep": {
+      "title": {
+       "t": "Desayuno",
+       "en": "Breakfast"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Breakfast, very polite. «¿Qué tal el sueño?» «Realmente bien. ¿Y tú?» «Bien. ¿Estás muy ocupado?» «Nada, el libro.» «Yo, reuniones.» Each has a piece of paper under the plate and lifts the plate very carefully. They reach for the same glass, and both say sorry, and that is when we know how bad it is."
+     }
+    },
+    {
+     "words": [
+      "red",
+      "unir",
+      "resto",
+      "alrededor",
+      "tipo"
+     ],
+     "ep": {
+      "title": {
+       "t": "La red",
+       "en": "The web"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "boris"
+      ],
+      "beat": "Inés joins everything with red thread: Mateo to the phone, Lucía to the hoodie, Paco to the paper, Carmen to the bank, an old man to a balcony. All the threads cross at one point. She walks round it twice, looks more closely: a grey hair. «¿Qué tipo de gato eres tú?» Ramón looks for the exit, takes the thread with him and the whole wall comes down."
+     }
+    },
+    {
+     "words": [
+      "asunto",
+      "personal",
+      "par",
+      "coger",
+      "terrible"
+     ],
+     "ep": {
+      "title": {
+       "t": "Negocios son negocios",
+       "en": "Business is business"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ines",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Mateo buys Lucía's secret: one euro. A minute later Lucía buys Mateo's: one euro. «¿Es algo terrible?» «Es un asunto personal.» Inés gives each of them an envelope, puts the pair of coins in her box and hears two doors close. She stands there a little longer than usual. Then she sits down on the stairs and does not write anything."
+     }
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": {
+    "t": "Dos secretos",
+    "en": "Two secrets"
+   },
+   "arc": "On the same evening Lucía reads Mateo's notebook and Mateo reads Lucía's file. The fight is heard in the whole patio, with popcorn. The line on the floor is back, the cat is divided by days, and Mateo leaves with his guitar for a train that does not go until tomorrow.",
+   "blocks": [
+    {
+     "words": [
+      "diario",
+      "informe",
+      "mencionar",
+      "sorprender",
+      "atención"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un diario",
+       "en": "A diary"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Two pictures, no talking: she on the balcony with his notebook, he in the kitchen with her file. She reads: the date, 'I have found her', and further down 'L. suspects nothing'. He reads: number of residents, 'no problem'. His own name is mentioned under 'things to clear'. Both start again from the first line."
+     }
+    },
+    {
+     "words": [
+      "suponer",
+      "correcto",
+      "frente",
+      "enfrentar",
+      "modo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Supongo que bien",
+       "en": "Fine, I suppose"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "They sit facing each other. «¿Qué tal hoy?» «Bien, supongo.» «Correcto.» Nobody eats. She pushes the salt to him with one finger; under it lies his notebook. He pushes the bread to her; under it lies her file. «De todos modos», says Mateo, «había que comer.»"
+     }
+    },
+    {
+     "words": [
+      "pelea",
+      "daño",
+      "odiar",
+      "utilizar",
+      "usar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Me has usado",
+       "en": "You used me"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "The fight. «Trabajas para él.» «¡Tú escribes sobre ella!» «Me has usado.» «¿Yo a ti?» They get louder and smaller: the milk, the socks, who snores. Then she says one quiet thing that really hurts: «Pensaba que llegabas tarde. Y llegaste antes que nadie.» He has no joke for that."
+     }
+    },
+    {
+     "words": [
+      "ventana",
+      "acto",
+      "divertido",
+      "acercar",
+      "molestar"
+     ],
+     "ep": {
+      "title": {
+       "t": "La ventana abierta",
+       "en": "The open window"
+      },
+      "set": "patio",
+      "cast": [
+       "paco",
+       "prodavets",
+       "ines"
+      ],
+      "beat": "Down in the patio every word can be heard: the window is open. Paco, Pilar and Inés sit in a row with olives, as in a theatre. «Es el segundo acto», whispers Pilar. At first it is amusing. Then it isn't. Paco gets up and very quietly moves his chair away. Inés puts down the olives."
+     }
+    },
+    {
+     "words": [
+      "separar",
+      "zona",
+      "cuarto",
+      "interior",
+      "pierna"
+     ],
+     "ep": {
+      "title": {
+       "t": "La línea",
+       "en": "The line"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "The line again, with red tape this time, dead straight. «Esta es mi zona.» «Tu pierna está en mi zona.» She measures the sofa. He gets the inside of the wardrobe, she the outside. When they have finished, the flat has two halves and nobody can reach the light. They sit in the dark, each in the right place."
+     }
+    },
+    {
+     "words": [
+      "respecto",
+      "compartir",
+      "proteger",
+      "natural",
+      "necesidad"
+     ],
+     "ep": {
+      "title": {
+       "t": "Con respecto al gato",
+       "en": "Regarding the cat"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "A formal meeting about Ramón: three days here, three days there, Sundays free, respect for his natural needs. «Hay que proteger al gato.» Both sign. He listens from the table, walks to the paper and signs too, with a wet paw, in the middle: «Yo no soy de nadie. ¿Qué hay de cena?»"
+     }
+    },
+    {
+     "words": [
+      "abandonar",
+      "viaje",
+      "estación",
+      "tren",
+      "destino"
+     ],
+     "ep": {
+      "title": {
+       "t": "El tren de mañana",
+       "en": "Tomorrow's train"
+      },
+      "set": "station",
+      "cast": [
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "Mateo with guitar and suitcase at the station, on time for the first time in his life. Behind the window: Pilar. «Un tren.» «¿Destino?» «No lo sé. Lejos.» «El tren a lejos sale mañana a las nueve.» He sits down on his suitcase. Pilar closes the window, opens it again: «Has abandonado tu zapato.» He looks down."
+     }
+    },
+    {
+     "words": [
+      "pena",
+      "cariño",
+      "tirar",
+      "fondo",
+      "aparecer"
+     ],
+     "ep": {
+      "title": {
+       "t": "En el fondo",
+       "en": "Deep down"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Lucía alone, both halves of the flat are hers. She begins to tear off the line, stops, lies down on his side: it smells of ham. The wardrobe opens, no knock: Carmen with two glasses. «Qué pena, cariño», and she sits down. «¿Usted sabía…?» «Yo lo sabía todo. Desde el primer día.» She drinks. «En el fondo, no hacéis bien nada solos.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": {
+    "t": "Desde el primer día",
+    "en": "From the first day"
+   },
+   "arc": "Carmen knew who Mateo was before he arrived, and she knew about Lucía's empty office too. Mateo spends the night in a hotel where Pilar speaks every language. Inés and Paco go to bring him back. Two bad apologies on the stairs, then a new team.",
+   "blocks": [
+    {
+     "words": [
+      "causa",
+      "intención",
+      "inteligente",
+      "contacto",
+      "interesar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un hombre inteligente",
+       "en": "A clever man"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "carmen"
+      ],
+      "beat": "Carmen takes a letter out of her sleeve: Mateo wrote to her three months ago, full of questions. «¿Y por qué lo dejó entrar en casa?» «Un hombre inteligente busca. Si está dentro, no mira por la ventana.» «¿Con qué intención?» «Con la de comer con alguien», says Carmen, and at once: «No. Eso no lo escribas.»"
+     }
+    },
+    {
+     "words": [
+      "enterar",
+      "resultar",
+      "probablemente",
+      "estado",
+      "incluso"
+     ],
+     "ep": {
+      "title": {
+       "t": "Incluso eso",
+       "en": "Even that"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "carmen"
+      ],
+      "beat": "«¿Y lo mío?» «Me enteré el primer día. Pilar limpia ahí.» «¿Y lo de Nido?» «Pilar limpia ahí también.» It turns out that everyone in the house probably knew everything, incluso el gato. «¿Y por qué no dijo nada?» «Porque entonces te ibas.» Lucía laughs in the wrong place, and cries, in the right one."
+     }
+    },
+    {
+     "words": [
+      "extranjero",
+      "alemán",
+      "ruso",
+      "chino",
+      "español"
+     ],
+     "ep": {
+      "title": {
+       "t": "El hotel",
+       "en": "The hotel"
+      },
+      "set": "hotel",
+      "cast": [
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "Night at the reception. Mateo wants the smallest room. Pilar speaks German with one guest, Russian with another, Chinese on the phone, and Spanish very slowly to Mateo, because he looks like someone who understands nothing: «¿Una habitación? ¿Para dormir?» «Soy español.» «Eso dicen todos.» Key number: the same number as at home."
+     }
+    },
+    {
+     "words": [
+      "decisión",
+      "obtener",
+      "rato",
+      "mente",
+      "responsable"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Qué tienes en mente?",
+       "en": "What do you have in mind?"
+      },
+      "set": "bedroom",
+      "cast": [
+       "mateo"
+      ],
+      "beat": "The room is so small that he sits in the window. Elena on the phone: he must decide now. He puts the page before him, the photo beside it. After a while he takes a pen and writes on the back of the page: things she says, things she steals, how she closes doors. It is not an article. He looks at the clock: a while was four hours."
+     }
+    },
+    {
+     "words": [
+      "regresar",
+      "disculpar",
+      "dulce",
+      "cumpleaños",
+      "cumplir"
+     ],
+     "ep": {
+      "title": {
+       "t": "Vuelve",
+       "en": "Come back"
+      },
+      "set": "hotel",
+      "cast": [
+       "mateo",
+       "paco",
+       "ines"
+      ],
+      "beat": "Inés and Paco at the reception in their Sunday clothes, with a tortilla in a box. «Venimos a pedir disculpas», says Paco, who has done nothing. «Mañana cumplo diez años», says Inés. «Hay dulces. Si no vienes, no pasa nada.» Mateo looks at Paco for the tortilla test. Paco is holding the box closed with both hands."
+     }
+    },
+    {
+     "words": [
+      "modelo",
+      "convertir",
+      "construir",
+      "local",
+      "material"
+     ],
+     "ep": {
+      "title": {
+       "t": "El modelo",
+       "en": "The model"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "dima"
+      ],
+      "beat": "Lucía tries it with Hugo: the building could stay, turn it into something for the people here. He shows her the model: lift, terrace, plants of the best material. «Construimos algo local.» «¿Y la gente local?» He looks for a place in the model with a little plastic man in his fingers. There is none. He puts him in his pocket and is quiet for almost a second."
+     }
+    },
+    {
+     "words": [
+      "tampoco",
+      "perdonar",
+      "suceder",
+      "manera",
+      "equivocar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Me equivoqué",
+       "en": "I was wrong"
+      },
+      "set": "stairwell",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "The landing, two suitcases, two keys, one lock: like the first day. «¿Tú?» «No, no. Tú.» He: «Me equivoqué.» She: «De una manera increíble.» «Tampoco hay que…» «Perdona.» It's the first time she says the word and it comes out like a cough. Both put the key in at the same time and it still doesn't work."
+     }
+    },
+    {
+     "words": [
+      "misión",
+      "incluir",
+      "loco",
+      "próximo",
+      "apoyar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una misión",
+       "en": "A mission"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "New rules, no line: no lies. One each, to start with. «No escribo un libro.» «No sé hacer un huevo.» «Eso no era un secreto.» The mission: twenty thousand euros, one house, one crazy old lady. «Es de locos.» «¿Me incluyes?» Ramón puts a paw on the paper: «Yo también tengo uno. Uno grande.» They move his paw: «Quita, Ramón.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": {
+    "t": "Diez años",
+    "en": "Ten years old"
+   },
+   "arc": "Inés turns ten in the patio. Carmen cheats at cards, Pilar has a band, and one guest has been invited in secret: Tomás. Then Hugo arrives with his present, sees the old man and says one word: «¡Abuelo!»",
+   "blocks": [
+    {
+     "words": [
+      "organizar",
+      "botella",
+      "encima",
+      "participar",
+      "ganas"
+     ],
+     "ep": {
+      "title": {
+       "t": "Encima de la silla",
+       "en": "On top of the chair"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "paco",
+       "mateo"
+      ],
+      "beat": "Inés organises her own birthday, with a timetable. Paco on a chair with paper flowers, a chair on top of the chair, Mateo on top of that. «¿Tenéis ganas de participar?» «Sí», says Mateo, from up there, holding on to a bottle. «No hacía falta contestar.» She crosses something off: 'surprise, ten past five'."
+     }
+    },
+    {
+     "words": [
+      "deseo",
+      "desear",
+      "juego",
+      "jugar",
+      "jugador"
+     ],
+     "ep": {
+      "title": {
+       "t": "Diez deseos",
+       "en": "Ten wishes"
+      },
+      "set": "bartapas",
+      "cast": [
+       "ines",
+       "carmen",
+       "lucia"
+      ],
+      "beat": "Cards before the cake, for wishes instead of money. Carmen plays like an angel and wins every time. «¿Cuántas reinas tienes?» asks Inés. «Cuatro.» «Yo también tengo una.» Carmen looks at her fan: a fifth falls out. The best player in the house takes the ten wishes back, minus one: «Este lo guardo yo.»"
+     }
+    },
+    {
+     "words": [
+      "verde",
+      "avión",
+      "maravilloso",
+      "agradecer",
+      "educación"
+     ],
+     "ep": {
+      "title": {
+       "t": "Por educación",
+       "en": "To be polite"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "paco",
+       "prodavets",
+       "mateo"
+      ],
+      "beat": "Presents. Pilar gives a green plane, knitted. Paco a green plane, of wood. Mateo, late, has something behind his back; it has wings. «Maravilloso», says Inés each time, in the same voice, because her mother has taught her manners. «Lo agradezco mucho.» Three green planes in a row. She salutes them."
+     }
+    },
+    {
+     "words": [
+      "banda",
+      "bailar",
+      "boda",
+      "marido",
+      "pareja"
+     ],
+     "ep": {
+      "title": {
+       "t": "La banda de Pilar",
+       "en": "Pilar's band"
+      },
+      "set": "patio",
+      "cast": [
+       "carmen",
+       "prodavets",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "On Sundays Pilar has a band; it consists of Pilar. Carmen makes everyone dance. She takes Paco by the ear, pushes Lucía at Mateo: «Un matrimonio baila más cerca.» «¡No somos marido y mujer!» «¿Cuándo es la boda?» They dance far apart, so far that they need the whole patio, and end up back to back."
+     }
+    },
+    {
+     "words": [
+      "entrada",
+      "visita",
+      "asustar",
+      "arriba",
+      "entregar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una visita",
+       "en": "A visitor"
+      },
+      "set": "patio",
+      "cast": [
+       "ded",
+       "ines",
+       "carmen"
+      ],
+      "beat": "The gate. Tomás stands in the entrance in a jacket from the last century with one flower, and cannot get in or out. Inés invited him: her tenth wish. She hands him over to a chair. He looks up. On the balcony the curtain moves, and Carmen, who is afraid of nothing, is sitting on the floor with her back to the wall."
+     }
+    },
+    {
+     "words": [
+      "posible",
+      "aquel",
+      "familiar",
+      "golpe",
+      "directo"
+     ],
+     "ep": {
+      "title": {
+       "t": "¡Abuelo!",
+       "en": "Grandad!"
+      },
+      "set": "patio",
+      "cast": [
+       "dima",
+       "ded",
+       "lucia"
+      ],
+      "beat": "Hugo comes in with a balloon, everybody freezes: who asked him? «¡Genial, una fiesta!» He sees Tomás. The balloon goes up alone. «¿Abuelo?» Tomás looks at him, at the hoodie, at the folder with the photo of this house. That blow is more direct than any other. «¿Es posible», he asks, «que seas tú?»"
+     }
+    },
+    {
+     "words": [
+      "destruir",
+      "cultura",
+      "social",
+      "general",
+      "nacer"
+     ],
+     "ep": {
+      "title": {
+       "t": "Aquí nació",
+       "en": "It was born here"
+      },
+      "set": "patio",
+      "cast": [
+       "dima",
+       "ded"
+      ],
+      "beat": "They have all found something to do in the bar. «¿Quieres destruir esto?» «No, no, es cultura, es social…» Hugo's words don't work any more; he notices it himself. Tomás points at the fountain: here stood the moon. There the army waited, in general with a cold. «Mi película nació aquí.» Hugo had never asked what the film was called."
+     }
+    },
+    {
+     "words": [
+      "cien",
+      "anterior",
+      "dolor",
+      "temer",
+      "sin embargo"
+     ],
+     "ep": {
+      "title": {
+       "t": "La primera carta",
+       "en": "The first letter"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "boris"
+      ],
+      "beat": "Carmen with the box. More than a thousand letters. She takes out the first, looks for her glasses, for a knife, for a reason not to. «Querida Carmen: No fui capaz de decirte lo de la voz. Me duele. Sin embargo, te espero.» She reads the next, and the next. It gets light. Ramón: «Te lo dije.» «Cállate», says Carmen."
+     }
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": {
+    "t": "Una gran artista",
+    "en": "A great actress"
+   },
+   "arc": "The papers for the sale are ready and Carmen has to sign. She faints instead, beautifully. The hospital believes her, so does Tomás, who runs through the town with one flower. He spends the night on a chair in the corridor, and she watches him sleep through the glass.",
+   "blocks": [
+    {
+     "words": [
+      "oficial",
+      "proceso",
+      "presente",
+      "confirmar",
+      "seguridad"
+     ],
+     "ep": {
+      "title": {
+       "t": "Todo oficial",
+       "en": "All official"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "carmen",
+       "prodavets"
+      ],
+      "beat": "Hugo with a folder, a stamp and no smile: his boss is on the phone. «Es un proceso oficial. Confirme aquí, aquí y aquí.» «¿Y mi seguridad?» asks Carmen. «¿Hay un médico presente?» «¿Para qué?» She takes the pen, puts it to the paper, writes a very beautiful C, and looks round the room, like somebody looking for a soft place."
+     }
+    },
+    {
+     "words": [
+      "accidente",
+      "grave",
+      "peligro",
+      "movimiento",
+      "lengua"
+     ],
+     "ep": {
+      "title": {
+       "t": "El accidente",
+       "en": "The accident"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "lucia",
+       "boris"
+      ],
+      "beat": "Carmen falls: slowly, one hand to her forehead, first onto the sofa, then, since nobody is looking, once again from the start. «¡Es grave!» Not a movement. Lucía bends over her. The tongue comes out, a bit too far, and Ramón says: «Es peor que en la película.» One of Carmen's eyes opens and warns him."
+     }
+    },
+    {
+     "words": [
+      "conducir",
+      "carrera",
+      "señal",
+      "peligroso",
+      "doble"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Sabes conducir?",
+       "en": "Can you drive?"
+      },
+      "set": "carinside",
+      "cast": [
+       "mateo",
+       "paco",
+       "lucia",
+       "carmen"
+      ],
+      "beat": "Mateo drives Paco's van to the hospital: at ten an hour. «¿Sabes conducir?» «Claro. Un poco.» He looks for the lights and finds the wipers. An old man on foot overtakes them. A dangerous sign, a red one, a race against a bicycle, which they lose. From the back, Carmen, dying: «A la izquierda, tonto.»"
+     }
+    },
+    {
+     "words": [
+      "doctor",
+      "paciente",
+      "sala",
+      "operación",
+      "necesario"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sala de espera",
+       "en": "Waiting room"
+      },
+      "set": "doctor",
+      "cast": [
+       "prodavets",
+       "lucia",
+       "paco"
+      ],
+      "beat": "The hospital waiting room. Behind the desk: Pilar. «¿Nombre de la paciente?» «Pilar, ¡es Carmen!» «¿Nombre de la paciente?» repeats Pilar, who is a professional here. «¿Necesita una operación?» Paco cries into a form. «¿Es usted familiar?» Paco thinks. «Fui su soldado.» She writes it down."
+     }
+    },
+    {
+     "words": [
+      "premio",
+      "disfrutar",
+      "ni siquiera",
+      "enorme",
+      "escapar"
+     ],
+     "ep": {
+      "title": {
+       "t": "El premio",
+       "en": "The prize"
+      },
+      "set": "doctor",
+      "cast": [
+       "carmen",
+       "lucia"
+      ],
+      "beat": "Lucía alone at Carmen's bed, holding her hand, really frightened. One eye opens. «¿Cómo lo he hecho?» «¡¿Qué?!» «¿Y mi premio?» She sits up and enjoys the soup. «Ahora escapamos por la ventana.» «Es un cuarto piso.» «Entonces mañana.»"
+     }
+    },
+    {
+     "words": [
+      "paz",
+      "bastante",
+      "piel",
+      "puro",
+      "vivo"
+     ],
+     "ep": {
+      "title": {
+       "t": "La silla",
+       "en": "The chair"
+      },
+      "set": "doctor",
+      "cast": [
+       "ded",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Almost no words. Tomás has run here with one flower; nobody told him it was theatre. They won't let him in at night, so he sits on a chair in front of her door and falls asleep. Carmen comes out in slippers, looks at him for quite a long time. She puts her blanket over him, takes the flower out of his hand and goes. Ramón: «Está vivo. Lo he mirado.»"
+     }
+    },
+    {
+     "words": [
+      "don",
+      "ante",
+      "considerar",
+      "alcanzar",
+      "libertad"
+     ],
+     "ep": {
+      "title": {
+       "t": "Morir en libertad",
+       "en": "To die in freedom"
+      },
+      "set": "doctor",
+      "cast": [
+       "dima",
+       "carmen",
+       "lucia"
+      ],
+      "beat": "Hugo with the contract at her bed. «Acércate, don Hugo.» Closer. She breathes heavily: before she goes she wants to tell him something. He bends down, almost crying, the pen falls. «Más cerca.» «¿Sí?» «No firmo.» And lies down again: «Quiero morir en libertad. Pero no hoy.» He stands there with the blanket up to his chin. He nearly laughs."
+     }
+    },
+    {
+     "words": [
+      "aumentar",
+      "arreglar",
+      "riesgo",
+      "posición",
+      "salvar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Quedan ocho días",
+       "en": "Eight days left"
+      },
+      "set": "livingroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "prodavets",
+       "ines"
+      ],
+      "beat": "Home. A new letter from the bank: the amount has gone up again. Pilar, who brought it, stays standing in the doorway: she has read it, on the way, by mistake. «¿Se puede arreglar?» «Hay un riesgo.» On the wall Inés has hung a big paper: 8. «¿Cómo salvamos una casa?» Mateo counts what he has in his pockets: a pencil, two euros and a hamster food coupon."
+     }
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": {
+    "t": "Medio siglo",
+    "en": "Half a century"
+   },
+   "arc": "Carmen and Tomás meet for the first time in fifty years, in the square, at the fountain. First they say nothing. Then they argue at once about how the film should end. He gives her the missing piece. And Carmen, who has never shown the film to anybody, opens the door to everyone.",
+   "blocks": [
+    {
+     "words": [
+      "sentimiento",
+      "control",
+      "distinto",
+      "cambio",
+      "verano"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cinco vestidos",
+       "en": "Five dresses"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "lucia",
+       "boris",
+       "ded"
+      ],
+      "beat": "Carmen tries on five dresses for a man she doesn't want to see at all. «Esto no es un sentimiento, es calor.» It was summer when they last saw each other. «¿El azul?» «Parezco otra.» «¿El verde?» «Parezco la misma.» She changes back into the first. At the same moment on the boat Tomás changes hats. He owns one."
+     }
+    },
+    {
+     "words": [
+      "fuente",
+      "siglo",
+      "alto",
+      "menor",
+      "demostrar"
+     ],
+     "ep": {
+      "title": {
+       "t": "En la fuente",
+       "en": "At the fountain"
+      },
+      "set": "plaza",
+      "cast": [
+       "carmen",
+       "ded"
+      ],
+      "beat": "The fountain. They stand opposite each other and for ten seconds there's only water. «Eras más alto», says Carmen. «Tú no.» «Medio siglo y vienes con esa flor.» «Es otra.» The pigeons go. He takes off his cap, she shuts her fan, and both say at the same time what they have kept for all these years: «El final era malo.»"
+     }
+    },
+    {
+     "words": [
+      "acción",
+      "gusto",
+      "maestro",
+      "principio",
+      "común"
+     ],
+     "ep": {
+      "title": {
+       "t": "¡Acción!",
+       "en": "Action!"
+      },
+      "set": "plaza",
+      "cast": [
+       "carmen",
+       "ded"
+      ],
+      "beat": "They are already shouting. «¡La reina tenía que volver a la Luna!» «¡En principio la película era mía!» «Tú no tenías gusto, tenías un perro.» He wants to show her how he meant it, takes her by the shoulders, puts her into the light, steps back: «Ahí. Acción.» And Carmen, after half a century, turns her head exactly right. Neither says anything for a moment."
+     }
+    },
+    {
+     "words": [
+      "iglesia",
+      "comenzar",
+      "ataque",
+      "victoria",
+      "apenas"
+     ],
+     "ep": {
+      "title": {
+       "t": "El partido",
+       "en": "The match"
+      },
+      "set": "plaza",
+      "cast": [
+       "paco",
+       "prodavets",
+       "mateo"
+      ],
+      "beat": "At the next table Paco, Pilar and Mateo, behind one newspaper, comment like a football match. «Empieza ella. Ataque.» «Él apenas habla.» «Es su sistema.» Church bells. «¡Le ha dado la flor!» «¿Victoria?» «No, no… la ha tirado al agua.» «¿Y ahora?» «Él entra en el agua.» All three lower the newspaper."
+     }
+    },
+    {
+     "words": [
+      "completo",
+      "devolver",
+      "posibilidad",
+      "dedicar",
+      "visitar"
+     ],
+     "ep": {
+      "title": {
+       "t": "La última parte",
+       "en": "The last part"
+      },
+      "set": "beach",
+      "cast": [
+       "carmen",
+       "ded"
+      ],
+      "beat": "Carmen on his boat, for the first time. On the wall not one photo of her. «¿No hay ninguna foto?» «No hacía falta.» He gives back what he owes her: the last piece of the film, in a biscuit tin. «Ahora está completa.» «Se la dediqué a…» he begins. «Ya sé a quién.» She takes the tin, and a biscuit. The boat, tied up, rocks a bit more than the sea."
+     }
+    },
+    {
+     "words": [
+      "bebé",
+      "río",
+      "aprender",
+      "andar",
+      "lograr"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tu primer río",
+       "en": "Your first river"
+      },
+      "set": "beach",
+      "cast": [
+       "ded",
+       "dima"
+      ],
+      "beat": "Hugo comes to say sorry and can't find the word. Tomás makes room on the bench. «Aquí aprendiste a andar.» He was a baby, they went up a river, he fell in, and laughed. «Lo conseguiste tú solo.» Hugo had forgotten it. He takes the little plastic man out of his pocket, and stands him on the edge of the boat with his face to the sea."
+     }
+    },
+    {
+     "words": [
+      "cuestión",
+      "fe",
+      "reunir",
+      "por supuesto",
+      "allá"
+     ],
+     "ep": {
+      "title": {
+       "t": "Allá tú",
+       "en": "Suit yourself"
+      },
+      "set": "patio",
+      "cast": [
+       "carmen",
+       "ines",
+       "lucia"
+      ],
+      "beat": "Everyone wants to see the film, today, together. «Por supuesto que no.» Why? «Es cuestión de gusto.» «¿Tiene miedo?» asks Inés. «Allá tú con tus preguntas.» Inés lays one euro in front of her. It is the first time she has ever paid for an answer. Carmen looks at the coin for a long time and then asks her to fetch the chairs."
+     }
+    },
+    {
+     "words": [
+      "preparar",
+      "a través de",
+      "listo",
+      "vuestro",
+      "durar"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Estáis listos?",
+       "en": "Are you ready?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "ded",
+       "paco"
+      ],
+      "beat": "Eight chairs, eight neighbours, the door stands open. Carmen prepares the machine; her hands know every screw. «Dura una hora. Os pido una cosa.» They wait. «Cuando hable la reina… no os riáis.» «¿Por qué nos vamos a reír?» asks Paco. Light, through the dust, onto the wall. Tomás has closed his eyes already."
+     }
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": {
+    "t": "La voz",
+    "en": "The voice"
+   },
+   "arc": "On the screen the queen opens her mouth, and out comes another woman's voice. That is why Carmen ran away. Tomás tells what he did not dare to say. Lucía leaves Nido, Mateo tears up his notes, and Inés comes home from school with an idea.",
+   "blocks": [
+    {
+     "words": [
+      "cuerpo",
+      "suyo",
+      "real",
+      "alma",
+      "cámara"
+     ],
+     "ep": {
+      "title": {
+       "t": "No es su voz",
+       "en": "It's not her voice"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "lucia",
+       "mateo",
+       "paco"
+      ],
+      "beat": "The queen turns to the camera, face like a goddess, and says «¡Soldados!» in a tiny, high, silly voice. «Esa no es tu voz», says Lucía. «El cuerpo es mío. La cara es mía. La voz es suya.» «¿De quién?» «No lo sé. Nunca me lo dijeron.» In the front row Paco, the boy, moves his lips to every word."
+     }
+    },
+    {
+     "words": [
+      "motivo",
+      "simple",
+      "ocurrir",
+      "pasado",
+      "comprender"
+     ],
+     "ep": {
+      "title": {
+       "t": "El motivo",
+       "en": "The reason"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "paco",
+       "ines"
+      ],
+      "beat": "Paco has bitten through his napkin. Then he laughs, a snort, and it catches everybody, and then nobody knows how to stop. Carmen waits. «El motivo es simple. Esa noche me oí por primera vez, y no era yo.» Now it is quiet. «La gente reía. Cogí la película y me fui.» «Lo comprendo», says Inés. «Te robaron.»"
+     }
+    },
+    {
+     "words": [
+      "compañía",
+      "política",
+      "principal",
+      "cargo",
+      "asegurar"
+     ],
+     "ep": {
+      "title": {
+       "t": "La culpa",
+       "en": "The blame"
+      },
+      "set": "patio",
+      "cast": [
+       "ded",
+       "carmen"
+      ],
+      "beat": "Tomás, standing, cap in hand. It was the policy of the company: the main actress sounded too much like the south. «Yo no estaba a cargo.» «¿No?» «Sí. Yo estaba a cargo. Lo supe una semana antes y no te aseguré nada, no te dije nada.» It's the longest thing he has said in thirty years. «¿Y por qué no llamaste a mi puerta?» «Porque ibas a abrir.»"
+     }
+    },
+    {
+     "words": [
+      "beber",
+      "placer",
+      "confiar",
+      "a pesar de",
+      "amar"
+     ],
+     "ep": {
+      "title": {
+       "t": "A pesar de todo",
+       "en": "In spite of everything"
+      },
+      "set": "balcony",
+      "cast": [
+       "carmen",
+       "ded"
+      ],
+      "beat": "Late, two glasses. «No confío en ti.» «Ya.» «Bebes muy poco.» «Es un placer.» Below them the town, above them her washing. She says he was an idiot, he says yes; he says she was wonderful, she says yes. «¿Me amabas?» «¿Eso es de la película?» «No.» He looks for his glasses. They are on his head, and she tells him so."
+     }
+    },
+    {
+     "words": [
+      "investigación",
+      "uso",
+      "detener",
+      "bastar",
+      "recoger"
+     ],
+     "ep": {
+      "title": {
+       "t": "Basta",
+       "en": "Enough"
+      },
+      "set": "livingroom",
+      "cast": [
+       "mateo",
+       "carmen",
+       "boris"
+      ],
+      "beat": "Mateo lays everything he has in front of Carmen: photos, dates, notes. «La investigación ha terminado. No voy a hacer uso de esto.» He begins to tear it up. «¡Basta!» She picks up the pieces from the floor, reads one: how she shuts doors. «Esto está bien. Aquí dices 'vieja'.» She hands him a pencil. «Pon 'mayor'. No: pon 'joven'.»"
+     }
+    },
+    {
+     "words": [
+      "departamento",
+      "marca",
+      "grupo",
+      "controlar",
+      "costar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Me voy de Nido",
+       "en": "I'm leaving Nido"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "dima"
+      ],
+      "beat": "Lucía puts the file and her rubber ball on Hugo's table. «Eres del grupo. Eres de la marca», he says, without energy. «¿Cuánto cuesta dormir bien en este departamento?» He looks at the slogans: FUTURO has lost its F. «Nadie controla esto, ¿sabes? Yo tampoco.» She gives him her plant, the one from the first office. He says nothing at all is genial."
+     }
+    },
+    {
+     "words": [
+      "escuela",
+      "ciencia",
+      "estudiar",
+      "enseñar",
+      "estudiante"
+     ],
+     "ep": {
+      "title": {
+       "t": "En mi escuela",
+       "en": "At my school"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "lucia",
+       "boris"
+      ],
+      "beat": "Inés does her homework at the table where Lucía is despairing over the money. «¿Qué estudias?» «Ciencia. Hemos hecho un vídeo de un gato. El gato no habla.» Ramón looks up. «¿Y?» «Habló Pilar. Pusimos su voz encima.» She goes on writing. For a good while only the pencil is heard. Then Lucía's chair falls over."
+     }
+    },
+    {
+     "words": [
+      "recuperar",
+      "memoria",
+      "esfuerzo",
+      "crear",
+      "parar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Otra vez, desde el principio",
+       "en": "Again, from the beginning"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "ded",
+       "mateo"
+      ],
+      "beat": "The film without sound. «No me acuerdo de nada», says Carmen. The queen opens her mouth, and Carmen, sitting there with her tea, says it with her: low, slow, hers. «¡Para! Repite eso», says Tomás. She repeats it. Every word, from memory; she has practised every night for fifty years. Mateo writes nothing down. He just listens."
+     }
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": {
+    "t": "El plan de la reina",
+    "en": "The queen's plan"
+   },
+   "arc": "Five days to give the film a new voice and show it to the whole town: a hundred tickets, two hundred ideas, no money. Everybody gets a part. Paco finds out what his missing line was, and Inés puts her box of coins on the table.",
+   "blocks": [
+    {
+     "words": [
+      "programa",
+      "actividad",
+      "base",
+      "realizar",
+      "medida"
+     ],
+     "ep": {
+      "title": {
+       "t": "El programa",
+       "en": "The programme"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "mateo",
+       "lucia"
+      ],
+      "beat": "Inés has made a programme for five days: every activity, every minute, two breaks for juice. Mateo has eleven minutes for sleeping. «La base es la medida», she says and measures the wall with a school ruler. «Esto no se puede realizar en cinco días», says Lucía. «Por eso he puesto seis.» Under day six there is one word: party."
+     }
+    },
+    {
+     "words": [
+      "estudio",
+      "meter",
+      "efecto",
+      "fuerte",
+      "ocupar"
+     ],
+     "ep": {
+      "title": {
+       "t": "El estudio",
+       "en": "The studio"
+      },
+      "set": "bedroom",
+      "cast": [
+       "mateo",
+       "lucia",
+       "boris"
+      ],
+      "beat": "They need a quiet place to record: the wardrobe. Mattresses, coats, Mateo inside. «¿Quién ocupa mi sitio?» asks Ramón from the pullover. Sound effects: a pot is thunder, rice is rain, Lucía's shoes are an army. «¡Más fuerte!» They get in all together, the door shuts. «¿Quién tiene la llave?» From outside, slow steps. «Un efecto muy bueno», says Mateo."
+     }
+    },
+    {
+     "words": [
+      "militar",
+      "agente",
+      "asesino",
+      "ejemplo",
+      "serie"
+     ],
+     "ep": {
+      "title": {
+       "t": "Todas las voces",
+       "en": "All the voices"
+      },
+      "set": "livingroom",
+      "cast": [
+       "prodavets",
+       "ded",
+       "ines"
+      ],
+      "beat": "Tomás hands out the voices. «¿Quién es el militar?» Pilar. «¿Y el agente secreto?» Pilar. «¿El asesino?» Pilar, shy: «Los viernes.» «Por ejemplo, ahora habla el militar con el asesino.» Pilar has a whole series of quarrels with herself, turns left, turns right, insults herself, and is so offended that she goes for a coffee without herself."
+     }
+    },
+    {
+     "words": [
+      "club",
+      "universidad",
+      "sociedad",
+      "arte",
+      "apoyo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cien entradas",
+       "en": "A hundred tickets"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco",
+       "dima"
+      ],
+      "beat": "Lucía with four phones sells the evening: the pensioners' club, the university, the society for the art of the south. «Necesitamos su apoyo. ¡No, no vendemos nada! Bueno, sí.» Every time she says the title there is a pause. «Una reina. En la Luna.» Paco puts tortilla in front of the phone. At the end somebody buys ten tickets at once: Hugo, for his empty office."
+     }
+    },
+    {
+     "words": [
+      "ley",
+      "área",
+      "nacional",
+      "ordenar",
+      "informar"
+     ],
+     "ep": {
+      "title": {
+       "t": "La ley es la ley",
+       "en": "The law is the law"
+      },
+      "set": "police",
+      "cast": [
+       "prodavets",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Permission for a cinema in a patio. At the police desk: Pilar, in a cap. «La ley nacional dice que no.» «¿Y la local?» «Que tampoco.» She reads them the whole law, all areas, and they grow a beard. «¿Quién puede ordenar otra cosa?» Pilar takes off the cap, puts it in front of Mateo and stands next to them: «Eso, ¿quién?» Mateo stamps."
+     }
+    },
+    {
+     "words": [
+      "tierra",
+      "humano",
+      "volar",
+      "especie",
+      "atacar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Los humanos",
+       "en": "The humans"
+      },
+      "set": "bedroom",
+      "cast": [
+       "paco",
+       "ded",
+       "carmen"
+      ],
+      "beat": "Paco in the wardrobe. His line: «¡Mi reina, ya vienen!», and what came after? For fifty years he hasn't known. Tomás gives him the old page: «Vienen de la Tierra. Es otra especie. ¡Atacan los humanos!» Paco reads it with his big voice, and the little boy on the wall opens his mouth, and it fits, in a way nobody had expected. He wipes his eyes and blames the onion. There is no onion in the wardrobe."
+     }
+    },
+    {
+     "words": [
+      "papá",
+      "navidad",
+      "viajar",
+      "internacional",
+      "acompañar"
+     ],
+     "ep": {
+      "title": {
+       "t": "¿Hija?",
+       "en": "Daughter?"
+      },
+      "set": "patio",
+      "cast": [
+       "paco",
+       "ines",
+       "boris"
+      ],
+      "beat": "Paco phones the ship. «¿Hija? Soy papá.» There are twenty thousand kilometres in the line. Can she travel? She has an international crew, a storm, no leave before Christmas. «Ya, ya. Claro. No importa.» And Inés, who isn't listening, counts ships on her paper. «¿Quieres acompañarme a comprar pan?» he asks. «No tengo hambre», says Inés, and goes along."
+     }
+    },
+    {
+     "words": [
+      "soler",
+      "formar",
+      "cabo",
+      "compañero",
+      "diferencia"
+     ],
+     "ep": {
+      "title": {
+       "t": "La caja de Inés",
+       "en": "Inés's box"
+      },
+      "set": "bartapas",
+      "cast": [
+       "ines",
+       "lucia",
+       "carmen"
+      ],
+      "beat": "They count the money on the bar: it isn't enough, it isn't nearly enough. Inés, who usually takes and never gives, gets up on a stool and puts her box down. «Al cabo de cuatro años…» Two hundred and fourteen euros, one by one. «Es la diferencia», she says; it's not, by a long way. Nobody corrects her, not even Lucía. «Formamos un equipo. Mañana, a las nueve, en el estudio.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": {
+    "t": "Silencio, por favor",
+    "en": "Silence, please"
+   },
+   "arc": "One day to give the queen of the moon her own voice, in a wardrobe full of coats. Paco cries, Pilar fights with herself, Mateo's king answers ten minutes late, Ramón gives the performance of his life. In the evening the film is finished. At night the box is gone.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Una palabra",
+       "en": "One word"
+      },
+      "set": "bedroom",
+      "cast": [
+       "carmen",
+       "ded",
+       "lucia"
+      ],
+      "beat": "The first scene, first word: «¡Soldados!» A church bell. Again. The fridge. Again. Paco's coffee machine, two floors down. Tomás grows smaller in his chair and says each time, politely, «Otra vez, pero mejor.» At the ninth try the whole city holds its breath, Carmen says it, perfect, and Lucía, moved, sneezes."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Mi reina",
+       "en": "My queen"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "carmen",
+       "ded"
+      ],
+      "beat": "Paco can only do it at home, behind his own bar. One line. He gets as far as «Mi reina» and his voice breaks. «¿Qué te pasa?» «Usted está ahí.» «Llevo ahí toda tu vida.» With his back to her he cannot, with a pot on his head he cannot. At last Carmen puts tortilla in his mouth, and from behind the bar comes the voice of a boy of eight. Tomás opens his eyes: «Esa.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Pilar contra Pilar",
+       "en": "Pilar against Pilar"
+      },
+      "set": "bathroom",
+      "cast": [
+       "prodavets",
+       "ded",
+       "ines"
+      ],
+      "beat": "The moon needs an echo, so this scene is done in the bathroom. The general and the killer meet on the moon, both are Pilar. She talks so fast that the picture can't keep up. Inés turns her by the shoulders: left general, right killer. The killer refuses to say what the general wrote for him; the two of them ask for a break and don't speak to each other. Tomás asks the general to tell the killer that he was very good."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "El rey llega tarde",
+       "en": "The king is late"
+      },
+      "set": "bedroom",
+      "cast": [
+       "mateo",
+       "lucia",
+       "ded"
+      ],
+      "beat": "Mateo speaks the king. The king on the wall opens his mouth, shuts it, sits down, dies, and then Mateo says «Buenas noches, mi reina.» They try pushing him, counting, ringing a bell. Lucía finds the solution, she has lived with him for a month: they simply tell him that everything starts ten minutes earlier. He is a second too early and very proud."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Una página para Elena",
+       "en": "A page for Elena"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "mateo"
+      ],
+      "beat": "Break. Elena wants a text today or he can stay by the sea for ever. Mateo reads Lucía what he has: no scandal, just a woman who shuts doors. She listens with a red pencil, takes out a comma, puts it back. «¿Y?» «Aquí has escrito 'casa' dos veces.» «¿Lo quito?» «No.» He presses 'send' with her finger. The phone is silent, which Elena has never been."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Los gatos no hablan",
+       "en": "Cats don't talk"
+      },
+      "set": "bedroom",
+      "cast": [
+       "boris",
+       "ded",
+       "carmen"
+      ],
+      "beat": "Everyone is at lunch. Ramón gets into the wardrobe and gives the queen's last speech in full: about home, about the moon, about dinner. It's the best thing that has been said in there all day. When he comes out Tomás has been standing there with a sandwich. «Miau», he repeats, impressed. «Otra vez, pero mejor.» In the film he is now the monster. Carmen: «Muy bien dicho, Ramón.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Ahí dentro",
+       "en": "In there"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "mateo",
+       "ded",
+       "carmen"
+      ],
+      "beat": "One sound is missing: the queen kisses the captain. Carmen: «Yo no.» So sound effects: Lucía kisses her hand, Mateo a tomato, then an orange. «No me lo creo», says Tomás each time, eyes shut. «Otra vez, los dos, ahí dentro.» The wardrobe door closes. A pause much too long for the film. «Eso», says Tomás. They come out, very serious, she has one of his buttons in her hair."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "¿Dónde está la caja?",
+       "en": "Where is the box?"
+      },
+      "set": "patio",
+      "cast": [
+       "ded",
+       "ines",
+       "carmen"
+      ],
+      "beat": "Done. They drink to it in the patio among chairs and boxes; Tomás carries the film like a cake, puts it down for one minute, for one song, with Carmen. In the picture behind them people come and go, tidy up, carry things out. The song ends. «¿Dónde está la caja?» Inés looks at the empty table and gets out her notebook. Nobody smiles."
+     }
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "title": {
+    "t": "Sin película",
+    "en": "No film"
+   },
+   "arc": "The box with the film is gone, two days before the big night. Nobody may leave the house, Hugo is a suspect, Paco is lying to everyone, and half the town brings the wrong boxes. The trail leads to a rubbish lorry with Pilar at the wheel and a cat among the boxes.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Nadie sale de aquí",
+       "en": "Nobody leaves"
+      },
+      "set": "patio",
+      "cast": [
+       "ines",
+       "lucia",
+       "paco"
+      ],
+      "beat": "Inés has locked the gate and wears the police cap from the bar. She asks everybody the same three questions, and everybody accuses the neighbour, and the neighbour's neighbour. «¿Quién ordenó esto?» Silence. Lucía tidied up. «Yo solo ordené. Puse nombres: 'mío', 'suyo'…» «¿Y qué ponía en la caja?» Lucía sits down very slowly. «Creo que puse 'nada'.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Hugo vive en la oficina",
+       "en": "Hugo lives in the office"
+      },
+      "set": "office",
+      "cast": [
+       "lucia",
+       "mateo",
+       "dima"
+      ],
+      "beat": "It must have been Hugo! Lucía and Mateo break into Nido at night with a torch and a tortilla pan. Behind the plant somebody moves: Hugo in pyjamas, toothbrush in his mouth, bed under the table. «¿Vives aquí?» «Es… genial», he says, tired. No box. Only a drawing of his grandfather's boat. They came to accuse him, and end up asking whether he has had dinner."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Paco no dice la verdad",
+       "en": "Paco isn't telling the truth"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "ines",
+       "lucia"
+      ],
+      "beat": "Paco offers tortilla to everybody, without being asked, all morning. So he is lying. Inés asks one question per plate. It's not about the box. He takes a thick envelope from the coffee machine: he has sold his van. «Para la casa. No digáis nada.» «¿Y tú cómo vas al mercado?» «Andando. Está cerca.» It isn't. Inés, who never touches anyone, holds on to his apron for a bit."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Cien cajas",
+       "en": "A hundred boxes"
+      },
+      "set": "plaza",
+      "cast": [
+       "prodavets",
+       "carmen",
+       "ded"
+      ],
+      "beat": "Pilar on the town radio: anyone who has found a box with a queen in it, please come to the square. The whole of Cádiz comes. Shoe boxes, a box of kittens, a box with somebody's grandfather's teeth, a man who has no box but would like to talk. Tomás opens every single one. Carmen receives each finder like at court, says thank you, and shakes her head."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Fue la basura",
+       "en": "It was the rubbish"
+      },
+      "set": "street",
+      "cast": [
+       "lucia",
+       "mateo",
+       "prodavets"
+      ],
+      "beat": "Lucía works it out: the box said 'nothing', it stood by the gate, and it was Friday. «¿Quién recoge la basura los viernes?» They look at each other. They phone Pilar. Out in the street a horn answers: Pilar in an orange vest, high up in the lorry, music on, turning the corner. She waves. Behind her, on top of a hundred boxes, one that is looking at them with green eyes."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Más rápido",
+       "en": "Faster"
+      },
+      "set": "carinside",
+      "cast": [
+       "mateo",
+       "carmen",
+       "lucia"
+      ],
+      "beat": "They borrow Hugo's car; Mateo has to drive; Carmen has the map and holds it as a fan. Up to now he has driven like an old man. «¡Más rápido!» «¡Es peligroso!» «¡Yo ya he muerto tres veces esta semana!» He puts his foot down. For the first time in his life Mateo gets somewhere early: they overtake the lorry, wave, and have to wait for it ten minutes at the dump."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "A la izquierda",
+       "en": "On the left"
+      },
+      "set": "street",
+      "cast": [
+       "carmen",
+       "mateo",
+       "prodavets",
+       "boris"
+      ],
+      "beat": "A mountain of boxes, evening light, rain coming. «Aquí hay mil cajas. Es imposible.» Carmen raises a hand: silence. «¡Ramón!» From somewhere: miau. «Bajo la ropa, a la izquierda», says Carmen and points. They dig: there is the box, and Ramón on it: «Llevo diez horas hablando.» Mateo wipes his forehead. «¿Cómo lo sabía?» «He dicho a la izquierda. ¿Ibas a mirar a la derecha?»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Lo que falta",
+       "en": "What is missing"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "ded",
+       "ines"
+      ],
+      "beat": "The film is safe, a bit wet, a bit hairy. Only the biscuit tin is empty: the last part, the piece Tomás kept for half a century, is lost in the sea of boxes. Nobody knows what to say. «El final era malo», says Tomás after a while. «Muy malo», says Carmen. Inés: «Entonces hacéis otro.» «¿Sin cámara? ¿En dos días?» «No. Esa noche. Delante de la gente.» Carmen has stopped fanning herself."
+     }
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": {
+    "t": "Antes de la noche",
+    "en": "Before the night"
+   },
+   "arc": "One day to go. Paco's contract turns out to be worth nothing, Mateo's page is in the newspaper, Hugo learns to say no. Carmen and Tomás write eight different endings. In the morning Carmen's bed is empty and there is a note on the pillow.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Lo que no es tuyo",
+       "en": "What isn't yours"
+      },
+      "set": "bartapas",
+      "cast": [
+       "lucia",
+       "paco",
+       "carmen"
+      ],
+      "beat": "Lucía has read the contract Paco signed, all of it, three times. «Paco, no puedes vender el bar.» «Ya lo sé, y me muero.» «No: no puedes, porque no es tuyo. Es de Carmen.» «¿No es mío?» He has washed these glasses for thirty years. Now he is more hurt than before. «¿Y he pagado?» he asks. «Nunca», says Carmen, «y nunca te he dicho nada.» She pushes the tortilla over to him."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "En la primera página",
+       "en": "On the front page"
+      },
+      "set": "plaza",
+      "cast": [
+       "carmen",
+       "prodavets",
+       "mateo"
+      ],
+      "beat": "Pilar sells newspapers. The whole square is reading the same page: 'The woman upstairs'. Mateo hides behind a newspaper with his own photo on it. Carmen reads with two pairs of glasses, says nothing, turns the page over, says nothing, takes out the pencil. He prepares for the worst. She writes something at the bottom and gives it back: a mark, out of ten. Eleven would have been possible, she says."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Mucha gente",
+       "en": "A lot of people"
+      },
+      "set": "street",
+      "cast": [
+       "prodavets",
+       "ded",
+       "mateo"
+      ],
+      "beat": "The queue for the tickets goes round the house and meets itself. Pilar sells. Tomás has been standing there since six; nobody has told him the director gets in free. He pays, exactly, counts his coins out of a sock. «¿Delante?» «Detrás. Al fondo.» «¿Y eso?» «Quiero ver a la gente cuando la vea.» Behind him, on time, in a clean shirt, Mateo, who lives in the house and does not dare to jump the queue."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Aprende a decir no",
+       "en": "Learn to say no"
+      },
+      "set": "patio",
+      "cast": [
+       "dima",
+       "ines",
+       "boris"
+      ],
+      "beat": "Hugo's boss is going to phone, and Hugo has never said no in his life. Inés teaches him, one euro per lesson. «¿Me das tu móvil?» «Sí.» «Mal.» «¿Te gusta el gato?» «Mucho.» «No era difícil, esa.» The phone rings. He gets up, sits down, takes off the hood. «Sí… Sí… No.» A long pause. «No. Porque ahí vive mi abuelo. Casi.» He puts it down. «¿Otra?» asks Inés. «No», says Hugo, radiant."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Ocho finales",
+       "en": "Eight endings"
+      },
+      "set": "livingroom",
+      "cast": [
+       "carmen",
+       "ded",
+       "ines"
+      ],
+      "beat": "Carmen and Tomás have written eight endings, and torn them up in turn. In his the queen goes away. In hers everybody else goes away. They act them out with the salt, the pepper and Hugo's plastic lady. The salt has just left for ever for the fourth time when Inés asks why the queen can't simply stay at home and have dinner. Both look at the salt. «No es cine», says Tomás. «No», says Carmen. «Es mejor.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Sí, mamá, de verdad",
+       "en": "Yes, mum, really"
+      },
+      "set": "park",
+      "cast": [
+       "lucia",
+       "ded",
+       "boris"
+      ],
+      "beat": "The same bench as on the first day, the same phone. «¿Mamá? No, no soy médica. Trabajo en… un cine. Es muy pequeño. Está en mi casa.» This time she lies about nothing and it takes much longer. At the end she holds the phone away from her ear: they are all coming, three doctors, by train. Tomás beside her breaks his bread in two. «Se lo ha tomado bien.» «Está llorando.» «Pues eso.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "No puedo dormir",
+       "en": "I can't sleep"
+      },
+      "set": "balcony",
+      "cast": [
+       "lucia",
+       "carmen"
+      ],
+      "beat": "Night, all windows lit. Carmen on her balcony, Lucía on hers. «¿Y si se ríen?» «Se van a reír. La película es malísima.» «¿Tan mala?» «Vuelan en una máquina de café, Carmen.» A silence. Then Carmen laughs, not beautifully, not like a lady, for a very long time, until a neighbour shouts for quiet. It is Paco. «Buenas noches», says Carmen, and for the first time she adds a word: «Gracias.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La cama está fría",
+       "en": "The bed is cold"
+      },
+      "set": "bedroom",
+      "cast": [
+       "lucia",
+       "ines",
+       "boris"
+      ],
+      "beat": "The morning of the big day. Lucía knocks at Carmen's door with a coffee, and knocks again, and opens. The bed is made. The crown is there, the dress is there. On the pillow a page, beautiful writing: «He salido. No me busquéis.» «Otra vez», says Inés, and sits down on the floor without her notebook. Ramón looks into the wardrobe, then out at the sea: «Esta vez no me ha dicho nada.»"
+     }
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": {
+    "t": "La gran noche",
+    "en": "The big night"
+   },
+   "arc": "A hundred people are coming at nine, and the queen has run away, again on the opening night. Everybody looks for her where they would hide themselves. It begins to rain into the patio. Pilar has a key to the old cinema. And when the film stops before the end, the screen stays white.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Yo sé dónde no está",
+       "en": "I know where she isn't"
+      },
+      "set": "patio",
+      "cast": [
+       "ded",
+       "lucia",
+       "mateo"
+      ],
+      "beat": "They all shout at once: the station, the hospital, the beach! Tomás sits on his chair and does not move. «Aquella noche la busqué en todas partes.» «¿Y?» «En todas menos una.» He gets up, puts on his cap, comes back, takes it off again, borrows a comb. «¿Dónde?» «No lo sé todavía», he says. «Pero sé dónde no está.» He goes, slowly, as if he had time. They run."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "El tren de las cinco",
+       "en": "The five o'clock train"
+      },
+      "set": "train_inside",
+      "cast": [
+       "lucia",
+       "prodavets"
+      ],
+      "beat": "Lucía runs through the train looking under hats. In the last carriage a white head at the window: she sits down opposite and says everything she has never said to anyone, that she would never have stayed, that it is the first door she didn't mind sharing. The lady turns round: a stranger, in tears, who holds her hand. A hand comes in for the tickets: Pilar. And outside the window the station has begun to move."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Es solo agua",
+       "en": "It's only water"
+      },
+      "set": "patio",
+      "cast": [
+       "mateo",
+       "paco",
+       "ines"
+      ],
+      "beat": "A hundred chairs, a sheet for a screen, lights. Mateo is alone with it all, and it is starting: one drop. «No es nada.» Two drops. Paco puts a pot on the machine, a pan on the ham, an umbrella over Inés. The first people come in their best clothes and sit down in the rain, politely, because they have paid. «¿Es parte de la película?» asks one. «Sí», says Mateo. «Esto es… la Luna.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Llaman a la puerta",
+       "en": "Someone's knocking"
+      },
+      "set": "beach",
+      "cast": [
+       "carmen",
+       "ded",
+       "boris"
+      ],
+      "beat": "Tomás's boat, rain on the roof. Carmen inside, in the dark, in her coat, with the cat. «Aquí no va a mirar nadie.» «Yo sí miraría», says Ramón. Three steps outside. Then something she has waited for for fifty years: somebody knocks. Not loud. «Está abierto», says Carmen crossly. He doesn't come in. «No vengo a buscarte. Vengo a llamar.» And he knocks again, better."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La llave de Pilar",
+       "en": "Pilar's key"
+      },
+      "set": "street",
+      "cast": [
+       "prodavets",
+       "mateo",
+       "paco",
+       "lucia"
+      ],
+      "beat": "«Los domingos limpio el cine viejo», says Pilar, back with the last train and with Lucía, and lifts a key. The whole public gets up. A procession through the rain: a hundred chairs, a ham, the machine under a tablecloth like a saint, Paco in front with a lamp, Mateo behind, counting heads and losing count. The dust on the old door says a word somebody wrote with a finger a long time ago: 'Closed'."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Un minuto más",
+       "en": "One more minute"
+      },
+      "set": "cinema",
+      "cast": [
+       "mateo",
+       "lucia",
+       "dima"
+      ],
+      "beat": "The house is full, it is nine o'clock, and there is no queen. Someone has to talk. Mateo, who has made people wait all his life, stands alone in the light. He tells a joke; it has no end. He plays guitar; it has one string. From the side Lucía makes signs: longer! Hugo does a trick with a coin and really loses it. «Un minuto más», says Mateo, and for once he knows exactly how long that is."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Su propia voz",
+       "en": "Her own voice"
+      },
+      "set": "cinema",
+      "cast": [
+       "carmen",
+       "ded",
+       "lucia"
+      ],
+      "beat": "The film has begun. Carmen, wet, stands at the very back in the dark, with one hand on the door. The queen opens her mouth: «¡Soldados!», low, slow, hers. Nobody laughs. A moment later the coffee-pot ship lands, and everybody laughs, and it's a warm noise. Carmen isn't watching the film, she's watching the backs of a hundred heads. Tomás is watching her. Lucía quietly closes the door behind them."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "¡Ya vienen!",
+       "en": "They're coming!"
+      },
+      "set": "cinema",
+      "cast": [
+       "paco",
+       "carmen",
+       "ded"
+      ],
+      "beat": "The picture jumps, shakes, goes out. White. The end is missing. A hundred people wait; a sweet falls down and rolls through all the rows. Carmen doesn't move, she has become very small. Then heavy steps on the stage: a man of fifty-eight, with a moustache and a pot on his head, his voice shaking: «¡Mi reina, ya vienen!» Nobody breathes. In the last row somebody takes off a wet coat."
+     }
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": {
+    "t": "Tercero izquierda",
+    "en": "Third floor left"
+   },
+   "arc": "The queen finds her ending. People pay, some of them twenty years late, and still one euro is missing. The month is over, two suitcases stand by a door, and on the third floor there is again a key too many. At the very end Ramón gets his answer.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La reina se queda",
+       "en": "The queen stays"
+      },
+      "set": "cinema",
+      "cast": [
+       "carmen",
+       "paco",
+       "dima",
+       "ded"
+      ],
+      "beat": "Carmen comes down through the rows in the light of the empty screen. The humans have come to buy the moon: Hugo, with a flag made of a napkin. The queen looks at him for a long time. «¿Tenéis hambre?» No battle: she has them sit down. They may stay, she says, if they bring their own chair, and pay, and knock. From the first row, softly, Tomás: «Corten.» And after that nothing can be heard any more, for minutes."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Tres aviones verdes",
+       "en": "Three green planes"
+      },
+      "set": "beach",
+      "cast": [
+       "ines",
+       "paco",
+       "boris"
+      ],
+      "beat": "While the others celebrate, Paco takes Inés down to the beach in her pyjamas and coat. Nothing. Dark, sea. «Espera.» Far out, a row of lights, a big ship on its way north; and the lights go off, and on, and off, and on. Paco has the phone to his ear and holds it out to her. She doesn't take it. She gets out the three green planes and throws them, one after the other, as far as she can."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Veinte años de cuentas",
+       "en": "Twenty years of bills"
+      },
+      "set": "bartapas",
+      "cast": [
+       "paco",
+       "lucia",
+       "prodavets"
+      ],
+      "beat": "They count: it is much, it is not enough. Then the door opens: a man wants to pay for a coffee. From 2009. Behind him the queue goes round the square. Lucía opens the thick book. «Tres cervezas, dos cafés y un 'mañana te pago'.» Paco pushes the money back out of pure habit; Pilar holds his arms behind his back. «Repite conmigo: gracias.» «¿Tortilla?» «No, Paco. Gracias.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Falta un euro",
+       "en": "One euro missing"
+      },
+      "set": "office",
+      "cast": [
+       "carmen",
+       "prodavets",
+       "ines"
+      ],
+      "beat": "The bank, a minute before closing time. Pilar behind the glass counts twenty thousand euros, twice, and the wall clock counts with her. «Veinte mil… menos uno.» Nobody has a coin left, not even in the sock. Inés looks at the ceiling. Then she takes off her shoe. She lays her euro on the counter and keeps a finger on it. «Quiero un papel», she says. «Con firma.» Carmen signs it, without reading, and that is love."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Nuestro",
+       "en": "Ours"
+      },
+      "set": "kitchen",
+      "cast": [
+       "lucia",
+       "mateo",
+       "boris"
+      ],
+      "beat": "The month is over. Two suitcases stand by the door since the morning, like then. «Entonces… te vas.» «Claro. ¿Y tú?» «Claro.» He opens the fridge for the journey: on the milk, on the bread, on the ham the old labels are crossed out, and on all of them, in her neat writing, it says «Nuestro». The line on the floor is gone, Ramón is wearing it. They come very close. A fat grey cat walks through the picture, takes his time, and when he's past, they are eating bread."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Querido Tomás",
+       "en": "Dear Tomás"
+      },
+      "set": "stairwell",
+      "cast": [
+       "carmen",
+       "ded",
+       "prodavets"
+      ],
+      "beat": "Carmen has written a letter, the first in fifty years. She gives it to Pilar, stamp and all. Pilar puts on the cap, takes three steps, and hands it to Tomás, who is standing next to them. He opens it, looks for his glasses, finds them. One word. «'Sí'», he reads. «¿Sí a qué?» «No me acuerdo de la pregunta», says Carmen, «pero hay mil cartas. En alguna estará.» He sits down on the stairs."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La misma llave",
+       "en": "The same key"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "ded",
+       "carmen"
+      ],
+      "beat": "On the landing stands Hugo with a suitcase, no job, no office. Up the stairs comes Tomás with a suitcase, out of breath; he has sold the boat. Each politely lets the other go first. «¿Yo? No, no. ¡Tú!» Both lift a hand, in both hands the same key. «¿Un problema?» Carmen looks at one, looks at the other. «No. Tú tienes un Hugo.» And, closing her door: «Yo no me equivoco nunca.»"
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Miau",
+       "en": "Miaow"
+      },
+      "set": "balcony",
+      "cast": [
+       "carmen",
+       "boris"
+      ],
+      "beat": "Night, the sea, two chairs. Down in the patio they are laughing. Ramón takes a deep breath: thirty days he has tried to tell somebody. «Tengo un secreto. Yo hablo.» «Ya lo sé, Ramón.» He falls off his chair. «¿Me entiendes?» «Desde el primer día.» «¿Y por qué no has dicho nada nunca?» Carmen opens her fan. «Porque hablas demasiado.» They look at the moon. «¿Hay jamón?» «Miau», says Carmen."
+     }
+    }
+   ]
+  }
+ ]
+}

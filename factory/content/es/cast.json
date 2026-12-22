@@ -1,1 +1,92 @@
-{"narrator": {"voice": 1}, "cast": {"lucia": {"name": "Luc\u00eda", "voice": 0, "who": "", "traits": ""}, "mateo": {"name": "Mateo", "voice": 5, "who": "", "traits": ""}, "paco": {"name": "Paco", "voice": 7, "pitch": -1, "who": "", "traits": ""}}}
+{
+ "narrator": {
+  "voice": 0
+ },
+ "names": [
+  "Madrid",
+  "España",
+  "Cádiz",
+  "Sevilla",
+  "París",
+  "Nido",
+  "Vidal",
+  "Elena",
+  "Manolo",
+  "Príncipe",
+  "patio"
+ ],
+ "cast": {
+  "lucia": {
+   "name": "Lucía",
+   "voice": 3,
+   "speed": 1.05,
+   "pitch": 0,
+   "who": "28, from Madrid, moved to Cádiz for an office job that does not exist any more",
+   "traits": "Has to be right. Corrects people, puts her name on her milk, makes rules and breaks them first. Cannot say 'I don't know' or 'I lost my job'. When she lies she gives far too many details."
+  },
+  "mateo": {
+   "name": "Mateo",
+   "voice": 8,
+   "speed": 1.0,
+   "pitch": 0,
+   "who": "30, says he is writing a book; really a journalist looking for the film star Carmen Vidal",
+   "traits": "Ten minutes late for everything, even fires. Charming, lazy, one shoelace always open. Answers a question with a joke, and hides his notebook under whatever is near."
+  },
+  "carmen": {
+   "name": "Carmen",
+   "voice": 4,
+   "speed": 0.95,
+   "pitch": -1,
+   "who": "74, owns the building; long ago the star of one lost film",
+   "traits": "Never makes a mistake and never says sorry. Enters without knocking, leaves with the last word and other people's food. Lies like an actress: big, beautiful, different every time. Talks to the cat."
+  },
+  "paco": {
+   "name": "Paco",
+   "voice": 6,
+   "speed": 1.0,
+   "pitch": 0,
+   "who": "58, owner of the bar on the ground floor, Inés's grandfather",
+   "traits": "Cannot say no and cannot lie. Every time he lies he offers you tortilla. Never lets anybody pay. Cries easily, says it is the onion."
+  },
+  "ines": {
+   "name": "Inés",
+   "voice": 1,
+   "speed": 1.05,
+   "pitch": 3,
+   "who": "9, lives with her grandfather Paco while her mother works on a ship",
+   "traits": "Runs the building like a detective agency. Sells information: one euro, always in advance. Deadly serious, never shouts, writes everything down."
+  },
+  "boris": {
+   "name": "Ramón",
+   "voice": 9,
+   "speed": 0.95,
+   "pitch": -1,
+   "who": "the building's fat grey cat; Paco calls him Manolo, Pilar calls him Príncipe",
+   "traits": "Knows everything from day 1 and says it out loud, but people hear only 'miau'. Tired old philosopher, eats five breakfasts in five flats. Offended when nobody listens, never surprised."
+  },
+  "dima": {
+   "name": "Hugo",
+   "voice": 5,
+   "speed": 1.1,
+   "pitch": 1,
+   "who": "27, from the company Nido, wants to turn the building into a hotel",
+   "traits": "Hoodie, big smile, everything is '¡genial!'. Says tú to everybody and never hears the word no. Lonely; calls clients he met once 'amigo'."
+  },
+  "ded": {
+   "name": "Tomás",
+   "voice": 7,
+   "speed": 0.9,
+   "pitch": -1,
+   "who": "78, lives alone on a boat in the harbour; directed Carmen's film; Hugo's grandfather",
+   "traits": "Few words, long silences. Has written to Carmen every week and never dared to ring her bell. Still directs: tells people where to stand and to do it again, but better."
+  },
+  "prodavets": {
+   "name": "Pilar",
+   "voice": 2,
+   "speed": 1.05,
+   "pitch": 0,
+   "who": "about 45, first-floor neighbour with seven jobs",
+   "traits": "She is behind every counter in town: market, hotel, station, hospital, post. Never explains it. Hears everything, repeats everything 'entre tú y yo'. The only person who is always on time."
+  }
+ }
+}

@@ -1,6 +1,6 @@
 """python3 tools/check_day.py L DAY  -> checks content/L/dayNN.json"""
 import sys, os, re, collections
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from vocab import *; import stage, ru_stress
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from vocab import *; import stage, ru_stress, old
 L, N = sys.argv[1], int(sys.argv[2]); bad = []; warn = []
 D = load(L, f'day{N:02d}.json'); PL = next(d for d in plan(L)['days'] if d['n'] == N); C = load(L, 'cast.json')['cast']
 est = lambda k, x: .35 + .075 * len(bare(x['t'], L))
@@ -25,7 +25,7 @@ def scene(where, sc, blk, wc):
             if 't' in x: text(where, x['t'], x.get('en'), blk); allt.append(x['t'])
             if 'who' in x and x['who'] not in C: bad.append(f'{where}: {x["who"]} has no voice in cast.json')
             for k in x:
-                if k not in ('who', 't', 'en', 'do', 'after', 'wait', 'cut', 'off'): bad.append(f'{where}: unknown field "{k}"')
+                if k not in ('who', 't', 'en', 'do', 'after', 'wait', 'cut', 'off', 'anon'): bad.append(f'{where}: unknown field "{k}"')
         ev, sp, T = stage.build(L, sc, est, word_clip=wc)
         if wc and T > 13: warn.append(f'{where}: clip is long (~{T:.0f} s)')
         if not wc and T > 75: warn.append(f'{where}: episode is long (~{T:.0f} s)')
@@ -44,8 +44,8 @@ for i, (b, p) in enumerate(zip(D['blocks'], PL['blocks'])):
         if not any(has(L, x['t'], w['id']) for x in ls): bad.append(f'{W}: the word is not said in its own clip')
         scene(W, sc, i, True)
         if len(w['more']) != 3: bad.append(f'{W}: "more" needs exactly 3 sentences')
-        for m in w['more']:
-            text(W + ' more', m[0], m[1], 99); seen[m[0]] += 1
+        for j, m in enumerate(w['more']):
+            text(W + f' more {j+1}', m[0], m[1], i if j < 2 else 99); seen[m[0]] += 1
             if not has(L, m[0], w['id']): bad.append(f'{W} more: the word is missing in "{m[0]}"')
             if len(tokens(L, m[0])) > 9: bad.append(f'{W} more: too long "{m[0]}"')
     e = b['ep']; W = f'block {i+1} episode'; ls = [x for x in e['say'] if 't' in x]
@@ -59,6 +59,9 @@ for i, (b, p) in enumerate(zip(D['blocks'], PL['blocks'])):
     if not q or len(q.get('no', [])) != 2 or len(q.get('a', [])) != 2: bad.append(f'{W}: ask needs q, en, a:[t,en], no:[[t,en],[t,en]]')
     else:
         for t, en in [(q['q'], q['en']), q['a'], *q['no']]: text(W + ' ask', t, en, i)
+    if N > 2:
+        tx = ' . '.join([x['t'] for sc in [e] + [w['clip'] for w in b['words']] for x in sc['say'] if 't' in x] + [m[0] for w in b['words'] for m in w['more']]); od = [o for o in old.due(L, N, i) if has(L, tx, o)]
+        if len(od) < 6: bad.append(f'{W}: only {len(od)} earlier words come back in this block, need 8 or more (python3 tools/old.py {L} {N})')
     ex = sum(bool(re.search(r'![»"”]?$', x['t'].strip())) for x in ls)
     if ex > max(2, len(ls) / 4): bad.append(f'{W}: {ex} of {len(ls)} lines end in "!"')
     if not any(x.get('do') or x.get('after') for x in e['say']): bad.append(f'{W}: no staging at all')

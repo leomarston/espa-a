@@ -34,11 +34,15 @@ def make(n):
     elif n == 'bark': b = mix(tone(np.linspace(520, 260, int(.13 * SR)), .13, 14, h=(1, .8, .5, .4)), noise(.13, 400, 2600, 24) * .6); y = seq((0, b), (.24, b * .85))
     elif n == 'coin': y = seq((0, tone(1975, .09, 12, h=(1, .3))), (.075, tone(2637, .5, 8, h=(1, .3))))
     elif n == 'steps': s = noise(.07, 80, 900, 40); y = seq(*[(i * .21, s * (.8 if i % 2 else 1)) for i in range(4)])
+    elif n == 'music':   # an old waltz from another room
+        M = [(0, 659), (.42, 587), (.63, 523), (.84, 494), (1.26, 523), (1.68, 440), (2.52, 523), (2.94, 494), (3.15, 440), (3.36, 415), (3.78, 494), (4.2, 440)]; B = [(0, 220, 262, 330), (1.26, 220, 262, 330), (2.52, 208, 247, 330), (3.78, 220, 262, 330)]
+        y = seq(*[(t, tone(f * (1 + .004 * np.sin(2 * np.pi * 5.5 * T(.75))), .75, 3.2, .02, h=(1, .5, .3, .15))) for t, f in M], *[(t, tone(b, .5, 6, h=(1, .4)) * .7) for t, b, c1, c2 in B], *[(t + .42 * k, .3 * mix(tone(c1, .3, 10), tone(c2, .3, 10))) for t, b, c1, c2 in B for k in (1, 2)])
+        F = np.fft.rfft(y); fr = np.fft.rfftfreq(len(y), 1 / SR); F[(fr > 2600) | (fr < 180)] *= .08; y = np.fft.irfft(F, len(y)); y = y / np.abs(y).max() + .02 * rng.standard_normal(len(y)) * (rng.random(len(y)) > .97); y[-SR // 2:] *= np.linspace(1, 0, SR // 2)
     elif n == 'card': y = seq((0, pluck(523.25, .5)), (.07, pluck(659.25, .5)), (.14, pluck(783.99, .7)))
     elif n == 'open': y = seq((0, pluck(392, .5)), (.11, pluck(523.25, .5)), (.22, pluck(493.88, .4)), (.33, pluck(659.25, .8)))
     else: raise KeyError(n)
     return (y / (np.abs(y).max() + 1e-9) * .5).astype(np.float32)
-GAIN = {'pop': .35, 'click': .4, 'ding': .3, 'door': .7, 'knock': .7, 'ring': .28, 'buzz': .25, 'boing': .35, 'whoosh': .3, 'crash': .5, 'splash': .45, 'cheer': .4, 'gasp': .4, 'meow': .3, 'bark': .4, 'coin': .3, 'steps': .5, 'card': .3, 'open': .32}
+GAIN = {'music': .3, 'pop': .35, 'click': .4, 'ding': .3, 'door': .7, 'knock': .7, 'ring': .28, 'buzz': .25, 'boing': .35, 'whoosh': .3, 'crash': .5, 'splash': .45, 'cheer': .4, 'gasp': .4, 'meow': .3, 'bark': .4, 'coin': .3, 'steps': .5, 'card': .3, 'open': .32}
 _c = {}
 def get(n):
     if n not in _c: _c[n] = make(n) * GAIN[n]

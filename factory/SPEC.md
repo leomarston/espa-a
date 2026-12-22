@@ -45,13 +45,13 @@ Voices 0–4 and 5–9 are the two genders (see `data/voices.json`). Two charact
 }, …8 ]}
 ```
 ### Word clip
-A 4–8 second mini cartoon that makes the word's meaning obvious. 1–2 lines (2 is better: statement and reply). The word itself (any form) is in at least one line.
+A 4–8 second mini cartoon that makes the word's meaning obvious. 1–3 lines (2 is best: statement and reply). The word itself (any form) is in at least one line.
 Show, don't explain: if the word is "tired", someone is lying on the floor. Then the app itself shows the word card and says the word.
-`more`: exactly 3 other sentences with the word, for later reviews. Take them from the human pool whenever one fits (see tools). 2–8 words each.
+`more`: exactly 3 other sentences with the word. The first two are played right after the clip, so they may use only words up to this block; the third is for later days and may use any word of the day. Take them from the human pool whenever one fits (see tools). 2–8 words each.
 ### Episode
 Days 1–3: 4–7 lines. Days 4–10: 6–10. Days 11–25: 8–14. Days 26–30: 12–20. Uses all 5 block words, each at least once. `ask`: one question about the plot, only learned words, one right answer and two wrong ones that are plausible.
 ### A line
-`{"who","t","en","do":[…],"after":[…]}`. `do` runs as the line starts, `after` when it ends. A beat with no speech: `{"do":[…],"wait":1.2}` (0.4–2.5 s). A cut to another place: `{"cut":{"set","time","weather","cast","props"}}`.
+`{"who","t","en","do":[…],"after":[…]}`. `"off":true` = the speaker is not in the picture; `"anon":true` = the caption shows "?" instead of the name (someone the story keeps secret). `do` runs as the line starts, `after` when it ends. A beat with no speech: `{"do":[…],"wait":1.2}` (0.4–2.5 s). A cut to another place: `{"cut":{"set","time","weather","cast","props"}}`.
 Lines are short: at most 9 words up to day 5, 12 up to day 15, 15 after that.
 `en` is what an English speaker would really say there, not a word-for-word gloss.
 ### Staging
@@ -69,8 +69,16 @@ think WHO PROP[,PROP]         (thought bubble)
 cam WHO_OR_ID mid|close|xclose    cam wide
 fx hearts|splash|stars|confetti|sweat|anger|question|exclaim|zzz|notes|poof|sparkle WHO_OR_ID
 time day|evening|night|morning    weather none|rain|snow
-sfx pop|ding|door|knock|ring|boing|whoosh|crash|splash|click|buzz|cheer|gasp|meow|bark|coin|steps
+sfx music|pop|ding|door|knock|ring|boing|whoosh|crash|splash|click|buzz|cheer|gasp|meow|bark|coin|steps
 ```
+Good to know:
+- `gest point` points the way the body faces (right at LL–C, left at CR–RR; `move` changes it). LL and RR are cut by the screen edge. People in neighbouring slots cover each other: use L/R, L/CR or CL/R for two and L/C/R for three.
+- Anyone parked at OFFL/OFFR may show at the edge when the camera is `mid` on somebody at L or R: use `close` or `wide` there. `enter` works without listing the person in `cast`.
+- `fall` gets up again after 1.5 s, `faint` stays down (eyes shut; from RR the head lands on the left). People stand on sofas, chairs and beds, they cannot sit or lie in them: standing behind a `table` looks like sitting. Things on a table hide small people behind it.
+- `word:TEXT@SLOT` is a paper card with that text (capitals, short). `clock:7:30` is a clock.
+- Things that carry a running story: `tapeline` (tape across the floor), `moka`, `tornpaper`, `betboard`, `onecoin`, `emptypan`, `rope`.
+- Voices: in `more`, sentence 1 is spoken by the first speaker of the clip, 2 by the second, 3 by someone else. Mind sola/solo and the like.
+- See your staging: `python3 tools/preview.py L DAY w01-w10,e2 /tmp/x.png` (then open the PNG). Look at every episode and every clip once.
 The app adds a sensible camera, looks and blinking by itself, so stage only what matters: moods, entrances, props that show the meaning, the punchline.
 Props, sets and actors that exist: `data/inventory.json`.
 
@@ -86,4 +94,5 @@ Props, sets and actors that exist: `data/inventory.json`.
 ## Tools (run from /home/claude/forge)
 - `python3 tools/check_plan.py L` checks words.json, cast.json and plan.json.
 - `python3 tools/pool.py L DAY [word …]` real human sentences that use only words known by the end of that day.
+- `python3 tools/old.py L DAY` earlier words that are due again, per block: work at least 8 into each block, where they fit by themselves.
 - `python3 tools/check_day.py L DAY` checks a day file: format, staging, unknown words, repeats. A day is done when it prints `ALL GOOD`.
