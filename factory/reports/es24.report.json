@@ -1,14 +1,8 @@
 [
  {
-  "at": "e4/4",
-  "want": "Ya.",
-  "heard": "Yeah.",
-  "err": 1.0
- },
- {
-  "at": "e7/8",
-  "want": "Ya.",
-  "heard": "Yeah.",
+  "at": "x08/3",
+  "want": "Mío.",
+  "heard": "Meal.",
   "err": 1.0
  }
 ]

@@ -1,14 +1,1 @@
-[
- {
-  "at": "w07/2",
-  "want": "¿Jamón?",
-  "heard": "Hamon.",
-  "err": 0.2
- },
- {
-  "at": "w21/2",
-  "want": "¿Así?",
-  "heard": "Ah see?",
-  "err": 1.0
- }
-]
+[]

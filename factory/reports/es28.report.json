@@ -1,14 +1,8 @@
 [
  {
-  "at": "e1/answer",
-  "want": "De Carmen.",
-  "heard": "The Carmen.",
-  "err": 0.25
- },
- {
-  "at": "e3/8",
-  "want": "Uno… Dos…",
-  "heard": "Uno o dos.",
-  "err": 0.17
+  "at": "x06/3",
+  "want": "¡Ya!",
+  "heard": "Yeah.",
+  "err": 1.0
  }
 ]

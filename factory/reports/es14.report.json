@@ -1,14 +1,1 @@
-[
- {
-  "at": "e7/answer",
-  "want": "Hugo.",
-  "heard": "Ugo.",
-  "err": 0.25
- },
- {
-  "at": "e8/13",
-  "want": "Hoy sí.",
-  "heard": "Poisy.",
-  "err": 0.6
- }
-]
+[]

@@ -1,20 +1,8 @@
 [
  {
-  "at": "e4/2",
-  "want": "Carmen.",
-  "heard": "Kärmen.",
-  "err": 0.17
- },
- {
-  "at": "w26/2",
-  "want": "¡Que sí!",
-  "heard": "Cassie?",
-  "err": 0.8
- },
- {
-  "at": "e6/10",
-  "want": "Calla, Manolo.",
-  "heard": "Cayamanolo.",
-  "err": 0.18
+  "at": "x01/2",
+  "want": "¿Así?",
+  "heard": "Us.",
+  "err": 0.67
  }
 ]

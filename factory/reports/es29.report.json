@@ -1,14 +1,8 @@
 [
  {
-  "at": "e2/19",
-  "want": "Uy.",
-  "heard": "Oi.",
-  "err": 1.0
- },
- {
-  "at": "e6/19",
-  "want": "Ya.",
-  "heard": "Yeah.",
-  "err": 1.0
+  "at": "x18/1",
+  "want": "Lucía, te veo doble.",
+  "heard": "Lucía TVOW",
+  "err": 0.47
  }
 ]
