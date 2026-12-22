@@ -109,3 +109,5 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-
 .about{font-size:14px;font-weight:600;line-height:1.45;margin-top:14px;opacity:.85}.about a{color:inherit}
 @media(max-height:640px){.t{font-size:min(var(--fs,30px),25px)}.en{font-size:15px;margin-top:3px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.hl{color:var(--lit)}
