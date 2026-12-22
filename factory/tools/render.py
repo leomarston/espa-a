@@ -27,7 +27,7 @@ def trim(y):
 def resample(y, k):   # k > 1: higher and shorter
     n = int(len(y) / k); return np.interp(np.arange(n) * k, np.arange(len(y)), y).astype(np.float32)
 def speak(text, voice, speed, pitch):
-    k = 2 ** (pitch / 12); g = sherpa_onnx.GenerationConfig(); g.sid = voice; g.num_steps = a.steps; g.speed = max(.5, speed / k); g.extra = {'lang': L}
+    k = 2 ** (pitch / 12); g = sherpa_onnx.GenerationConfig(); g.sid = voice; g.num_steps = STEPS[0]; g.speed = max(.5, speed / k); g.extra = {'lang': L}
     o = TTS.generate(text, g); y = np.array(o.samples, dtype=np.float32)
     if k != 1: y = resample(y, k)
     y = trim(y); r = np.sqrt(np.mean(y[np.abs(y) > .01] ** 2)) if (np.abs(y) > .01).any() else 1; y = y * (.11 / r); m = np.abs(y).max()
@@ -38,6 +38,7 @@ def hear(y):
         if t.startswith((' ', '▁')) or not ws: ws.append([t.strip(' ▁'), tm - .25])
         else: ws[-1][0] += t
     return r.text, ws
+STEPS = [a.steps]
 report = []
 NUMW = {'es': 'cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece quince veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento mil millon millones doscientos doscientas primero primera segundo',
  'it': 'zero uno una un due tre quattro cinque sei sette otto nove dieci undici dodici venti trenta quaranta cinquanta sessanta settanta ottanta novanta cento mila mille milione milioni primo prima secondo',
@@ -50,8 +51,9 @@ def fair(want, heard):   # "3 euro" and "tre euro" are the same thing heard
 SAME = {'see': 'si', 'c': 'si', 'sea': 'si', 'two': 'tu', 'too': 'tu', 'to': 'tu', 'yes': 'yo', 'k': 'que', 'okay': 'que', 'ok': 'que', 'key': 'chi', 'ma': 'ma', 'know': 'no', 'nah': 'na', 'e': 'e', 'eh': 'e'}   # one-syllable lines are often written down as English
 def record(text, voice, speed, pitch, tag):
     want = norm(text); j = ''.join(want); best = None
-    for n in range(5 if len(j) > 3 else 2):
-        y = speak(text, voice, speed * (1 if n < 3 else .93), pitch); h, ws = hear(y); got = SAME.get(''.join(norm(h)), ''.join(norm(h))) if len(j) < 4 else ''.join(norm(h)); fw, fh = fair(text, h); cer = lev(j, got) / max(1, len(j)) if fw == j else lev(fw, fh) / max(1, len(j)); dur = len(y) / SR; cps = len(j) / dur
+    for n in range(8 if len(j) > 3 else 2):   # the voice sometimes babbles on one wording: then nudge the punctuation, the speed, the steps
+        tx = [text, text, text, re.sub(r'\.$', '!', text), text.replace('. ', ', '), text.rstrip('.!?…') + ' …', text.replace(',', ''), text + ' '][n]; STEPS[0] = a.steps + (0 if n < 5 else 6)
+        y = speak(tx, voice, speed * [1, 1, 1.04, .95, .97, .92, 1.06, .88][n], pitch); h, ws = hear(y); got = SAME.get(''.join(norm(h)), ''.join(norm(h))) if len(j) < 4 else ''.join(norm(h)); fw, fh = fair(text, h); cer = lev(j, got) / max(1, len(j)) if fw == j else lev(fw, fh) / max(1, len(j)); dur = len(y) / SR; cps = len(j) / dur
         bad = cer + (0 if 4 < cps < 26 or len(j) < 5 else .5)
         if best is None or bad < best[0]: best = (bad, y, ws, h)
         if bad <= (.0 if len(j) > 7 else .2): break
@@ -144,7 +146,7 @@ for bi, b in enumerate(D['blocks']):
     B['extra'] = []
     for x in [x for x in EXTRA if x['block'] == bi + 1]:
         xk += 1; tag = f'x{xk:02d}'; f = f'a/d{N:02d}/{tag}.mp3'
-        if skip(tag): B['extra'] = (old['blocks'][bi].get('extra') or []); continue
+        if skip(tag): B['extra'] += [y for y in old['blocks'][bi].get('extra') or [] if y['a'] == f]; continue
         m, ev, ls, T = scene(x['clip'], tag, False); total += m.save(f'{a.out}/{f}', T); B['extra'].append({'id': x['id'], 'a': f, 'ev': ev, 'lines': ls, 'end': T})
     res['blocks'].append(B); print(f'{L} day {N} block {bi+1} done, {total:.0f} s of audio in {time.time()-t0:.0f} s', flush=True)
 try: LT = load(L, 'letters.json').get(str(N))
