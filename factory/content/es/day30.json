@@ -137,7 +137,7 @@
      },
      {
       "who": "carmen",
-      "t": "¿Y tú vienes a luchar o a comer?",
+      "t": "¿Tú vienes a luchar o a comer?",
       "en": "So have you come to fight or to eat?",
       "do": [
        "cam carmen close",
@@ -147,8 +147,8 @@
      },
      {
       "who": "dima",
-      "t": "Estoy cansado del camino. Y hoy solo he comido un euro.",
-      "en": "I'm tired from the journey. And all I've eaten today is a euro.",
+      "t": "Vengo de muy lejos. Y hoy solo he comido un euro.",
+      "en": "I've come a very long way. And all I've eaten today is a euro.",
       "do": [
        "cam dima mid",
        "look dima down",
@@ -359,8 +359,8 @@
      },
      {
       "who": "ines",
-      "t": "Nunca salimos a esta hora.",
-      "en": "We never go out this late.",
+      "t": "Nunca salimos a estas horas.",
+      "en": "We're never out this late.",
       "do": [
        "cam ines close",
        "look ines paco",
@@ -643,8 +643,8 @@
      },
      {
       "who": "ines",
-      "t": "¿Y cuándo vuelve?",
-      "en": "And when is she coming back?",
+      "t": "¿Y en Navidad? ¿Para?",
+      "en": "And at Christmas? Does it stop?",
       "do": [
        "cam ines close",
        "look ines right",
@@ -653,8 +653,8 @@
      },
      {
       "who": "paco",
-      "t": "En Navidad.",
-      "en": "At Christmas.",
+      "t": "En Navidad, sí.",
+      "en": "At Christmas, yes.",
       "do": [
        "cam paco close",
        "look paco ines",
@@ -695,20 +695,20 @@
      }
     ],
     "ask": {
-     "q": "¿Cuándo vuelve la madre de Inés?",
-     "en": "When is Inés's mother coming back?",
+     "q": "¿Quién juega con la luz del barco?",
+     "en": "Who is playing with the ship's lights?",
      "a": [
-      "En Navidad",
-      "At Christmas"
+      "La madre de Inés",
+      "Inés's mother"
      ],
      "no": [
       [
-       "Mañana",
-       "Tomorrow"
+       "El capitán",
+       "The captain"
       ],
       [
-       "El próximo verano",
-       "Next summer"
+       "Mateo",
+       "Mateo"
       ]
      ]
     }
@@ -757,8 +757,8 @@
      },
      {
       "who": "lucia",
-      "t": "Apenas a la mitad. Y es para hoy.",
-      "en": "Barely half. And it's due today.",
+      "t": "Ni a la mitad. Y es para hoy.",
+      "en": "Not even halfway. And it's due today.",
       "do": [
        "cam lucia close",
        "look lucia down",
@@ -811,8 +811,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Qué café?",
-      "en": "What coffee?",
+      "t": "¿Un café? ¿De cuándo?",
+      "en": "A coffee? From when?",
       "do": [
        "cam paco close",
        "look paco c",
@@ -821,8 +821,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Uno de hace veinte años.",
-      "en": "One from twenty years ago.",
+      "t": "De hace veinte años.",
+      "en": "Twenty years ago.",
       "do": [
        "cam prodavets close",
        "look prodavets v",
@@ -1188,8 +1188,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Cómo que menos uno?",
-      "en": "What do you mean, minus one?",
+      "t": "¿Menos uno?",
+      "en": "Minus one?",
       "do": [
        "cam carmen close",
        "look carmen prodavets",
@@ -1648,7 +1648,7 @@
        "cam wide",
        "fx hearts lucia",
        "enter boris C walk",
-       "hold boris rope",
+       "hold boris tapeline",
        "mood boris neutral",
        "look boris cam"
       ],
@@ -1656,8 +1656,8 @@
      },
      {
       "who": "boris",
-      "t": "No molesto. Yo no veo nada.",
-      "en": "Don't mind me. I can't see a thing.",
+      "t": "Me llevo la línea. Yo no he visto nada.",
+      "en": "I'm taking the line. I didn't see a thing.",
       "do": [
        "cam boris xclose",
        "look boris cam",

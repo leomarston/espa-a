@@ -13,7 +13,7 @@
        "mateo": "OFFL"
       },
       "props": [
-       "calendarday@C*1.2"
+       "word:VIERNES@C*0.62"
       ],
       "say": [
        {
@@ -21,7 +21,7 @@
         "t": "¡Es viernes!",
         "en": "It's Friday!",
         "do": [
-         "enter mateo CL hop",
+         "enter mateo L hop",
          "mood mateo happy",
          "gest mateo raise"
         ]
@@ -200,7 +200,7 @@
        "Wake me up at eight."
       ],
       [
-       "Tranquilo, ya estoy despierta.",
+       "Tranquila, ya estoy despierto.",
        "It's OK, I'm already awake."
       ]
      ]
@@ -208,10 +208,10 @@
     {
      "id": "nueve",
      "clip": {
-      "set": "patio",
-      "time": "day",
+      "set": "kitchen",
+      "time": "morning",
       "cast": {
-       "ines": "L",
+       "lucia": "L",
        "mateo": "R"
       },
       "props": [
@@ -219,25 +219,32 @@
       ],
       "say": [
        {
-        "who": "ines",
-        "t": "Siete, ocho, nueve. ¿Y mi otro euro?",
-        "en": "Seven, eight, nine. Where's my other euro?",
+        "who": "lucia",
+        "t": "Siete, ocho, nueve. Ayer compré diez.",
+        "en": "Seven, eight, nine. I bought ten yesterday.",
         "do": [
-         "gest ines point",
-         "hold mateo eurocoin",
+         "hold mateo egg",
+         "gest lucia point",
+         "mood lucia thinking",
+         "look mateo up",
          "mood mateo smug"
         ],
         "after": [
-         "prop n9@C on:table pop"
+         "prop n9@C*1.1 on:table pop",
+         "mood lucia angry",
+         "look lucia mateo"
         ]
        },
        {
         "who": "mateo",
-        "t": "¿Qué euro?",
-        "en": "What euro?",
+        "t": "Cuenta otra vez.",
+        "en": "Count again.",
         "do": [
-         "look mateo up",
-         "mood mateo smug"
+         "mood mateo smug",
+         "look mateo lucia"
+        ],
+        "after": [
+         "eat mateo"
         ]
        }
       ]
@@ -280,8 +287,8 @@
      },
      {
       "who": "lucia",
-      "t": "Chist. ¿Te he despertado?",
-      "en": "Shh. Did I wake you?",
+      "t": "Uy. ¿Te he despertado?",
+      "en": "Oops. Did I wake you?",
       "do": [
        "sfx crash",
        "enter lucia CR hop",
@@ -485,8 +492,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¿Un animal aquí? Qué extraño.",
-        "en": "An animal, here? How strange.",
+        "t": "¿Y este qué hace aquí? Qué extraño.",
+        "en": "What's he doing here? How strange.",
         "do": [
          "hold ines notebook",
          "enter lucia R walk",
@@ -496,8 +503,8 @@
        },
        {
         "who": "ines",
-        "t": "Mucho. Los viernes nunca viene.",
-        "en": "Very. It never comes on Fridays.",
+        "t": "Mucho. Los viernes no viene nunca.",
+        "en": "Very. He never comes on Fridays.",
         "do": [
          "mood ines thinking",
          "look ines duck"
@@ -996,15 +1003,15 @@
        },
        {
         "who": "prodavets",
-        "t": "¿Has levantado el jamón otra vez?",
-        "en": "Have you been lifting the ham again?",
+        "t": "¿Y cómo has llegado hasta aquí?",
+        "en": "So how did you get here?",
         "do": [
          "mood prodavets thinking",
          "look prodavets paco"
         ],
         "after": [
-         "nod paco",
-         "look paco down"
+         "mood paco surprised",
+         "look paco cam"
         ]
        }
       ]
@@ -1120,8 +1127,8 @@
        "She sings while she makes dinner."
       ],
       [
-       "Mientras tanto, haz una llamada.",
-       "In the meantime, make a phone call."
+       "Tú, mientras tanto, limpia la cocina.",
+       "You clean the kitchen in the meantime."
       ]
      ]
     }
@@ -1181,8 +1188,8 @@
      },
      {
       "who": "carmen",
-      "t": "Esconderse es malo para la espalda.",
-      "en": "Hiding is bad for your back.",
+      "t": "Esconderse así es malo para la espalda.",
+      "en": "Hiding like that is bad for your back.",
       "do": [
        "enter carmen LL pop",
        "mood carmen smug",
@@ -1630,8 +1637,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Qué regalo?",
-      "en": "What present?",
+      "t": "¿Ah, sí? A ver.",
+      "en": "Oh yeah? Let's see it.",
       "do": [
        "mood mateo surprised"
       ]
@@ -1666,8 +1673,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Qué banco?",
-      "en": "What bench?",
+      "t": "¿El banco?",
+      "en": "The bench?",
       "do": [
        "mood lucia surprised",
        "cam lucia close"
@@ -1728,7 +1735,7 @@
        "lucia": "OFFL"
       },
       "props": [
-       "calendarday@C"
+       "word:SÁBADO@C*0.65"
       ],
       "say": [
        {
@@ -1736,7 +1743,7 @@
         "t": "¡Las nueve! ¡Llego tarde!",
         "en": "Nine o'clock! I'm late!",
         "do": [
-         "enter lucia CL hop",
+         "enter lucia L hop",
          "hold lucia bag",
          "mood lucia scared",
          "hold prodavets ball"
@@ -1896,7 +1903,8 @@
          "sfx crash",
          "hold mateo none",
          "prop ball@CR drop",
-         "unprop vase poof",
+         "unprop vase",
+         "prop roto=pow@C*0.7 pop",
          "mood mateo scared",
          "jump mateo"
         ],
@@ -2598,7 +2606,7 @@
       "say": [
        {
         "who": "mateo",
-        "t": "¡Pilar, que la calle está allí!",
+        "t": "¡Pilar, que la calle es por allí!",
         "en": "Pilar, the road's over there!",
         "do": [
          "mood mateo scared",
@@ -2708,8 +2716,8 @@
        },
        {
         "who": "prodavets",
-        "t": "¿Ya? ¡Pero si acabamos de empezar!",
-        "en": "Already? But we've only just started!",
+        "t": "¿Ya? ¡Acabamos de empezar!",
+        "en": "Already? We've only just started!",
         "do": [
          "mood prodavets surprised"
         ]
@@ -3041,7 +3049,7 @@
      },
      "more": [
       [
-       "Pues no estoy seguro.",
+       "Pues no estoy segura.",
        "Well, I'm not sure."
       ],
       [
@@ -3239,8 +3247,8 @@
        },
        {
         "who": "ines",
-        "t": "Eso es una idea. Yo quiero hechos.",
-        "en": "That's an idea. I want facts.",
+        "t": "Tú crees. Yo quiero hechos.",
+        "en": "You think. I want facts.",
         "do": [
          "mood ines neutral",
          "look ines mateo",
@@ -3259,8 +3267,8 @@
        "The fact is, you didn't call."
       ],
       [
-       "Eso no es un hecho.",
-       "That's not a fact."
+       "Lo hecho, hecho está.",
+       "What's done is done."
       ]
      ]
     }

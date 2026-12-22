@@ -1467,14 +1467,14 @@
        },
        {
         "who": "carmen",
-        "t": "Del jamón. Del tuyo.",
-        "en": "From ham. Yours.",
+        "t": "De no llevar nada.",
+        "en": "From not carrying anything.",
         "do": [
          "mood carmen smug",
-         "hold mateo none",
-         "hold carmen jamon"
+         "look carmen mateo"
         ],
         "after": [
+         "look mateo down",
          "mood mateo sad"
         ]
        }
@@ -2028,8 +2028,8 @@
        "Before you came, everything worked."
       ],
       [
-       "El teléfono dejó de funcionar.",
-       "The phone stopped working."
+       "Esto ya no funciona como antes.",
+       "This doesn't work like it used to."
       ]
      ]
     },
@@ -3560,8 +3560,8 @@
      },
      {
       "who": "lucia",
-      "t": "Tengo puesto, proyecto… Silla, todavía no.",
-      "en": "I've got a job, a project… No chair yet.",
+      "t": "Tengo proyecto y todo. Silla, todavía no.",
+      "en": "I've got a project and everything. No chair yet.",
       "do": [
        "mood lucia smug",
        "cam lucia mid"
@@ -3658,7 +3658,7 @@
      },
      {
       "who": "lucia",
-      "t": "Yo reconozco esa cara.",
+      "t": "Reconozco esa cara.",
       "en": "I recognise that face.",
       "do": [
        "cam boris close",
@@ -3689,8 +3689,8 @@
      },
      {
       "who": "lucia",
-      "t": "Es mi propia casa.",
-      "en": "It's my own house.",
+      "t": "Pero si es mi propia casa.",
+      "en": "But that's my own house.",
       "do": [
        "hold lucia document",
        "mood lucia scared",

@@ -47,8 +47,8 @@
      },
      "more": [
       [
-       "Ayer ayudé a mi padre.",
-       "I helped my father yesterday."
+       "Ayer no hice nada.",
+       "I didn't do anything yesterday."
       ],
       [
        "Ayer vi a tu hermano en el bar.",
@@ -105,8 +105,8 @@
        "I got home very late last night."
       ],
       [
-       "Anoche alguien me robó el móvil.",
-       "Somebody stole my phone last night."
+       "Anoche no dormí nada.",
+       "I didn't sleep at all last night."
       ]
      ]
     },
@@ -190,8 +190,8 @@
       "say": [
        {
         "who": "dima",
-        "t": "¡Carmen! ¿Me recuerdas?",
-        "en": "Carmen! Remember me?",
+        "t": "¡Carmen! ¿Recuerdas lo del hotel?",
+        "en": "Carmen! Remember the hotel thing?",
         "do": [
          "enter dima R hop",
          "mood dima happy",
@@ -357,8 +357,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿No lo recuerdas?",
-      "en": "Don't you remember?",
+      "t": "¿No recuerdas nada?",
+      "en": "Don't you remember anything?",
       "do": [
        "mood lucia happy"
       ]
@@ -976,8 +976,8 @@
       "say": [
        {
         "who": "carmen",
-        "t": "¿Años? Veinte.",
-        "en": "Age? Twenty.",
+        "t": "Veinte años. Escribe.",
+        "en": "Twenty years old. Write that down.",
         "do": [
          "hold prodavets notebook",
          "mood carmen smug",
@@ -1196,36 +1196,46 @@
     {
      "id": "mujer",
      "clip": {
-      "set": "station",
-      "time": "day",
+      "set": "bathroom",
+      "time": "morning",
       "cast": {
        "carmen": "L",
-       "mateo": "OFFR"
+       "lucia": "R"
       },
       "props": [
-       "puerta=door@C",
-       "cartel=woman@C*0.45 on:puerta"
+       "espejo=mirror@C*1.4"
       ],
       "say": [
        {
         "who": "carmen",
-        "t": "Ese baño es de mujeres.",
-        "en": "That's the women's bathroom.",
+        "t": "¡Qué mujer más guapa!",
+        "en": "What a beautiful woman!",
         "do": [
-         "enter mateo R pop",
-         "sfx door",
-         "mood mateo happy",
-         "look carmen mateo",
-         "mood carmen neutral"
+         "mood carmen love",
+         "look carmen espejo",
+         "fx sparkle espejo",
+         "think carmen woman",
+         "hold lucia towel",
+         "mood lucia angry"
         ]
        },
        {
-        "who": "mateo",
-        "t": "Ahora ya lo sé.",
-        "en": "I know that now.",
+        "who": "lucia",
+        "t": "Señora, es usted.",
+        "en": "Carmen, that's you.",
         "do": [
-         "mood mateo scared",
-         "look mateo cam"
+         "mood lucia angry",
+         "look lucia carmen"
+        ]
+       },
+       {
+        "who": "carmen",
+        "t": "Ya lo sé.",
+        "en": "I know.",
+        "do": [
+         "mood carmen smug",
+         "look carmen espejo",
+         "cam carmen close"
         ]
        }
       ]
@@ -1801,8 +1811,8 @@
      },
      {
       "who": "mateo",
-      "t": "Ese parece muy rico.",
-      "en": "That one looks really good.",
+      "t": "¿Me das ese?",
+      "en": "Can I have that one?",
       "do": [
        "enter mateo C walk",
        "mood mateo love",
@@ -2084,7 +2094,7 @@
        },
        {
         "who": "dima",
-        "t": "Nadie responde.",
+        "t": "No responde nadie.",
         "en": "Nobody's answering.",
         "do": [
          "mood dima sad",
@@ -2350,59 +2360,62 @@
     {
      "id": "preguntar",
      "clip": {
-      "set": "market",
+      "set": "carinside",
       "time": "day",
       "cast": {
-       "carmen": "L",
-       "prodavets": "R"
+       "ines": "L",
+       "paco": "R"
       },
-      "props": [
-       "mesa=table@C",
-       "queso=cheese@C on:mesa"
-      ],
+      "props": [],
       "say": [
        {
-        "who": "carmen",
-        "t": "¿Está bueno este queso?",
-        "en": "Is this cheese good?",
+        "who": "ines",
+        "t": "¿Te puedo preguntar otra cosa?",
+        "en": "Can I ask you something else?",
         "do": [
-         "look carmen queso",
-         "mood carmen thinking"
+         "mood ines neutral",
+         "look ines paco",
+         "think ines question",
+         "mood paco sleepy"
         ]
        },
        {
-        "who": "prodavets",
-        "t": "Muy bueno. ¿Cuánto le pongo?",
-        "en": "Very good. How much would you like?",
+        "who": "paco",
+        "t": "No.",
+        "en": "No.",
         "do": [
-         "mood prodavets happy",
-         "unprop queso",
-         "hold carmen cheese"
+         "mood paco sleepy",
+         "no paco"
         ]
        },
        {
         "do": [
-         "eat carmen",
-         "mood prodavets surprised",
-         "look prodavets carmen"
+         "look ines paco",
+         "mood ines thinking",
+         "look paco right"
         ],
-        "wait": 1.4
+        "wait": 1.1
        },
        {
-        "who": "carmen",
-        "t": "Nada. Solo pregunto.",
-        "en": "None. I'm just asking.",
+        "who": "ines",
+        "t": "¿Por qué?",
+        "en": "Why?",
         "do": [
-         "mood carmen neutral",
-         "look carmen up"
+         "mood ines neutral",
+         "look ines paco",
+         "cam ines close"
+        ],
+        "after": [
+         "cam wide",
+         "mood paco sad"
         ]
        }
       ]
      },
      "more": [
       [
-       "¿Puedo preguntarte una cosa?",
-       "Can I ask you something?"
+       "Tengo que preguntarte algo.",
+       "I have to ask you something."
       ],
       [
        "Pregunta en el bar.",
@@ -2505,8 +2518,8 @@
        },
        {
         "who": "carmen",
-        "t": "¿Qué otros?",
-        "en": "What others?",
+        "t": "Nunca vienen.",
+        "en": "They never come.",
         "do": [
          "mood carmen neutral",
          "look carmen prodavets",
@@ -2521,8 +2534,8 @@
        "Dinner's at eight."
       ],
       [
-       "Mi hijo tiene ocho años.",
-       "My son is eight."
+       "Trabajo ocho horas al día.",
+       "I work eight hours a day."
       ],
       [
        "Solo leí ocho páginas.",
@@ -2570,8 +2583,8 @@
        },
        {
         "who": "carmen",
-        "t": "Ya no.",
-        "en": "Not any more.",
+        "t": "Ya hay sitio.",
+        "en": "Now there's room.",
         "do": [
          "gest carmen rest",
          "mood carmen smug",
@@ -2930,8 +2943,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Estás en la primera página.",
-        "en": "You're on the first page.",
+        "t": "Vas por la primera página.",
+        "en": "You're only on page one.",
         "do": [
          "hold prodavets broom",
          "mood prodavets neutral",

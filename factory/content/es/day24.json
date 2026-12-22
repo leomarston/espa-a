@@ -460,8 +460,8 @@
      },
      {
       "who": "paco",
-      "t": "… es de la luna.",
-      "en": "… belongs to the moon.",
+      "t": "…es de la luna.",
+      "en": "…belongs to the moon.",
       "do": [
        "mood paco love",
        "look paco up",
@@ -910,8 +910,8 @@
      },
      {
       "who": "paco",
-      "t": "Eso ya es pasado, mujer.",
-      "en": "That's all in the past now.",
+      "t": "Eso ya es agua pasada, mujer.",
+      "en": "That's all water under the bridge now.",
       "do": [
        "cam paco mid",
        "look paco carmen",
@@ -1002,17 +1002,17 @@
      "q": "¿Por qué se fue Carmen esa noche?",
      "en": "Why did Carmen leave that night?",
      "a": [
-      "Esa no era su voz.",
-      "That wasn't her voice."
+      "Porque no era su voz",
+      "Because it wasn't her voice"
      ],
      "no": [
       [
-       "Había una guerra.",
-       "There was a war."
+       "Porque había una guerra",
+       "Because there was a war"
       ],
       [
-       "No le gustaba el rey.",
-       "She didn't like the king."
+       "Porque no le gustaba el rey",
+       "Because she didn't like the king"
       ]
      ]
     }
@@ -1579,38 +1579,48 @@
     {
      "id": "placer",
      "clip": {
-      "set": "patio",
-      "time": "day",
+      "set": "bathroom",
+      "time": "evening",
       "cast": {
-       "paco": "L",
+       "lucia": "L",
        "carmen": "R"
       },
-      "props": [],
+      "props": [
+       "bathtub@R*1.3"
+      ],
       "say": [
        {
-        "who": "paco",
-        "t": "Gracias por venir, Carmen.",
-        "en": "Thank you for coming, Carmen.",
+        "who": "carmen",
+        "t": "Agua, silencio… Qué placer.",
+        "en": "Water, silence… What a pleasure.",
         "do": [
-         "mood paco happy",
-         "gest paco chest",
-         "look paco carmen",
-         "hold carmen jamon",
-         "look carmen paco"
+         "cam wide",
+         "mood carmen love",
+         "look carmen up",
+         "fx sparkle carmen",
+         "hold lucia towel",
+         "look lucia carmen",
+         "mood lucia surprised"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Carmen, este baño es el mío.",
+        "en": "Carmen, this is my bathroom.",
+        "do": [
+         "cam lucia mid",
+         "mood lucia angry",
+         "look lucia carmen"
         ]
        },
        {
         "who": "carmen",
-        "t": "El placer es tuyo.",
-        "en": "The pleasure is yours.",
+        "t": "Por eso es un placer.",
+        "en": "That's why it's a pleasure.",
         "do": [
-         "cam wide",
+         "cam carmen mid",
          "mood carmen smug",
-         "look carmen paco"
-        ],
-        "after": [
-         "exit carmen right",
-         "mood paco confused"
+         "look carmen lucia"
         ]
        }
       ]
@@ -2154,8 +2164,8 @@
        "Nobody can stop me."
       ],
       [
-       "Fue detenido el mismo día.",
-       "He was arrested the same day."
+       "Lo detuvieron ese mismo día.",
+       "They arrested him that same day."
       ]
      ]
     },
@@ -2660,41 +2670,53 @@
       "set": "park",
       "time": "day",
       "cast": {
-       "lucia": "L",
-       "mateo": "CR"
+       "ines": "L",
+       "paco": "CR"
       },
       "props": [
-       "p=dog@RR*1.2"
+       "bench@RR"
       ],
       "say": [
        {
-        "who": "lucia",
-        "t": "¿Te ayudo con el perro?",
-        "en": "Shall I help you with the dog?",
+        "who": "ines",
+        "t": "Ese es el cuarto, abuelo.",
+        "en": "That's your fourth, Grandpa.",
         "do": [
-         "look lucia mateo",
-         "mood lucia thinking",
-         "shake mateo",
-         "look mateo p",
-         "mood mateo scared"
+         "cam wide",
+         "hold ines notebook",
+         "look ines paco",
+         "mood ines neutral",
+         "hold paco croissant",
+         "look paco down"
+        ],
+        "after": [
+         "eat paco"
         ]
        },
        {
-        "who": "mateo",
-        "t": "No, no. Lo tengo controlado.",
-        "en": "No, no. I have it under control.",
+        "who": "paco",
+        "t": "¿Me estás controlando?",
+        "en": "Are you checking up on me?",
+        "do": [
+         "cam paco mid",
+         "look paco ines",
+         "mood paco surprised"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "No. Ya van cinco.",
+        "en": "No. That's five now.",
         "do": [
          "cam wide",
-         "look mateo lucia",
-         "mood mateo smug"
+         "hold paco croissant",
+         "look paco cam",
+         "hold ines pencil",
+         "look ines down",
+         "mood ines smug"
         ],
         "after": [
-         "sfx bark",
-         "unprop p",
-         "exit mateo right",
-         "sfx whoosh",
-         "mood mateo scared",
-         "look lucia right"
+         "eat paco"
         ]
        }
       ]
@@ -2741,8 +2763,8 @@
        },
        {
         "who": "prodavets",
-        "t": "¿Para usted? El doble.",
-        "en": "For you? Double.",
+        "t": "Depende. ¿Quién lo paga?",
+        "en": "That depends. Who's paying?",
         "do": [
          "cam prodavets close",
          "mood prodavets smug",
@@ -3945,8 +3967,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿El qué?",
-      "en": "Say what?",
+      "t": "¿He dicho algo?",
+      "en": "Did I say something?",
       "do": [
        "cam carmen close",
        "look carmen ded",

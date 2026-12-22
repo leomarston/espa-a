@@ -163,8 +163,8 @@
        "What time is it in your country?"
       ],
       [
-       "Siempre quise conocer otro país.",
-       "I always wanted to see another country."
+       "Siempre he querido vivir en otro país.",
+       "I've always wanted to live in another country."
       ],
       [
        "En este país se come muy bien.",
@@ -602,7 +602,7 @@
        "I don't know anything about horses."
       ],
       [
-       "¡Qué caballo tan hermoso!",
+       "¡Qué caballo más bonito!",
        "What a beautiful horse!"
       ]
      ]
@@ -873,8 +873,8 @@
      },
      {
       "who": "dima",
-      "t": "¡Amiga! ¡Qué mar tan genial!",
-      "en": "My friend! What an awesome sea!",
+      "t": "¡Amiga! ¡El mar está genial!",
+      "en": "My friend! The sea is awesome!",
       "do": [
        "cam wide",
        "enter dima C hop",
@@ -896,8 +896,8 @@
      },
      {
       "who": "carmen",
-      "t": "Era joven, rico… y con esa misma cara.",
-      "en": "He was young, rich… and he had that very face.",
+      "t": "Era joven, rico… y tenía esa misma cara.",
+      "en": "He was young, rich… and he had that very same face.",
       "do": [
        "enter lucia R pop",
        "mood lucia confused",
@@ -952,7 +952,6 @@
        "cam wide",
        "hold dima rings",
        "look dima carmen",
-       "gest dima point",
        "jump dima",
        "fx hearts dima"
       ]
@@ -981,8 +980,8 @@
      },
      {
       "who": "carmen",
-      "t": "Me fui con el caballo. Un matrimonio perfecto.",
-      "en": "I left with the horse. A perfect marriage.",
+      "t": "Me fui con el caballo y con la película. Un matrimonio perfecto.",
+      "en": "I left with the horse and the film. A perfect marriage.",
       "off": true,
       "do": [
        "cam wide",
@@ -1017,8 +1016,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Qué esposa?",
-      "en": "What wife?",
+      "t": "Nadie es perfecto.",
+      "en": "Nobody's perfect.",
       "do": [
        "look carmen lucia",
        "cam carmen close"
@@ -1040,7 +1039,7 @@
      {
       "who": "carmen",
       "t": "Lo siento, hijo. Preferí el caballo.",
-      "en": "I'm sorry, dear. I preferred the horse.",
+      "en": "Sorry, dear. I went for the horse.",
       "do": [
        "mood carmen sad",
        "look carmen dima",
@@ -1415,8 +1414,8 @@
      },
      {
       "who": "carmen",
-      "t": "Y yo quería morir junto al mar, como un ángel.",
-      "en": "And I wanted to die by the sea, like an angel.",
+      "t": "Y yo quería morir junto al mar, con mi película, como un ángel.",
+      "en": "And I wanted to die by the sea, with my film, like an angel.",
       "do": [
        "gest carmen chest",
        "look carmen right",
@@ -1452,8 +1451,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Cómo que un siete?",
-      "en": "What do you mean, seven?",
+      "t": "¿Un siete? ¿A mí?",
+      "en": "A seven? Me?",
       "do": [
        "wake carmen",
        "mood carmen angry",
@@ -1536,7 +1535,7 @@
      },
      {
       "who": "ines",
-      "t": "Pues qué médico tan malo.",
+      "t": "Pues qué médico más malo.",
       "en": "What a bad doctor, then.",
       "do": [
        "hold ines notebook",
@@ -2128,8 +2127,8 @@
        "Your plant has grown a lot."
       ],
       [
-       "El niño ha crecido tanto que no lo reconocí.",
-       "The boy has grown so much I didn't recognise him."
+       "Ha crecido tanto que no lo he reconocido.",
+       "He's grown so much I didn't recognise him."
       ]
      ]
     },
@@ -2438,8 +2437,8 @@
      },
      {
       "who": "paco",
-      "t": "Fue mi única obra. Una línea. ¡Pero qué línea!",
-      "en": "It was my only work. One line. But what a line!",
+      "t": "Fue mi única obra. Cuatro palabras. ¡Pero qué palabras!",
+      "en": "It was my only work. Four words. But what words!",
       "do": [
        "cam paco mid",
        "mood paco love",
@@ -2449,8 +2448,8 @@
      },
      {
       "who": "paco",
-      "t": "Todavía la digo por la noche, ahí detrás, con los jamones.",
-      "en": "I still say it at night, back there, with the hams.",
+      "t": "Todavía las digo por la noche, ahí detrás, con los jamones.",
+      "en": "I still say them at night, back there, with the hams.",
       "do": [
        "look paco ines",
        "gest paco rest",
@@ -2459,8 +2458,8 @@
      },
      {
       "who": "ines",
-      "t": "¿Y eres capaz de decirla en público?",
-      "en": "And can you say it in front of an audience?",
+      "t": "¿Y eres capaz de decirlas en público?",
+      "en": "And can you say them in front of an audience?",
       "do": [
        "cam ines mid",
        "mood ines thinking"
@@ -2468,8 +2467,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Qué público?",
-      "en": "What audience?",
+      "t": "¿En público? ¿Ahora?",
+      "en": "An audience? Now?",
       "do": [
        "cam paco mid",
        "mood paco confused"
@@ -2530,7 +2529,7 @@
      },
      {
       "who": "paco",
-      "t": "No lo sé. Había más, pero lo he olvidado.",
+      "t": "No lo sé. Había más, pero se me ha olvidado.",
       "en": "I don't know. There was more, but I've forgotten it.",
       "do": [
        "cam paco close",
@@ -2670,7 +2669,7 @@
        "She's already published two books."
       ],
       [
-       "Jamás van a publicar eso.",
+       "Eso no lo van a publicar jamás.",
        "They'll never publish that."
       ]
      ]
@@ -2836,8 +2835,8 @@
      },
      "more": [
       [
-       "Aunque es difícil, no es imposible.",
-       "Although it's difficult, it's not impossible."
+       "Es difícil, aunque no imposible.",
+       "It's difficult, although not impossible."
       ],
       [
        "Aunque vive cerca, no la veo nunca.",
@@ -2888,7 +2887,7 @@
      {
       "who": "mateo",
       "t": "Es que tengo una duda.",
-      "en": "It's just, I have a doubt.",
+      "en": "The thing is, I've got one doubt.",
       "do": [
        "look mateo down",
        "mood mateo sad",
@@ -2946,8 +2945,8 @@
      },
      {
       "who": "mateo",
-      "t": "Aunque es la mejor historia de mi vida, son mis vecinos.",
-      "en": "Even though it's the best story of my life, they're my neighbours.",
+      "t": "Es la historia de mi vida, sí. Aunque, claro… también son mis vecinos.",
+      "en": "It's the story of my life, yes. Although, well… they're also my neighbours.",
       "do": [
        "cam mateo close",
        "mood mateo sad",
@@ -2956,8 +2955,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Cómo que se la das al siguiente? ¿Qué siguiente?",
-      "en": "What do you mean, you'll give it to the next guy? What next guy?",
+      "t": "¿Que se la das al siguiente? ¿Y quién es el siguiente?",
+      "en": "You'll give it to the next guy? And who's the next guy?",
       "do": [
        "mood mateo scared",
        "jump mateo",
@@ -3453,8 +3452,8 @@
      },
      {
       "who": "lucia",
-      "t": "En esa situación, mi amiga podría ayudar.",
-      "en": "In that situation, my friend could help.",
+      "t": "Pues en esa situación, mi amiga podría ayudar.",
+      "en": "Well, in that situation, my friend could help.",
       "do": [
        "cam lucia close",
        "look lucia carmen",
@@ -3871,8 +3870,8 @@
      },
      {
       "who": "ines",
-      "t": "Es la misma mano.",
-      "en": "It's the same handwriting.",
+      "t": "Lo ha escrito la misma mano.",
+      "en": "It was written by the same hand.",
       "do": [
        "cam ines close",
        "look ines carmen"

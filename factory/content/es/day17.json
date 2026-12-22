@@ -18,8 +18,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "Yo traigo el vino.",
-        "en": "I brought the wine.",
+        "t": "He traído vino. ¿Y tú qué traes?",
+        "en": "I brought wine. What did you bring?",
         "do": [
          "hold lucia wine",
          "mood lucia happy"
@@ -27,8 +27,8 @@
        },
        {
         "who": "mateo",
-        "t": "Yo traigo hambre.",
-        "en": "I brought my appetite.",
+        "t": "Hambre.",
+        "en": "My appetite.",
         "do": [
          "enter mateo R walk",
          "gest mateo shrug",
@@ -52,8 +52,8 @@
        "I've brought you something good."
       ],
       [
-       "Decir eso trae mala suerte.",
-       "It's bad luck to say that."
+       "Eso trae mala suerte.",
+       "That's bad luck."
       ]
      ]
     },
@@ -107,51 +107,56 @@
        "Can you send it to my house?"
       ],
       [
-       "Ella me envió una larga carta.",
-       "She sent me a long letter."
+       "Me envió una carta muy larga.",
+       "She sent me a very long letter."
       ]
      ]
     },
     {
      "id": "negar",
      "clip": {
-      "set": "patio",
+      "set": "kitchen",
       "time": "day",
       "cast": {
        "lucia": "L",
-       "boris": "R"
+       "mateo": "R"
       },
-      "props": [
-       "bathtub@C"
-      ],
+      "props": [],
       "say": [
        {
         "who": "lucia",
-        "t": "Ramón, al agua.",
-        "en": "Ramón, in you get.",
+        "t": "¿Ese es mi queso?",
+        "en": "Is that my cheese?",
         "do": [
-         "hold lucia towel",
-         "mood lucia happy",
-         "look lucia boris"
+         "hold mateo cheese",
+         "mood lucia angry",
+         "look lucia mateo",
+         "gest lucia point",
+         "mood mateo happy"
         ]
        },
        {
-        "who": "boris",
-        "t": "Me niego.",
-        "en": "I refuse.",
+        "who": "mateo",
+        "t": "Lo niego.",
+        "en": "I deny it.",
         "do": [
-         "no boris",
-         "mood boris angry",
-         "look boris lucia"
+         "mood mateo neutral",
+         "look mateo up",
+         "cam mateo mid"
         ]
        },
        {
         "who": "lucia",
-        "t": "Yo también te quiero.",
-        "en": "I love you too.",
+        "t": "Lo tienes en la mano.",
+        "en": "It's in your hand.",
         "do": [
-         "mood lucia love",
-         "look lucia boris"
+         "cam wide",
+         "gest lucia hips",
+         "look lucia mateo"
+        ],
+        "after": [
+         "look mateo down",
+         "mood mateo surprised"
         ]
        }
       ]
@@ -309,8 +314,8 @@
      },
      {
       "who": "lucia",
-      "t": "No dormía. Escuchaba con los ojos cerrados.",
-      "en": "I wasn't asleep. I was listening with my eyes closed.",
+      "t": "No estoy dormida. Escucho con los ojos cerrados.",
+      "en": "I'm not asleep. I'm listening with my eyes closed.",
       "do": [
        "wake lucia",
        "mood lucia scared",
@@ -960,7 +965,7 @@
      },
      {
       "who": "lucia",
-      "t": "Qué raro. Aquí es donde hemos subido.",
+      "t": "Qué raro. Pero si hemos subido aquí.",
       "en": "That's odd. This is where we got on.",
       "do": [
        "look lucia ines",
@@ -1193,8 +1198,8 @@
        "My house faces south."
       ],
       [
-       "Él viene del sur.",
-       "He's from the south."
+       "Mi familia viene del sur.",
+       "My family comes from the south."
       ],
       [
        "En el sur se come más tarde.",
@@ -1256,8 +1261,8 @@
        "The bathroom is next to the kitchen."
       ],
       [
-       "Vive al otro lado de nuestra calle.",
-       "He lives across the street from us."
+       "Vive al otro lado de la calle.",
+       "He lives across the street."
       ]
      ]
     },
@@ -1394,7 +1399,7 @@
      },
      {
       "who": "ines",
-      "t": "Subo a ese árbol y lo miro.",
+      "t": "Me subo a ese árbol y lo miro.",
       "en": "I'll go up that tree and check.",
       "do": [
        "mood ines neutral",
@@ -1597,51 +1602,53 @@
        "The captain gives the orders here."
       ],
       [
-       "Lo elegimos capitán de nuestro equipo.",
-       "We made him captain of our team."
+       "Lo han elegido capitán del equipo.",
+       "They've made him captain of the team."
       ]
      ]
     },
     {
      "id": "costa",
      "clip": {
-      "set": "train_inside",
+      "set": "beach",
       "time": "day",
       "cast": {
        "dima": "L",
        "prodavets": "R"
       },
-      "props": [
-       "mapa=coast@C*1.2"
-      ],
+      "props": [],
       "say": [
        {
         "who": "dima",
-        "t": "¡Me encanta la costa! ¿De quién es?",
-        "en": "I love the coast! Whose is it?",
+        "t": "Amiga, ¿qué autobús va a la costa?",
+        "en": "My friend, which bus goes to the coast?",
         "do": [
-         "look dima mapa",
-         "gest dima point",
-         "mood dima love"
-        ]
-       },
-       {
-        "who": "prodavets",
-        "t": "De todos, hijo.",
-        "en": "Everybody's, son.",
-        "do": [
-         "look prodavets dima",
+         "hold dima map",
+         "look dima prodavets",
+         "mood dima thinking",
          "mood prodavets neutral"
         ]
        },
        {
-        "who": "dima",
-        "t": "¿Y tienes su número?",
-        "en": "And have you got their number?",
+        "who": "prodavets",
+        "t": "Esto es la costa, hijo.",
+        "en": "This is the coast, dear.",
         "do": [
-         "hold dima phone",
-         "look dima prodavets",
-         "mood dima happy"
+         "look prodavets dima",
+         "gest prodavets shrug"
+        ]
+       },
+       {
+        "who": "dima",
+        "t": "¡Genial! ¡Qué rápido!",
+        "en": "Awesome! That was quick!",
+        "do": [
+         "hold dima none",
+         "mood dima happy",
+         "jump dima"
+        ],
+        "after": [
+         "look prodavets cam"
         ]
        }
       ]
@@ -1913,10 +1920,11 @@
      },
      {
       "who": "ines",
-      "t": "Qué vista. Por este lado, la costa…",
+      "t": "Qué vistas. Por este lado, la costa…",
       "en": "What a view. The coast on this side…",
       "do": [
-       "hold ines newspaper",
+       "hold ines none",
+       "gest ines point",
        "look ines right",
        "cam ines mid"
       ]
@@ -1926,6 +1934,7 @@
       "t": "Y por este, nuestra casa.",
       "en": "And our house on this one.",
       "do": [
+       "gest ines rest",
        "look ines left",
        "cam ines close"
       ]
@@ -2110,7 +2119,7 @@
        "I got a letter three months later."
       ],
       [
-       "Me puso muy feliz recibir tu llamada.",
+       "Me hizo muy feliz recibir tu llamada.",
        "Getting your call made me really happy."
       ]
      ]
@@ -2237,7 +2246,7 @@
         "do": [
          "mood lucia neutral",
          "look lucia paco",
-         "gest lucia raise"
+         "gest lucia point"
         ]
        },
        {
@@ -2318,8 +2327,8 @@
        "I'm unlucky in love."
       ],
       [
-       "Esta canción es una canción de amor.",
-       "This song is a love song."
+       "Es una canción de amor muy triste.",
+       "It's a very sad love song."
       ]
      ]
     }
@@ -2353,8 +2362,8 @@
      },
      {
       "who": "ines",
-      "t": "Es la misma mano. Mira: «Querida Carmen».",
-      "en": "It's the same handwriting. Look: \"Dear Carmen.\"",
+      "t": "La misma mano. Mira: «Querida Carmen».",
+      "en": "The same hand. Look: \"Dear Carmen.\"",
       "do": [
        "cam ines mid",
        "mood ines thinking"
@@ -2580,7 +2589,7 @@
        "I can take care of myself."
       ],
       [
-       "Ella tuvo que cuidar de su hermana.",
+       "Tuvo que cuidar de su hermana.",
        "She had to look after her sister."
       ]
      ]
@@ -2788,8 +2797,8 @@
        "Where does it hurt?"
       ],
       [
-       "A veces duele mucho saber la verdad.",
-       "Sometimes the truth really hurts."
+       "A veces la verdad duele.",
+       "Sometimes the truth hurts."
       ]
      ]
     }
@@ -2831,8 +2840,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿La casa? Es muy antigua. Se cae un poco.",
-      "en": "The house? It's very old. It's falling down a bit.",
+      "t": "¿El hogar? Antiguo. Se cae un poco.",
+      "en": "The home? Old. It's falling down a bit.",
       "do": [
        "cam lucia mid",
        "mood lucia confused",
@@ -3050,8 +3059,8 @@
        "There's no underground in my village."
       ],
       [
-       "Era de ocho metros de largo.",
-       "It was eight metres long."
+       "La mesa tiene dos metros de largo.",
+       "The table is two metres long."
       ]
      ]
     },
@@ -3677,8 +3686,8 @@
       "say": [
        {
         "who": "carmen",
-        "t": "¿Tengo que mantener el brazo así?",
-        "en": "Do I have to keep my arm like this?",
+        "t": "¿Tengo que mantener los brazos así?",
+        "en": "Do I have to keep my arms like this?",
         "do": [
          "gest carmen raise",
          "mood carmen sleepy",
@@ -3689,9 +3698,10 @@
        },
        {
         "who": "mateo",
-        "t": "El brazo no sale.",
-        "en": "Your arm isn't in it.",
+        "t": "Los brazos no salen.",
+        "en": "Your arms aren't in it.",
         "do": [
+         "gest carmen raise",
          "look mateo down",
          "hold mateo paper",
          "mood mateo happy"
@@ -3714,7 +3724,7 @@
        "You have to keep the door shut."
       ],
       [
-       "Ellos mantuvieron su amor en secreto.",
+       "Mantuvieron su amor en secreto.",
        "They kept their love a secret."
       ]
      ]
@@ -3909,8 +3919,8 @@
      },
      {
       "who": "lucia",
-      "t": "Carmen la ha mantenido en secreto todos estos años.",
-      "en": "Carmen's kept it a secret all these years.",
+      "t": "Carmen mantiene la película en secreto.",
+      "en": "Carmen keeps the film a secret.",
       "do": [
        "cam lucia mid",
        "mood lucia neutral",
@@ -3938,8 +3948,8 @@
      },
      {
       "who": "ded",
-      "t": "Ella no tiene el fin.",
-      "en": "She doesn't have the end.",
+      "t": "Le falta el fin.",
+      "en": "It's missing the end.",
       "do": [
        "cam ded close",
        "look ded lucia"

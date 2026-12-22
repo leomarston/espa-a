@@ -657,8 +657,8 @@
       "say": [
        {
         "who": "dima",
-        "t": "¿Peligro? ¿Qué peligro, amiga?",
-        "en": "Danger? What danger, my friend?",
+        "t": "No hay ningún peligro, amiga.",
+        "en": "There's no danger at all, my friend.",
         "do": [
          "mood dima happy",
          "look dima ines",
@@ -675,8 +675,8 @@
        },
        {
         "who": "ines",
-        "t": "Ese.",
-        "en": "That one.",
+        "t": "Había uno.",
+        "en": "There was one.",
         "do": [
          "cam ines close",
          "look ines cam"
@@ -930,8 +930,8 @@
      },
      {
       "who": "boris",
-      "t": "Un accidente. El segundo.",
-      "en": "An accident. The second one.",
+      "t": "Un accidente grave. El segundo.",
+      "en": "A serious accident. The second one.",
       "do": [
        "cam boris close",
        "look boris cam",
@@ -940,8 +940,8 @@
      },
      {
       "who": "lucia",
-      "t": "Ni un movimiento. Esto es grave.",
-      "en": "Not one movement. This is serious.",
+      "t": "Carmen, por favor. Un movimiento. El que sea.",
+      "en": "Carmen, please. One movement. Anything at all.",
       "do": [
        "cam lucia mid",
        "look lucia down",
@@ -954,8 +954,11 @@
       "en": "And why is she sticking her tongue out?",
       "do": [
        "cam wide",
+       "prop len=tongue@L*0.3 pop",
+       "sfx pop",
        "look lucia down",
-       "mood lucia confused"
+       "mood lucia confused",
+       "look boris down"
       ]
      },
      {
@@ -971,6 +974,7 @@
      {
       "do": [
        "cam wide",
+       "unprop len",
        "hold lucia phone",
        "look lucia left",
        "mood lucia scared",
@@ -1139,8 +1143,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¡Una carrera hasta el bar!",
-        "en": "Race you to the bar!",
+        "t": "¿Echamos una carrera hasta el bar?",
+        "en": "Race you to the bar?",
         "do": [
          "mood lucia happy",
          "look lucia mateo",
@@ -1180,8 +1184,8 @@
        "The result of the race was a surprise."
       ],
       [
-       "Dejé la carrera en el segundo año.",
-       "I dropped out in the second year of my degree."
+       "Dejé la carrera en segundo.",
+       "I dropped out of my degree in second year."
       ]
      ]
     },
@@ -1230,8 +1234,8 @@
        "That's not a good sign."
       ],
       [
-       "Salgo fuera, que aquí no hay señal.",
-       "I'm going outside, there's no signal here."
+       "Si pasa algo, hazme una señal.",
+       "If anything happens, give me a signal."
       ],
       [
        "Es una señal de peligro.",
@@ -1286,8 +1290,8 @@
        "This street is very dangerous at night."
       ],
       [
-       "Ese perro no es peligroso, pero asusta.",
-       "That dog isn't dangerous, but he's scary."
+       "Ese perro no es peligroso, es tonto.",
+       "That dog isn't dangerous, he's stupid."
       ],
       [
        "Jugar con fuego es peligroso.",
@@ -1353,8 +1357,8 @@
        "A double coffee, please."
       ],
       [
-       "Desde la boda come el doble.",
-       "Since the wedding he eats twice as much."
+       "Desde la boda trabaja el doble.",
+       "Since the wedding he works twice as much."
       ]
      ]
     }
@@ -1646,12 +1650,12 @@
        "I want to talk to the doctor."
       ],
       [
-       "Un tío mío es doctor.",
-       "An uncle of mine is a doctor."
+       "Doctor, ¿es grave?",
+       "Doctor, is it serious?"
       ],
       [
-       "¿Quién es el doctor de guardia?",
-       "Who's the doctor on duty?"
+       "El doctor no ha llegado todavía.",
+       "The doctor isn't here yet."
       ]
      ]
     },
@@ -2115,7 +2119,7 @@
        "You deserve a prize."
       ],
       [
-       "Jamás he ganado un premio.",
+       "En mi vida he ganado un premio.",
        "I've never won a prize in my life."
       ],
       [
@@ -2278,8 +2282,8 @@
      },
      "more": [
       [
-       "¡Qué enorme es ese avión!",
-       "That plane is huge!"
+       "¡Tu habitación es enorme!",
+       "Your room is huge!"
       ],
       [
        "Yo tenía un perro enorme.",
@@ -2304,7 +2308,7 @@
       "say": [
        {
         "who": "prodavets",
-        "t": "De aquí no escapa nadie.",
+        "t": "De aquí no se escapa nadie.",
         "en": "Nobody escapes from here.",
         "do": [
          "hold prodavets policecap",
@@ -2341,8 +2345,8 @@
        "They escaped through the back door."
       ],
       [
-       "Siempre se me escapa su nombre.",
-       "His name always escapes me."
+       "Se me ha escapado el autobús.",
+       "The bus got away from me."
       ],
       [
        "Se ha escapado el perro.",
@@ -2500,7 +2504,7 @@
      },
      {
       "who": "carmen",
-      "t": "Calla, que estoy disfrutando. Luego escapamos por la ventana.",
+      "t": "Calla, que estoy disfrutando. Luego nos escapamos por la ventana.",
       "en": "Quiet, I'm enjoying this. Then we'll escape through the window.",
       "do": [
        "cam wide",
@@ -2542,7 +2546,7 @@
      }
     ],
     "ask": {
-     "q": "¿Por dónde quiere escapar Carmen?",
+     "q": "¿Por dónde quiere escaparse Carmen?",
      "en": "How does Carmen want to escape?",
      "a": [
       "Por la ventana",
@@ -2611,8 +2615,8 @@
        "Without justice there is no peace."
       ],
       [
-       "Aquí se duerme en paz.",
-       "You can sleep in peace here."
+       "Quiero tomarme el café en paz.",
+       "I want to drink my coffee in peace."
       ]
      ]
     },
@@ -2766,8 +2770,8 @@
        "It's the plain truth."
       ],
       [
-       "En general, aquí el aire es más puro.",
-       "In general, the air is purer here."
+       "Aquí el aire es más puro.",
+       "The air is purer here."
       ],
       [
        "Fue pura suerte.",
@@ -2877,7 +2881,7 @@
      },
      {
       "who": "prodavets",
-      "t": "A esta hora no. Déjela en paz.",
+      "t": "A estas horas, no. Déjela en paz.",
       "en": "Not at this hour. Leave her in peace.",
       "do": [
        "cam wide"
@@ -2961,8 +2965,8 @@
      },
      {
       "who": "carmen",
-      "t": "Tiene la piel fría.",
-      "en": "His skin is cold.",
+      "t": "Tanto mar… Mira qué piel.",
+      "en": "All that sea… Look at that skin.",
       "do": [
        "cam carmen mid",
        "look carmen ded",
@@ -3240,35 +3244,49 @@
       "set": "kitchen",
       "time": "day",
       "cast": {
-       "lucia": "L",
+       "ines": "L",
        "mateo": "R"
       },
       "props": [
-       "wardrobe@C*1.7",
-       "queso=cheese@C*0.8 on:wardrobe"
+       "arm=wardrobe@C*1.45",
+       "caja=boxclosed@C*0.65 on:arm",
+       "no=word:NO@C*0.4 on:caja",
+       "nom=word:INÉS@C*0.4 on:no"
       ],
       "say": [
        {
-        "who": "lucia",
-        "t": "No alcanzo el queso.",
-        "en": "I can't reach the cheese.",
+        "who": "ines",
+        "t": "Mateo, ¿me alcanzas esa caja?",
+        "en": "Mateo, can you reach me that box?",
         "do": [
-         "mood lucia angry",
-         "gest lucia raise",
-         "look lucia queso",
-         "jump lucia",
-         "hold mateo bread",
-         "look mateo lucia"
+         "cam wide",
+         "mood ines neutral",
+         "gest ines raise",
+         "look ines caja",
+         "jump ines",
+         "look mateo ines"
         ]
        },
        {
         "who": "mateo",
-        "t": "Para eso está ahí.",
-        "en": "That's why it's up there.",
+        "t": "Pone «Inés no».",
+        "en": "It says 'Not Inés'.",
         "do": [
-         "cam mateo mid",
-         "mood mateo smug",
-         "look mateo cam"
+         "cam wide",
+         "gest ines rest",
+         "look mateo no",
+         "mood mateo thinking",
+         "look ines mateo"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Es otra Inés.",
+        "en": "That's a different Inés.",
+        "do": [
+         "cam ines close",
+         "look ines mateo",
+         "mood ines neutral"
         ]
        }
       ]
@@ -3600,8 +3618,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Es que aumenta por minutos.",
-        "en": "Well, it's increasing by the minute.",
+        "t": "Es que el precio aumenta por minutos.",
+        "en": "Well, the price goes up by the minute.",
         "do": [
          "cam wide",
          "swap p num:5",
@@ -3943,8 +3961,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Carta del banco. La cuenta ha vuelto a aumentar.",
-      "en": "Letter from the bank. The bill's gone up again.",
+      "t": "Carta del banco. Lo que debe Carmen ha vuelto a aumentar.",
+      "en": "Letter from the bank. What Carmen owes has gone up again.",
       "do": [
        "cam prodavets mid",
        "look prodavets mateo"

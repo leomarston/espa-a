@@ -334,8 +334,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Y esa nota quién la ha puesto?",
-      "en": "And who put that note there?",
+      "t": "¿Quién ha puesto esta nota?",
+      "en": "Who put this note here?",
       "do": [
        "sfx door",
        "enter carmen R walk",
@@ -430,8 +430,8 @@
      },
      {
       "who": "ines",
-      "t": "¿Qué? Es a la hora de la cena.",
-      "en": "What? It's at dinner time.",
+      "t": "¿Qué? A las ocho tengo hambre.",
+      "en": "What? I'm hungry at eight.",
       "do": [
        "look ines carmen",
        "cam ines close"
@@ -501,20 +501,20 @@
      }
     ],
     "ask": {
-     "q": "¿Qué quiere saber Inés?",
-     "en": "What does Inés want to know?",
+     "q": "¿Qué ha escrito Inés en la nota?",
+     "en": "What did Inés write on the note?",
      "a": [
-      "Si hay comida",
-      "If there's food"
+      "¿Hay comida?",
+      "Will there be food?"
      ],
      "no": [
       [
-       "Quién manda",
-       "Who's in charge"
+       "¿Quién manda aquí?",
+       "Who's in charge here?"
       ],
       [
-       "A qué hora es",
-       "What time it is"
+       "Yo no",
+       "Not me"
       ]
      ]
     }
@@ -752,8 +752,8 @@
        "It's your word against mine."
       ],
       [
-       "Todos estábamos contra el plan.",
-       "We were all against the plan."
+       "Estaban todos contra mí.",
+       "They were all against me."
       ]
      ]
     },
@@ -832,8 +832,8 @@
     "say": [
      {
       "who": "prodavets",
-      "t": "Para una reunión hay que tener presidente.",
-      "en": "If you want a meeting, you need a president.",
+      "t": "Sin presidente no hay reunión.",
+      "en": "No president, no meeting.",
       "do": [
        "hold prodavets folder",
        "mood prodavets neutral",
@@ -896,8 +896,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Contra ti? ¿Por qué? ¿Qué me has hecho?",
-      "en": "Against you? Why? What have you done to me?",
+      "t": "¿Contra ti? ¿Por qué? ¿Qué te he hecho?",
+      "en": "Against you? Why? What have I done to you?",
       "do": [
        "mood paco scared",
        "look paco prodavets",
@@ -954,8 +954,8 @@
      },
      {
       "who": "prodavets",
-      "t": "¿Y cuántos miembros tiene?",
-      "en": "And how many members does it have?",
+      "t": "¿Cuántos miembros tiene?",
+      "en": "How many members does it have?",
       "do": [
        "mood prodavets thinking",
        "look prodavets carmen",
@@ -975,20 +975,20 @@
      }
     ],
     "ask": {
-     "q": "¿Quién quiere ser presidente?",
-     "en": "Who wants to be president?",
+     "q": "¿Cuántos miembros tiene el partido de Carmen?",
+     "en": "How many members does Carmen's party have?",
      "a": [
-      "Nadie",
-      "Nobody"
+      "Uno",
+      "One"
      ],
      "no": [
       [
-       "Paco",
-       "Paco"
+       "Dos",
+       "Two"
       ],
       [
-       "Carmen",
-       "Carmen"
+       "Ninguno",
+       "None"
       ]
      ]
     }
@@ -1013,8 +1013,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "Me prometiste limpiar esto.",
-        "en": "You promised me you'd clean this.",
+        "t": "Prometiste limpiar esto.",
+        "en": "You promised you'd clean this.",
         "do": [
          "mood lucia angry",
          "gest lucia hips",
@@ -1024,8 +1024,8 @@
        },
        {
         "who": "mateo",
-        "t": "Sí. ¿Y te dije cuándo?",
-        "en": "Yes. And did I say when?",
+        "t": "Sí. Pero no dije cuándo.",
+        "en": "Yes. But I didn't say when.",
         "do": [
          "mood mateo smug",
          "gest mateo shrug",
@@ -1040,7 +1040,7 @@
        "I promise you."
       ],
       [
-       "No lo haré más, lo prometo.",
+       "No lo haré más, te lo prometo.",
        "I won't do it again, I promise."
       ],
       [
@@ -1333,8 +1333,8 @@
      },
      {
       "who": "lucia",
-      "t": "Yo quiero menos música por la noche.",
-      "en": "I want less music at night.",
+      "t": "Yo quiero un baño nuevo. Y menos música.",
+      "en": "I want a new bathroom. And less music.",
       "do": [
        "mood lucia smug",
        "look lucia paco",
@@ -1344,8 +1344,8 @@
      },
      {
       "who": "ines",
-      "t": "Yo, más.",
-      "en": "I want more.",
+      "t": "Yo, más música.",
+      "en": "I want more music.",
       "do": [
        "gest lucia rest",
        "look ines paco",
@@ -1355,8 +1355,8 @@
      },
      {
       "who": "paco",
-      "t": "¡Os lo prometo! ¡Las dos cosas!",
-      "en": "I promise! Both!",
+      "t": "¡Os lo prometo! ¡Todo!",
+      "en": "I promise! All of it!",
       "do": [
        "gest paco raise",
        "mood paco happy",
@@ -1365,8 +1365,8 @@
      },
      {
       "who": "lucia",
-      "t": "Paco, eso no puede ser.",
-      "en": "Paco, that's not possible.",
+      "t": "¿Más música y menos música? Eso no puede ser.",
+      "en": "More music and less music? That's not possible.",
       "do": [
        "mood lucia confused",
        "look lucia paco",
@@ -1375,8 +1375,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Por qué no? Todavía no he hecho ninguna.",
-      "en": "Why not? I haven't done either of them yet.",
+      "t": "¿Por qué no? Todavía no he hecho nada.",
+      "en": "Why not? I haven't done anything yet.",
       "do": [
        "gest paco rest",
        "mood paco confused",
@@ -1395,8 +1395,8 @@
      },
      {
       "who": "ines",
-      "t": "Eso es ser político, abuelo.",
-      "en": "That's what being a politician is, Grandpa.",
+      "t": "Eso es ser político.",
+      "en": "That's what being a politician is.",
       "do": [
        "hold ines pencil",
        "look ines down",
@@ -1417,8 +1417,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y todo eso quién lo va a pagar?",
-      "en": "And who's going to pay for all that?",
+      "t": "Muy bien. ¿Y quién paga el baño?",
+      "en": "Fine. And who's paying for the bathroom?",
       "do": [
        "mood lucia angry",
        "gest lucia hips",
@@ -1457,8 +1457,8 @@
      }
     ],
     "ask": {
-     "q": "¿Quién lo va a pagar todo?",
-     "en": "Who's going to pay for everything?",
+     "q": "¿Quién va a pagar el baño?",
+     "en": "Who's going to pay for the bathroom?",
      "a": [
       "Paco",
       "Paco"
@@ -1894,8 +1894,8 @@
      },
      {
       "who": "prodavets",
-      "t": "¿Un gato tiene derecho a votar?",
-      "en": "Does a cat have the right to vote?",
+      "t": "¿Y el gato tiene derecho a votar?",
+      "en": "Does the cat even have the right to vote?",
       "do": [
        "mood prodavets confused",
        "look prodavets ines",
@@ -2378,8 +2378,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Y el bar de Paco dónde está?",
-      "en": "And where's Paco's bar?",
+      "t": "No veo el bar de Paco.",
+      "en": "I don't see Paco's bar.",
       "do": [
        "cam wide"
       ],
@@ -2434,8 +2434,8 @@
      },
      {
       "who": "prodavets",
-      "t": "¿Y nosotros dónde quedamos?",
-      "en": "And where does that leave us?",
+      "t": "¿Y nosotros qué?",
+      "en": "And what about us?",
       "do": [
        "mood prodavets angry",
        "gest prodavets hips",
@@ -3141,8 +3141,8 @@
      },
      "more": [
       [
-       "Cúbrete la cabeza, que hace frío.",
-       "Cover your head, it's cold."
+       "Cúbreme un momento, ¿vale?",
+       "Cover for me a minute, OK?"
       ],
       [
        "La mesa estaba cubierta de papeles.",
@@ -3157,43 +3157,45 @@
     {
      "id": "evitar",
      "clip": {
-      "set": "street",
+      "set": "livingroom",
       "time": "day",
       "cast": {
-       "ines": "L",
-       "paco": "R"
+       "lucia": "L",
+       "mateo": "OFFR"
       },
-      "props": [
-       "tl=tapeline@C"
-      ],
+      "props": [],
       "say": [
        {
-        "who": "ines",
-        "t": "Hay que evitar las líneas.",
-        "en": "You have to avoid the lines.",
         "do": [
-         "jump ines",
-         "mood ines neutral",
-         "look ines down"
+         "hold lucia broom",
+         "mood lucia neutral",
+         "enter mateo R walk",
+         "mood mateo happy",
+         "look mateo lucia",
+         "look lucia mateo"
+        ],
+        "wait": 1.3
+       },
+       {
+        "who": "lucia",
+        "t": "¿Me estás evitando?",
+        "en": "Are you avoiding me?",
+        "do": [
+         "mood mateo scared",
+         "exit mateo right",
+         "mood lucia angry",
+         "look lucia right",
+         "sfx steps"
         ]
        },
        {
-        "who": "paco",
-        "t": "¿Y si no?",
-        "en": "And if you don't?",
+        "who": "mateo",
+        "t": "¡No estoy!",
+        "en": "I'm not here!",
+        "off": true,
         "do": [
-         "jump paco",
-         "mood paco scared",
-         "look paco tl"
-        ]
-       },
-       {
-        "who": "ines",
-        "t": "Te comen.",
-        "en": "They eat you.",
-        "do": [
-         "look ines paco",
-         "cam ines mid"
+         "sfx door",
+         "look lucia cam"
         ]
        }
       ]
@@ -3313,8 +3315,8 @@
      },
      "more": [
       [
-       "Me encantan estas flores.",
-       "I love these flowers."
+       "¡Qué flores tan bonitas!",
+       "What beautiful flowers!"
       ],
       [
        "¿Por qué has comprado flores?",
@@ -3659,8 +3661,8 @@
       "say": [
        {
         "who": "prodavets",
-        "t": "La fecha no es de hoy.",
-        "en": "It's not today's date.",
+        "t": "Mira la fecha.",
+        "en": "Look at the date.",
         "do": [
          "hold prodavets ticket",
          "mood prodavets neutral",
@@ -3671,8 +3673,8 @@
        },
        {
         "who": "mateo",
-        "t": "¿Es de mañana?",
-        "en": "Is it tomorrow's?",
+        "t": "¿Es mañana?",
+        "en": "Is it tomorrow?",
         "do": [
          "mood mateo confused",
          "look mateo prodavets"
@@ -3680,8 +3682,8 @@
        },
        {
         "who": "prodavets",
-        "t": "De ayer.",
-        "en": "Yesterday's.",
+        "t": "Era ayer.",
+        "en": "It was yesterday.",
         "do": [
          "look prodavets mateo",
          "cam prodavets mid"
@@ -3694,8 +3696,8 @@
      },
      "more": [
       [
-       "¿Qué fecha es hoy?",
-       "What's the date today?"
+       "¿Qué fecha pone ahí?",
+       "What date does it say there?"
       ],
       [
        "Elige tú la fecha.",
@@ -3927,8 +3929,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Qué banco?",
-      "en": "What bank?",
+      "t": "Ah. ¿Y qué tal está?",
+      "en": "Oh. And how is it?",
       "do": [
        "mood carmen smug",
        "look carmen up",

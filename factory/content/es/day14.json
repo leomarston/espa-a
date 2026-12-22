@@ -338,8 +338,8 @@
      },
      {
       "who": "mateo",
-      "t": "Calla, Ramón. A ver, de otra forma.",
-      "en": "Shush, Ramón. Let's see, another way.",
+      "t": "A ti nadie te ha preguntado. A ver, de otra forma.",
+      "en": "Nobody asked you. OK, let's try another way.",
       "do": [
        "cam wide",
        "mood mateo angry",
@@ -398,8 +398,8 @@
      },
      {
       "who": "mateo",
-      "t": "Una cosa tan fácil… ¿Por qué es tan difícil?",
-      "en": "Such an easy thing… Why's it so hard?",
+      "t": "Difícil es pagar el piso. Esto es fácil.",
+      "en": "Paying the rent is hard. This is easy.",
       "do": [
        "look mateo up",
        "mood mateo thinking",
@@ -408,8 +408,8 @@
      },
      {
       "who": "mateo",
-      "t": "Venga, lo intento por última vez. Con energía.",
-      "en": "Right, one last try. With energy.",
+      "t": "Venga, la última vez. Con energía.",
+      "en": "Right, one last time. With energy.",
       "do": [
        "cam wide",
        "mood mateo smug",
@@ -908,8 +908,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y tú qué haces?",
-      "en": "And what do you do?",
+      "t": "¿Y tú qué pones?",
+      "en": "And what do you put in?",
       "do": [
        "mood lucia thinking",
        "cam lucia mid"
@@ -1050,37 +1050,41 @@
      "id": "tratar",
      "clip": {
       "set": "livingroom",
-      "time": "night",
+      "time": "day",
       "cast": {
        "mateo": "L",
-       "lucia": "R"
+       "lucia": "OFFR"
       },
-      "props": [],
+      "props": [
+       "m=table@C",
+       "v=glass@C*.8 on:m"
+      ],
       "say": [
        {
         "who": "lucia",
-        "t": "Mateo, trato de dormir.",
-        "en": "Mateo, I'm trying to sleep.",
+        "t": "Ese vestido es mío. ¿Así tratas mis cosas?",
+        "en": "That's my dress. Is that how you treat my things?",
         "do": [
-         "hold mateo guitar",
-         "sfx music",
-         "fx notes mateo",
+         "hold mateo dress",
          "mood mateo happy",
-         "mood lucia sleepy",
+         "look mateo m",
+         "fx splash m",
+         "enter lucia R walk",
+         "mood lucia angry",
          "look lucia mateo"
         ]
        },
        {
         "who": "mateo",
-        "t": "Y yo trato de tocar.",
-        "en": "And I'm trying to play.",
+        "t": "Así trato las mías.",
+        "en": "It's how I treat mine.",
         "do": [
-         "mood mateo thinking",
-         "look mateo down"
+         "look mateo lucia",
+         "mood mateo neutral",
+         "gest mateo shrug"
         ],
         "after": [
-         "fx notes mateo",
-         "mood lucia angry"
+         "look lucia cam"
         ]
        }
       ]
@@ -1651,8 +1655,8 @@
      },
      "more": [
       [
-       "¿Qué precio tiene esta carne?",
-       "What's the price of this meat?"
+       "¿A cuánto está la carne?",
+       "How much is the meat?"
       ],
       [
        "Yo casi nunca como carne.",
@@ -1872,8 +1876,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Tú otra vez? ¿También sirves aquí?",
-      "en": "You again? You wait tables here too?",
+      "t": "¿Tú otra vez? ¿Aquí también?",
+      "en": "You again? Here too?",
       "do": [
        "mood lucia surprised",
        "look lucia prodavets",
@@ -1882,8 +1886,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Solo por la noche. ¿Es una cita?",
-      "en": "Only in the evenings. Is this a date?",
+      "t": "Por la noche sirvo mesas. ¿Es una cita?",
+      "en": "I wait tables in the evenings. Is this a date?",
       "do": [
        "look prodavets mateo",
        "mood prodavets happy",
@@ -1989,8 +1993,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Y esa música?",
-      "en": "What's with the music?",
+      "t": "¿Esa música es para nosotros?",
+      "en": "Is that music for us?",
       "do": [
        "look mateo right",
        "cam mateo close"
@@ -2015,8 +2019,8 @@
      }
     ],
     "ask": {
-     "q": "¿Qué plato es el especial?",
-     "en": "Which dish is the special?",
+     "q": "¿Qué es el especial de la casa?",
+     "en": "What's the house special?",
      "a": [
       "La carne",
       "The meat"
@@ -2104,8 +2108,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¿Quién soy? «¡Es mi casa y entro!»",
-        "en": "Who am I? 'It's my house and I'll come in!'",
+        "t": "¿Quién soy? «¡Es mi casa y entro cuando quiero!»",
+        "en": "Who am I? 'It's my house and I come in when I like!'",
         "do": [
          "gest lucia hips",
          "mood lucia smug",
@@ -2274,7 +2278,7 @@
        "carmen": "OFFR"
       },
       "props": [
-       "farola=streetlight@R",
+       "farola=streetlight@CL",
        "coche=car@CR"
       ],
       "say": [
@@ -2289,7 +2293,7 @@
         ],
         "after": [
          "sfx crash",
-         "prop golpe=pow@R*.7 pop",
+         "prop golpe=pow@CL*.7 pop",
          "jump ines",
          "fx stars coche"
         ]
@@ -2577,8 +2581,8 @@
        },
        {
         "who": "lucia",
-        "t": "¿Y eso qué es?",
-        "en": "So what's that?",
+        "t": "Pues yo lo estoy viendo.",
+        "en": "Well, I'm looking right at it.",
         "do": [
          "prop mouse@C slide",
          "sfx boing",
@@ -2694,8 +2698,8 @@
        },
        {
         "who": "carmen",
-        "t": "¿Qué servicio?",
-        "en": "What service?",
+        "t": "Ah, ¿había servicio?",
+        "en": "Oh, there was service?",
         "do": [
          "mood carmen angry",
          "look carmen prodavets"
@@ -2998,8 +3002,8 @@
      },
      {
       "who": "dima",
-      "t": "¿Y eso va en el suelo?",
-      "en": "And that goes on the floor?",
+      "t": "¿Eso va en el suelo?",
+      "en": "That goes on the floor?",
       "do": [
        "look dima prodavets",
        "cam dima mid"
@@ -3278,36 +3282,37 @@
       "set": "forest",
       "time": "day",
       "cast": {
-       "mateo": "LL",
-       "lucia": "R"
+       "carmen": "CL",
+       "dima": "CR"
       },
       "props": [
-       "car@CL*.9"
+       "car@L*1.1"
       ],
       "say": [
        {
-        "who": "lucia",
-        "t": "¿Caminamos un poco más?",
-        "en": "Shall we walk a bit more?",
+        "who": "dima",
+        "t": "¿Caminamos un poco más, amiga?",
+        "en": "Shall we walk a bit more, my friend?",
         "do": [
-         "faint mateo",
-         "fx sweat mateo",
-         "hold lucia map",
-         "mood lucia happy",
-         "look lucia mateo"
+         "hold dima map",
+         "mood dima happy",
+         "move dima R",
+         "look dima carmen",
+         "mood carmen neutral"
         ]
        },
        {
-        "who": "mateo",
-        "t": "Ya hemos caminado. Desde el coche.",
-        "en": "We've already walked. From the car.",
+        "who": "carmen",
+        "t": "Yo ya he caminado. Desde el coche.",
+        "en": "I've already walked. From the car.",
         "do": [
-         "mood mateo sad",
-         "look lucia car"
+         "mood carmen smug",
+         "gest carmen hips",
+         "look carmen cam"
         ],
         "after": [
-         "mood lucia angry",
-         "look lucia mateo"
+         "mood dima sad",
+         "look dima carmen"
         ]
        }
       ]
@@ -3381,8 +3386,8 @@
      },
      {
       "who": "mateo",
-      "t": "Toma. Deberías cubrirte.",
-      "en": "Here. You should cover yourself.",
+      "t": "Toma. Para ti.",
+      "en": "Here. You have it.",
       "do": [
        "hold mateo none",
        "hold lucia umbrella",
@@ -3393,8 +3398,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y tú qué? No, cúbrete tú.",
-      "en": "What about you? No, you take it.",
+      "t": "¿Y tú? No, no. Para ti.",
+      "en": "What about you? No, no. You have it.",
       "do": [
        "hold lucia none",
        "hold mateo umbrella",
@@ -3418,8 +3423,8 @@
      },
      {
       "who": "mateo",
-      "t": "Muy bien. Ahora no cubre a nadie.",
-      "en": "Very good. Now it's not covering anybody.",
+      "t": "Muy bien. Para nadie.",
+      "en": "Very good. Nobody has it.",
       "do": [
        "look mateo cam",
        "cam mateo close"
@@ -3574,8 +3579,8 @@
       "say": [
        {
         "who": "paco",
-        "t": "Jamón, vino, pan… ¿Qué he olvidado?",
-        "en": "Ham, wine, bread… What have I forgotten?",
+        "t": "Jamón, vino, pan… ¿Qué se me olvida?",
+        "en": "Ham, wine, bread… What am I forgetting?",
         "do": [
          "mood paco thinking",
          "look paco jamon",
@@ -3589,7 +3594,7 @@
        },
        {
         "who": "ines",
-        "t": "A mí.",
+        "t": "Yo.",
         "en": "Me.",
         "do": [
          "look paco cam",
@@ -3696,8 +3701,8 @@
        },
        {
         "who": "lucia",
-        "t": "¿Y esos de ahí?",
-        "en": "What about those over there?",
+        "t": "Ahí hay otros tres.",
+        "en": "There are three more right there.",
         "do": [
          "gest lucia point",
          "mood lucia thinking",

@@ -494,57 +494,59 @@
     {
      "id": "cuál",
      "clip": {
-      "set": "livingroom",
+      "set": "station",
       "time": "day",
       "cast": {
-       "carmen": "L",
-       "paco": "R"
+       "prodavets": "L",
+       "dima": "R"
       },
       "props": [
-       "table@C*0.9",
-       "dos=captainhat@C on:table"
+       "mesa=table@C*1.1",
+       "a=boxclosed@CL*0.45 on:mesa",
+       "b=boxclosed@C*0.45 on:mesa",
+       "c=boxclosed@CR*0.45 on:mesa"
       ],
       "say": [
        {
-        "who": "carmen",
-        "t": "¿Cuál me pongo?",
-        "en": "Which one do I wear?",
+        "who": "prodavets",
+        "t": "¿En cuál está el euro?",
+        "en": "Which one is the euro in?",
         "do": [
-         "hold carmen hat",
-         "mood carmen thinking",
-         "look carmen dos",
-         "look paco dos"
+         "mood prodavets neutral",
+         "gest prodavets point",
+         "mood dima thinking",
+         "look dima b",
+         "think dima eurocoin,question"
         ]
        },
        {
-        "who": "paco",
-        "t": "Los dos.",
-        "en": "Both.",
+        "who": "dima",
+        "t": "¡En esa!",
+        "en": "That one!",
         "do": [
-         "mood paco scared",
-         "look paco carmen"
-        ]
-       },
-       {
-        "who": "carmen",
-        "t": "Cuál, Paco.",
-        "en": "Which one, Paco.",
-        "do": [
-         "mood carmen angry",
-         "gest carmen hips",
-         "look carmen paco"
+         "gest dima point",
+         "mood dima happy",
+         "look dima b"
         ],
         "after": [
-         "fx sweat paco",
-         "look paco dos"
+         "swap b boxempty",
+         "sfx boing",
+         "mood prodavets smug",
+         "mood dima surprised"
         ]
        },
        {
+        "who": "dima",
+        "t": "¡Genial! Otra vez.",
+        "en": "Great! Again.",
         "do": [
-         "cam paco close",
-         "look paco cam"
+         "mood dima happy",
+         "look dima prodavets"
         ],
-        "wait": 0.7
+        "after": [
+         "swap b boxclosed",
+         "sfx coin"
+        ]
        }
       ]
      },
@@ -698,12 +700,12 @@
      },
      "more": [
       [
-       "No conozco a ninguno de los dos.",
-       "I don't know either of them."
-      ],
-      [
        "No hay ningún problema, señora.",
        "There's no problem, madam."
+      ],
+      [
+       "No conozco a ninguno de los dos.",
+       "I don't know either of them."
       ],
       [
        "No hay ninguna razón para correr.",
@@ -755,10 +757,10 @@
         "do": [
          "look lucia boris",
          "look mateo boris",
-         "mood lucia surprised",
+         "mood lucia angry",
          "mood mateo surprised",
          "mood boris smug",
-         "look boris cam"
+         "eat boris"
         ],
         "wait": 1.2
        }
@@ -815,8 +817,9 @@
        },
        {
         "do": [
-         "nod paco",
-         "look paco cam"
+         "sleep paco",
+         "fx zzz paco",
+         "look ines paco"
         ],
         "wait": 0.9
        }
@@ -828,8 +831,8 @@
        "I'll wait for you here at ten."
       ],
       [
-       "En mi familia somos diez.",
-       "There are ten of us in my family."
+       "Solo tengo diez euros.",
+       "I've only got ten euros."
       ],
       [
        "Dame diez minutos, por favor.",
@@ -1066,8 +1069,8 @@
        "I want to ask you for something."
       ],
       [
-       "Mi hijo siempre me pide dinero.",
-       "My son is always asking me for money."
+       "Nunca me pides nada.",
+       "You never ask me for anything."
       ],
       [
        "¿Pedimos la cuenta?",
@@ -1184,7 +1187,8 @@
        },
        {
         "do": [
-         "look paco cam"
+         "eat ines",
+         "look paco ines"
         ],
         "wait": 0.7
        }
@@ -1549,12 +1553,12 @@
      },
      "more": [
       [
-       "El pan está bajo la mesa.",
-       "The bread is under the table."
+       "Hay algo bajo la cama.",
+       "There's something under the bed."
       ],
       [
-       "Mi hijo es más bajo que yo.",
-       "My son is shorter than me."
+       "Mi hija es más baja que yo.",
+       "My daughter is shorter than me."
       ],
       [
        "Más bajo, que te oye.",
@@ -1629,41 +1633,49 @@
     {
      "id": "cabeza",
      "clip": {
-      "set": "market",
+      "set": "doctor",
       "time": "day",
       "cast": {
        "paco": "L",
-       "ines": "R"
+       "prodavets": "R"
       },
       "props": [],
       "say": [
        {
+        "who": "prodavets",
+        "t": "¿Qué tienes, Paco?",
+        "en": "What's wrong, Paco?",
+        "do": [
+         "hold prodavets notebook",
+         "mood prodavets neutral",
+         "look prodavets paco",
+         "mood paco sad",
+         "gest paco cover"
+        ]
+       },
+       {
         "who": "paco",
-        "t": "¿Y con qué escribo yo ahora?",
-        "en": "And what do I write with now?",
+        "t": "La cabeza.",
+        "en": "My head.",
         "do": [
-         "hold paco list",
-         "mood paco confused",
-         "look paco down"
+         "mood paco sad",
+         "gest paco cover",
+         "think paco headside",
+         "fx stars paco"
         ]
        },
        {
-        "who": "ines",
-        "t": "Lo tienes en la cabeza.",
-        "en": "It's on your head.",
+        "who": "prodavets",
+        "t": "Sí. La veo desde aquí.",
+        "en": "Yes. I can see it from here.",
         "do": [
-         "mood ines neutral",
-         "gest ines point",
-         "look ines paco"
-        ]
-       },
-       {
-        "do": [
-         "cam paco close",
-         "look paco up",
-         "mood paco surprised"
+         "mood prodavets neutral",
+         "look prodavets paco"
         ],
-        "wait": 1.1
+        "after": [
+         "gest paco rest",
+         "mood paco confused"
+        ]
        }
       ]
      },
@@ -1788,7 +1800,8 @@
          "look carmen right"
         ],
         "after": [
-         "look dima cam"
+         "mood dima confused",
+         "look dima carmen"
         ]
        }
       ]
@@ -1969,48 +1982,50 @@
     {
      "id": "dios",
      "clip": {
-      "set": "bathroom",
-      "time": "morning",
+      "set": "patio",
+      "time": "day",
       "cast": {
-       "mateo": "R",
-       "lucia": "OFFL"
+       "dima": "R",
+       "ines": "OFFL"
       },
       "props": [],
       "say": [
        {
         "do": [
-         "mood mateo sleepy",
-         "enter lucia L",
-         "hold lucia toothbrush",
-         "look mateo cam"
+         "mood dima happy",
+         "hold dima phone",
+         "look dima down",
+         "enter ines L",
+         "hold ines frog",
+         "mood ines neutral"
         ],
-        "wait": 0.9
+        "wait": 1.0
        },
        {
-        "who": "lucia",
-        "t": "¡Dios mío, qué cara!",
-        "en": "My God, your face!",
+        "who": "dima",
+        "t": "¡Dios mío! ¿Qué es eso?",
+        "en": "My God! What is that?",
         "do": [
-         "mood lucia surprised",
-         "look lucia mateo",
-         "jump lucia"
+         "hold dima none",
+         "mood dima scared",
+         "jump dima",
+         "look dima ines"
         ]
        },
        {
-        "who": "mateo",
-        "t": "Es la de siempre.",
-        "en": "It's the usual one.",
+        "who": "ines",
+        "t": "Se llama Hugo. Como tú.",
+        "en": "His name's Hugo. Like you.",
         "do": [
-         "mood mateo sleepy",
-         "look mateo lucia"
-        ]
-       },
-       {
-        "do": [
-         "cam mateo close",
-         "look mateo cam"
+         "mood ines neutral",
+         "look ines dima",
+         "cam ines mid"
         ],
-        "wait": 0.8
+        "after": [
+         "cam wide",
+         "mood dima love",
+         "fx hearts dima"
+        ]
        }
       ]
      },
@@ -2118,10 +2133,11 @@
        },
        {
         "do": [
-         "look paco cam",
+         "look paco ines",
          "nod paco",
          "mood paco thinking",
-         "look ines cam"
+         "sleep ines",
+         "fx zzz ines"
         ],
         "wait": 0.9
        }
@@ -2133,8 +2149,8 @@
        "Can you explain this letter to me?"
       ],
       [
-       "Déjame explicarlo.",
-       "Let me explain."
+       "Te lo puedo explicar.",
+       "I can explain."
       ],
       [
        "Te lo explico abajo.",
@@ -2202,8 +2218,8 @@
        "The food is bad, but there's a lot of it."
       ],
       [
-       "Reír no es malo.",
-       "There's nothing wrong with laughing."
+       "Mala idea. Muy mala idea.",
+       "Bad idea. Very bad idea."
       ]
      ]
     },
@@ -2392,8 +2408,9 @@
      },
      {
       "do": [
+       "cam wide",
        "exit boris left",
-       "enter lucia CR",
+       "enter lucia C",
        "hold lucia hanger",
        "mood lucia sad",
        "sfx door"
@@ -2419,8 +2436,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Qué puerta?",
-      "en": "What door?",
+      "t": "Otra puerta.",
+      "en": "Another door.",
       "do": [
        "cam carmen close",
        "mood carmen smug",
@@ -2563,7 +2580,9 @@
          "look mateo prodavets"
         ],
         "after": [
-         "look prodavets cam"
+         "mood prodavets neutral",
+         "hold prodavets notebook",
+         "look prodavets down"
         ]
        }
       ]
@@ -2634,8 +2653,8 @@
        "I'll be there in five minutes."
       ],
       [
-       "Somos cinco en el coche.",
-       "There are five of us in the car."
+       "Como cinco veces al día.",
+       "I eat five times a day."
       ],
       [
        "Cinco minutos y sigo.",
@@ -2688,13 +2707,6 @@
         "after": [
          "mood dima sad"
         ]
-       },
-       {
-        "do": [
-         "cam dima close",
-         "look dima cam"
-        ],
-        "wait": 0.8
        }
       ]
      },
@@ -2771,8 +2783,8 @@
        "Five minus three is two."
       ],
       [
-       "Menos mal que te ríes.",
-       "Thank goodness you're laughing."
+       "Menos mal que estás aquí.",
+       "Thank goodness you're here."
       ]
      ]
     }
@@ -3056,8 +3068,10 @@
        },
        {
         "do": [
+         "hold dima none",
+         "sfx pop",
          "mood dima sad",
-         "look dima cam"
+         "look dima down"
         ],
         "wait": 1.0
        }
@@ -3123,7 +3137,9 @@
        {
         "do": [
          "cam wide",
-         "look mateo cam"
+         "fx notes mateo",
+         "mood lucia angry",
+         "look lucia basura"
         ],
         "wait": 0.7
        }
@@ -3805,7 +3821,8 @@
         "do": [
          "cam ines close",
          "mood ines neutral",
-         "look ines cam"
+         "look ines paco",
+         "no ines"
         ]
        }
       ]
@@ -3966,16 +3983,15 @@
        "cast": {
         "boris": "L"
        },
-       "props": [
-        "ventana=window@CR*1.7"
-       ]
+       "props": []
       }
      },
      {
       "do": [
-       "look boris ventana",
-       "fx notes ventana",
-       "mood boris happy"
+       "look boris left",
+       "fx notes boris",
+       "mood boris happy",
+       "cam boris mid"
       ],
       "wait": 1.0
      },
@@ -3986,7 +4002,7 @@
       "do": [
        "cam boris close",
        "mood boris love",
-       "look boris ventana"
+       "look boris left"
       ]
      }
     ],

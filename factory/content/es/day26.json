@@ -209,7 +209,7 @@
      },
      {
       "who": "carmen",
-      "t": "Así acabamos en Navidad.",
+      "t": "A este paso acabamos en Navidad.",
       "en": "At this rate we'll be done by Christmas.",
       "do": [
        "cam wide",
@@ -601,8 +601,8 @@
      },
      {
       "who": "paco",
-      "t": "Y me diste tu cena.",
-      "en": "And you gave me your dinner.",
+      "t": "Y me diste tu tortilla.",
+      "en": "And you gave me your tortilla.",
       "do": [
        "cam paco close",
        "look paco carmen",
@@ -611,8 +611,8 @@
      },
      {
       "who": "carmen",
-      "t": "No tenía hambre. ¿Tortilla?",
-      "en": "I wasn't hungry. Tortilla?",
+      "t": "No tenía hambre.",
+      "en": "I wasn't hungry.",
       "do": [
        "cam wide",
        "hold carmen tortilla",
@@ -1361,8 +1361,8 @@
      },
      {
       "who": "lucia",
-      "t": "Para él, nunca.",
-      "en": "Not for him, ever.",
+      "t": "Para usted, sí.",
+      "en": "For you it is.",
       "do": [
        "cam lucia close",
        "look lucia cam",
@@ -2241,7 +2241,7 @@
      },
      {
       "who": "ded",
-      "t": "Ha salido perfecta. No es necesario repetir.",
+      "t": "Ha salido perfecta. No hace falta repetir.",
       "en": "It came out perfect. No need to do it again.",
       "do": [
        "cam wide",

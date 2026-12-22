@@ -391,7 +391,7 @@
      },
      {
       "who": "mateo",
-      "t": "«Lucía no sabe nada. Solo presta atención al pan».",
+      "t": "«Lucía no sabe nada. Solo le presta atención al pan».",
       "en": "'Lucía knows nothing. The only thing she pays attention to is the bread.'",
       "off": true,
       "do": [
@@ -998,9 +998,17 @@
       ]
      },
      {
+      "do": [
+       "cam lucia close",
+       "look lucia mateo",
+       "mood lucia thinking"
+      ],
+      "wait": 0.9
+     },
+     {
       "who": "lucia",
-      "t": "Frente a frente. Mírame.",
-      "en": "Face to face. Look at me.",
+      "t": "Tienes cena en la frente.",
+      "en": "You've got dinner on your forehead.",
       "do": [
        "cam lucia close",
        "look lucia mateo",
@@ -1010,16 +1018,18 @@
      {
       "do": [
        "cam wide",
-       "look mateo lucia",
+       "look mateo up",
+       "gest mateo cover",
        "mood mateo scared"
       ],
-      "wait": 1.4
+      "wait": 1.0
      },
      {
       "who": "mateo",
-      "t": "De todos modos, había que comer.",
-      "en": "Well, we had to eat anyway.",
+      "t": "Bueno. De todos modos, hay que comer.",
+      "en": "Oh well. We've got to eat anyway.",
       "do": [
+       "gest mateo rest",
        "cam wide",
        "unprop pb",
        "hold mateo bread",
@@ -1033,8 +1043,8 @@
      }
     ],
     "ask": {
-     "q": "¿Qué recibe Lucía con el pan?",
-     "en": "What does Lucía get with the bread?",
+     "q": "¿Qué le da Mateo a Lucía con el pan?",
+     "en": "What does Mateo give Lucía with the bread?",
      "a": [
       "El informe",
       "The report"
@@ -1333,7 +1343,7 @@
    ],
    "ep": {
     "title": {
-     "t": "Me has usado",
+     "t": "Me has utilizado",
      "en": "You used me"
     },
     "set": "livingroom",
@@ -1391,7 +1401,7 @@
      },
      {
       "who": "lucia",
-      "t": "¡Me has usado!",
+      "t": "¡Me has utilizado!",
       "en": "You used me!",
       "do": [
        "cam wide",
@@ -1413,7 +1423,7 @@
      },
      {
       "who": "lucia",
-      "t": "Utilizas a la gente. Y mi leche.",
+      "t": "Usas a la gente. Y mi leche.",
       "en": "You use people. And my milk.",
       "do": [
        "cam lucia close",
@@ -1474,8 +1484,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Sabes lo que de verdad hace daño?",
-      "en": "You know what really hurts?",
+      "t": "¿Sabes lo que me ha hecho daño de verdad?",
+      "en": "You know what really hurt?",
       "do": [
        "cam lucia close",
        "look lucia mateo"
@@ -1493,8 +1503,8 @@
      },
      {
       "who": "lucia",
-      "t": "Pensaba que siempre llegabas tarde. Y llegaste antes que nadie.",
-      "en": "I thought you were always late. And you got here before anyone.",
+      "t": "Yo pensaba que llegabas tarde a todo. Y llegaste antes que nadie.",
+      "en": "I thought you were late for everything. And you got here before anyone.",
       "do": [
        "cam lucia close",
        "mood lucia sad"
@@ -1660,7 +1670,7 @@
       "say": [
        {
         "who": "paco",
-        "t": "¡Qué divertido es esto!",
+        "t": "¡Pero qué divertido!",
         "en": "This is so much fun!",
         "do": [
          "hold paco balloon",
@@ -1749,8 +1759,8 @@
        "The end of the month is getting close."
       ],
       [
-       "Un hombre extraño se me acercó.",
-       "A strange man came up to me."
+       "Se me acercó un hombre muy raro.",
+       "A very strange man came up to me."
       ]
      ]
     },
@@ -1991,7 +2001,7 @@
      {
       "who": "ines",
       "t": "¿Ese es el final?",
-      "en": "Is this the end?",
+      "en": "Is that the ending?",
       "do": [
        "cam ines close",
        "look ines paco"
@@ -2029,16 +2039,16 @@
      }
     ],
     "ask": {
-     "q": "¿Por qué oyen los vecinos la pelea?",
-     "en": "Why can the neighbours hear the fight?",
+     "q": "¿Por qué se oye la pelea en el patio?",
+     "en": "Why can you hear the fight in the patio?",
      "a": [
       "La ventana está abierta",
       "The window's open"
      ],
      "no": [
       [
-       "Están detrás de la puerta",
-       "They're behind the door"
+       "La puerta está rota",
+       "The door is broken"
       ],
       [
        "Lucía tiene la radio puesta",
@@ -2243,7 +2253,9 @@
        "prodavets": "L",
        "paco": "R"
       },
-      "props": [],
+      "props": [
+       "table@C*0.8"
+      ],
       "say": [
        {
         "who": "prodavets",
@@ -2253,9 +2265,12 @@
          "mood prodavets thinking",
          "look prodavets paco",
          "mood paco scared",
-         "prop tv@C*1 drop",
-         "prop ja=jamon@C*0.6 on:tv pop",
+         "prop be=belly@C*1.2 on:table pop",
          "sfx ding"
+        ],
+        "after": [
+         "prop ja=jamon@C*0.65 on:table pop",
+         "sfx pop"
         ]
        },
        {
@@ -2542,20 +2557,20 @@
      }
     ],
     "ask": {
-     "q": "¿A dónde tiene que ir Mateo al baño?",
-     "en": "Where does Mateo have to go to the bathroom?",
+     "q": "¿A qué baño puede ir Mateo?",
+     "en": "Which bathroom can Mateo use?",
      "a": [
-      "Al bar",
-      "To the bar"
+      "Al del bar",
+      "The one in the bar"
      ],
      "no": [
       [
-       "A casa de Carmen",
-       "To Carmen's"
+       "Al de Carmen",
+       "Carmen's"
       ],
       [
-       "Al patio",
-       "To the patio"
+       "Al de casa",
+       "The one at home"
       ]
      ]
     }

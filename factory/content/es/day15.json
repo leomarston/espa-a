@@ -70,7 +70,7 @@
        {
         "who": "ines",
         "t": "Un paso más, abuelo. Otro más.",
-        "en": "One more step, Grandad. And another.",
+        "en": "One more step, Grandpa. And another.",
         "do": [
          "hold ines camera",
          "look ines paco",
@@ -380,6 +380,7 @@
       "do": [
        "cam wide",
        "exit boris right",
+       "unprop caja",
        "move mateo CR",
        "move lucia L",
        "mood mateo smug",
@@ -389,7 +390,6 @@
      },
      {
       "do": [
-       "unprop caja",
        "prop ropa=dress@R*2 pop",
        "sfx ding",
        "look lucia ropa",
@@ -1338,8 +1338,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y la artista quién es?",
-      "en": "And who's the actress?",
+      "t": "¿Quién será la artista?",
+      "en": "I wonder who the actress is.",
       "do": [
        "hold lucia crown",
        "look lucia f",
@@ -2404,8 +2404,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y ese personaje quién es?",
-      "en": "And who's that character supposed to be?",
+      "t": "¿Qué hace ahí ese personaje?",
+      "en": "What's that character doing there?",
       "do": [
        "cam wide"
       ],
@@ -2413,8 +2413,8 @@
      },
      {
       "who": "mateo",
-      "t": "Nadie. Se ha caído la luna.",
-      "en": "Nobody. The moon fell down.",
+      "t": "Nada. Se ha caído la luna.",
+      "en": "Nothing. The moon fell down.",
       "do": [
        "cam wide"
       ],
@@ -2509,7 +2509,7 @@
        {
         "who": "ines",
         "t": "Abuelo, falta un soldado.",
-        "en": "Grandad, there's a soldier missing.",
+        "en": "Grandpa, there's a soldier missing.",
         "do": [
          "look ines s2",
          "gest ines point",
@@ -3046,7 +3046,7 @@
        {
         "who": "ines",
         "t": "Abuelo, ¿me das permiso para una cosa?",
-        "en": "Grandad, can I have your permission for something?",
+        "en": "Grandpa, can I have your permission for something?",
         "do": [
          "mood ines neutral",
          "look ines paco"
@@ -3093,49 +3093,39 @@
     {
      "id": "atrás",
      "clip": {
-      "set": "street",
+      "set": "carinside",
       "time": "day",
       "cast": {
-       "mateo": "L",
-       "dima": "OFFR"
+       "carmen": "L",
+       "prodavets": "R"
       },
       "props": [
-       "c=taxi@CR*1.3"
+       "g=cat@C*1.5"
       ],
       "say": [
        {
-        "who": "mateo",
-        "t": "Atrás, atrás. Un poco más.",
-        "en": "Back, back. A bit more.",
+        "who": "prodavets",
+        "t": "Señora, usted va atrás.",
+        "en": "Ma'am, you go in the back.",
         "do": [
-         "gest mateo wave",
-         "look mateo c",
-         "mood mateo smug"
-        ],
-        "after": [
-         "swap c crash",
-         "sfx crash",
-         "jump mateo",
-         "mood mateo scared"
+         "mood prodavets neutral",
+         "look prodavets carmen",
+         "gest prodavets point",
+         "mood carmen neutral"
         ]
        },
        {
-        "who": "dima",
-        "t": "¿Así?",
-        "en": "Like this?",
+        "who": "carmen",
+        "t": "Atrás va Ramón.",
+        "en": "Ramón's in the back.",
         "do": [
-         "cam wide"
+         "mood carmen smug",
+         "look carmen cam"
         ],
-        "off": true
-       },
-       {
-        "who": "mateo",
-        "t": "Un poco menos.",
-        "en": "A bit less.",
-        "do": [
-         "mood mateo neutral",
-         "gest mateo rest",
-         "cam mateo mid"
+        "after": [
+         "gest prodavets rest",
+         "look prodavets g",
+         "sfx meow"
         ]
        }
       ]
@@ -3168,8 +3158,8 @@
       "say": [
        {
         "who": "mateo",
-        "t": "¿Y todo eso es para ti?",
-        "en": "And that's all for you?",
+        "t": "¿Todo eso es para ti?",
+        "en": "Is that all for you?",
         "do": [
          "hold lucia cake",
          "mood lucia happy",

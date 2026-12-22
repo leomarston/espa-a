@@ -51,8 +51,8 @@
        "Which TV programme do you like best?"
       ],
       [
-       "El programa comienza a las nueve.",
-       "The programme begins at nine."
+       "El programa empieza a las nueve.",
+       "The programme starts at nine."
       ],
       [
        "Nunca me pierdo este programa.",
@@ -77,7 +77,8 @@
         "en": "And what activities are there in the afternoon?",
         "do": [
          "look carmen prodavets",
-         "mood carmen neutral"
+         "mood carmen neutral",
+         "think carmen guitar,ball"
         ]
        },
        {
@@ -225,8 +226,8 @@
        "Who carried out the operation?"
       ],
       [
-       "Por fin voy a realizar mi sueño.",
-       "At last I'm going to make my dream come true."
+       "El pago se realiza al final.",
+       "Payment is made at the end."
       ],
       [
        "Hemos realizado todas las pruebas.",
@@ -322,7 +323,7 @@
        "hold mateo list",
        "look mateo down",
        "mood mateo confused",
-       "hold ines rope",
+       "hold ines spiritlevel",
        "look ines down",
        "mood ines neutral",
        "look lucia mateo",
@@ -340,8 +341,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y esta actividad? «Mateo duerme».",
-      "en": "And this activity? 'Mateo sleeps.'",
+      "t": "¿Y esto? «Actividad nueve, a realizar por Mateo: dormir».",
+      "en": "And this? 'Activity nine, to be carried out by Mateo: sleep.'",
       "do": [
        "cam wide",
        "gest lucia point",
@@ -418,8 +419,8 @@
      },
      {
       "who": "lucia",
-      "t": "Inés, esto no se puede realizar en cinco días.",
-      "en": "Inés, this can't be done in five days.",
+      "t": "Inés, que solo tenemos cinco días.",
+      "en": "Inés, we've only got five days.",
       "do": [
        "cam lucia mid",
        "hold mateo none",
@@ -575,8 +576,8 @@
      },
      "more": [
       [
-       "Es un estudio en la calle principal.",
-       "It's a studio flat on the main street."
+       "Según un estudio, el café es muy bueno.",
+       "According to one study, coffee is very good for you."
       ],
       [
        "Vivo en un estudio muy pequeño.",
@@ -763,8 +764,8 @@
        "I feel stronger today than yesterday."
       ],
       [
-       "No pongas la música tan fuerte.",
-       "Don't play the music so loud."
+       "Dale más fuerte, que no se abre.",
+       "Hit it harder, it won't open."
       ]
      ]
     },
@@ -924,8 +925,8 @@
      },
      {
       "who": "boris",
-      "t": "¿Quién ocupa mi sitio?",
-      "en": "Who's taking up my spot?",
+      "t": "¿Quién me ha ocupado el sitio?",
+      "en": "Who's taken over my spot?",
       "do": [
        "enter boris CR walk",
        "look boris ar",
@@ -970,8 +971,8 @@
      },
      {
       "who": "lucia",
-      "t": "Está muy oscuro. ¿Quién tiene la llave?",
-      "en": "It's very dark. Who's got the key?",
+      "t": "No se ve nada. ¿Quién tiene la llave?",
+      "en": "I can't see a thing. Who's got the key?",
       "do": [
        "cam ar mid",
        "fx question ar"
@@ -1264,8 +1265,8 @@
        "You have to set an example."
       ],
       [
-       "Aprende de tu hermano, que da ejemplo.",
-       "Learn from your brother, he sets a good example."
+       "¡Qué mal ejemplo le das a la niña!",
+       "What a bad example you're setting the girl!"
       ]
      ]
     },
@@ -1792,7 +1793,7 @@
        },
        {
         "who": "mateo",
-        "t": "Yo te doy apoyo. ¡Venga!",
+        "t": "Te estoy dando apoyo. ¡Venga!",
         "en": "I'm giving you support. Come on!",
         "do": [
          "cam wide",
@@ -2145,7 +2146,7 @@
       "say": [
        {
         "who": "dima",
-        "t": "¡Y esta es el área de juego!",
+        "t": "¡Y esta es el área de juegos!",
         "en": "And this is the play area!",
         "do": [
          "gest dima raise",
@@ -2178,8 +2179,8 @@
      },
      "more": [
       [
-       "¿Conoces bien el área, amiga?",
-       "Do you know the area well, my friend?"
+       "El área de juegos está al fondo, amiga.",
+       "The play area's at the back, my friend."
       ],
       [
        "Paramos en un área de servicio.",
@@ -2426,8 +2427,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿No hay ningún área donde se pueda?",
-      "en": "Isn't there any area where it's allowed?",
+      "t": "¿Y no hay ningún sitio donde se pueda?",
+      "en": "And isn't there anywhere it's allowed?",
       "do": [
        "cam wide",
        "look mateo prodavets",
@@ -2461,7 +2462,7 @@
      {
       "who": "prodavets",
       "t": "«…y en las demás áreas, tampoco». Fin.",
-      "en": "'…and in all other areas, not either.' The end.",
+      "en": "'…nor in any other area.' The end.",
       "do": [
        "cam prodavets mid",
        "look prodavets down"
@@ -2934,7 +2935,7 @@
      },
      {
       "who": "paco",
-      "t": "«Vienen de la Tierra. Es otra especie».",
+      "t": "«Vienen de la Tierra. Son otra especie».",
       "en": "'They come from Earth. They're another species.'",
       "do": [
        "cam paco close",
@@ -3186,8 +3187,8 @@
        "Ask Dad."
       ],
       [
-       "Mi papá también es médico.",
-       "My dad's a doctor too."
+       "Papá, ¿me dejas el coche?",
+       "Dad, can I borrow the car?"
       ],
       [
        "¡Eres el mejor papá del mundo!",
@@ -3469,8 +3470,8 @@
      },
      {
       "who": "paco",
-      "t": "El lunes ponen mi película. ¿Tú no podrías viajar?",
-      "en": "They're showing my film on Monday. You couldn't travel, could you?",
+      "t": "El lunes ponen mi película. ¿No te dejan viajar?",
+      "en": "They're showing my film on Monday. Won't they let you travel?",
       "do": [
        "cam paco mid",
        "look paco right"
@@ -3486,8 +3487,8 @@
      },
      {
       "who": "paco",
-      "t": "Ya, claro. Es una compañía internacional.",
-      "en": "I see, of course. It's an international company.",
+      "t": "Ya, ya. Que es una compañía internacional.",
+      "en": "Right, right. It's an international company, I know.",
       "do": [
        "cam wide",
        "look paco right"
@@ -3886,12 +3887,13 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¿No ves ninguna diferencia?",
-        "en": "Don't you notice any difference?",
+        "t": "¿No notas la diferencia?",
+        "en": "Don't you notice the difference?",
         "do": [
          "gest lucia hips",
          "mood lucia happy",
          "look lucia mateo",
+         "think lucia hair",
          "fx sparkle lucia",
          "look mateo lucia",
          "mood mateo thinking"
@@ -4034,8 +4036,8 @@
      },
      {
       "who": "ines",
-      "t": "Es la diferencia, ¿no?",
-      "en": "That's the difference, isn't it?",
+      "t": "La diferencia la pongo yo.",
+      "en": "I'm covering the difference.",
       "do": [
        "cam ines close",
        "look ines lucia"
@@ -4054,8 +4056,8 @@
      },
      {
       "who": "lucia",
-      "t": "Sí. Es… justo la diferencia.",
-      "en": "Yes. It's… exactly the difference.",
+      "t": "Sí. Es… justo lo que falta.",
+      "en": "Yes. That's… exactly what's missing.",
       "do": [
        "cam lucia close",
        "look lucia ines",

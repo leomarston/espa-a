@@ -9,7 +9,7 @@
       "set": "kitchen",
       "time": "day",
       "cast": {
-       "lucia": "L",
+       "ines": "L",
        "boris": "R"
       },
       "props": [
@@ -19,16 +19,17 @@
       ],
       "say": [
        {
-        "who": "lucia",
-        "t": "¿Y cuál es la causa de todo esto?",
-        "en": "And what's the cause of all this?",
+        "who": "ines",
+        "t": "Falta la cena. ¿La causa?",
+        "en": "Dinner's missing. The cause?",
         "do": [
          "sfx crash",
-         "mood lucia angry",
-         "gest lucia hips",
-         "look lucia boris",
-         "hold boris sausage",
-         "mood boris neutral"
+         "hold ines notebook",
+         "mood ines thinking",
+         "look ines p1",
+         "hold boris fish",
+         "mood boris neutral",
+         "look boris up"
         ]
        },
        {
@@ -168,8 +169,8 @@
        "She's cleverer than me."
       ],
       [
-       "Es inteligente, aunque no lo parece.",
-       "He's clever, though he doesn't look it."
+       "Es inteligente, aunque no lo parezca.",
+       "He's intelligent, even if he doesn't look it."
       ]
      ]
     },
@@ -432,7 +433,7 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y lo hizo solo con esa intención?",
+      "t": "¿Y esa era su única intención?",
       "en": "And was that your only intention?",
       "do": [
        "cam lucia mid",
@@ -443,7 +444,7 @@
      },
      {
       "who": "carmen",
-      "t": "Bueno. Y con la de comer con alguien.",
+      "t": "Bueno. Esa, y la de comer con alguien.",
       "en": "Well. That, and having someone to eat with.",
       "do": [
        "cam carmen close",
@@ -770,7 +771,7 @@
        "He even works on Sundays."
       ],
       [
-       "La veo incluso en mis sueños.",
+       "La veo incluso en sueños.",
        "I even see her in my dreams."
       ]
      ]
@@ -1034,12 +1035,12 @@
        "I've never been abroad."
       ],
       [
-       "Fue mi primera noche entre extranjeros.",
-       "It was my first night among foreigners."
+       "El bar está lleno de extranjeros.",
+       "The bar is full of foreigners."
       ],
       [
-       "En otros países, todos somos extranjeros.",
-       "In other countries we're all foreigners."
+       "Vive en el extranjero desde hace años.",
+       "She's been living abroad for years."
       ]
      ]
     },
@@ -1242,8 +1243,8 @@
        "Carmen is a Spanish name."
       ],
       [
-       "En las ciudades españolas se come tarde.",
-       "In Spanish cities people eat late."
+       "Los españoles comemos muy tarde.",
+       "We Spaniards eat very late."
       ]
      ]
     }
@@ -1278,8 +1279,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Un minuto, que estoy con un alemán.",
-      "en": "One minute, I'm on with a German.",
+      "t": "Un momento, que estoy con un alemán.",
+      "en": "One moment, I'm on with a German.",
       "do": [
        "cam prodavets mid",
        "look prodavets mateo"
@@ -1554,8 +1555,8 @@
      },
      "more": [
       [
-       "Si quiero algo, lo obtengo.",
-       "If I want something, I get it."
+       "No hemos obtenido respuesta.",
+       "We have received no reply."
       ],
       [
        "Obtuvo muy buenas notas.",
@@ -1580,8 +1581,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "Espérame un rato. Ahora salgo.",
-        "en": "Wait for me a while. I'll be right out.",
+        "t": "Espérame aquí. Es un rato.",
+        "en": "Wait for me here. It'll just be a little while.",
         "do": [
          "mood lucia happy",
          "look lucia mateo",
@@ -1602,13 +1603,23 @@
        },
        {
         "who": "lucia",
-        "t": "¿Ves? Un rato.",
-        "en": "See? A while.",
+        "t": "¿Has esperado mucho?",
+        "en": "Did you wait long?",
         "do": [
          "enter lucia L walk",
          "hold lucia shoppingbag",
          "cam wide",
          "wake mateo",
+         "mood mateo sleepy"
+        ]
+       },
+       {
+        "who": "mateo",
+        "t": "Un rato.",
+        "en": "A while.",
+        "do": [
+         "cam mateo mid",
+         "look mateo cam",
          "mood mateo sleepy"
         ]
        }
@@ -1674,16 +1685,16 @@
      },
      "more": [
       [
-       "Nunca me pasó por la mente.",
-       "It never crossed my mind."
+       "Ni se me pasó por la mente.",
+       "It never even crossed my mind."
       ],
       [
        "Tiene una mente muy abierta.",
        "He has a very open mind."
       ],
       [
-       "No me lo puedo sacar de la mente.",
-       "I can't get it out of my mind."
+       "Tengo la mente en blanco.",
+       "My mind has gone blank."
       ]
      ]
     },
@@ -1701,7 +1712,7 @@
       "say": [
        {
         "who": "prodavets",
-        "t": "¿Quién es la persona responsable?",
+        "t": "¿Quién es aquí la persona responsable?",
         "en": "Who's the responsible one here?",
         "do": [
          "mood prodavets neutral",
@@ -2260,8 +2271,8 @@
      },
      {
       "who": "ines",
-      "t": "Punto uno: mañana es mi cumpleaños.",
-      "en": "Item one: tomorrow is my birthday.",
+      "t": "Primero: mañana es mi cumpleaños.",
+      "en": "First: tomorrow is my birthday.",
       "do": [
        "cam ines mid",
        "look ines down",
@@ -2280,8 +2291,8 @@
      },
      {
       "who": "ines",
-      "t": "Diez. Punto dos: habrá dulces.",
-      "en": "Ten. Item two: there will be sweets.",
+      "t": "Diez. Segundo: habrá dulces.",
+      "en": "Ten. Second: there will be sweets.",
       "do": [
        "cam ines mid",
        "look ines down"
@@ -2289,8 +2300,8 @@
      },
      {
       "who": "ines",
-      "t": "Punto tres: Mateo regresa a casa.",
-      "en": "Item three: Mateo returns home.",
+      "t": "Tercero: Mateo regresa a casa.",
+      "en": "Third: Mateo returns home.",
       "do": [
        "cam ines close",
        "look ines down"
@@ -2391,8 +2402,8 @@
      },
      {
       "who": "ines",
-      "t": "Punto tres: hecho.",
-      "en": "Item three: done.",
+      "t": "Tercero: hecho.",
+      "en": "Third: done.",
       "do": [
        "cam ines close",
        "hold ines pencil",
@@ -2597,7 +2608,9 @@
        "prodavets": "R"
       },
       "props": [
-       "e1=egg@CL*0.5"
+       "table@C*0.9",
+       "e1=egg@CL*0.45 on:table",
+       "e2=egg@C*0.45 on:table"
       ],
       "say": [
        {
@@ -2792,8 +2805,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y la gente local dónde va?",
-      "en": "And where do the local people go?",
+      "t": "¿Y la gente de aquí dónde va?",
+      "en": "And where do the people from here go?",
       "do": [
        "cam lucia close",
        "mood lucia neutral",
@@ -2873,15 +2886,35 @@
        "cam h close",
        "look lucia h"
       ],
+      "wait": 1.2
+     },
+     {
+      "do": [
+       "cam wide",
+       "enter dima R walk",
+       "look dima h",
+       "mood dima sad",
+       "look lucia dima"
+      ],
       "wait": 1.4
+     },
+     {
+      "do": [
+       "cam wide",
+       "unprop h",
+       "hold dima man",
+       "look dima down",
+       "mood lucia surprised"
+      ],
+      "wait": 1.5
      }
     ],
     "ask": {
      "q": "¿Para quién no hay sitio en el modelo?",
      "en": "Who is there no room for in the model?",
      "a": [
-      "Para la gente local",
-      "The local people"
+      "Para la gente de aquí",
+      "The people from here"
      ],
      "no": [
       [
@@ -3112,16 +3145,16 @@
      },
      "more": [
       [
-       "De ninguna manera voy a hacer eso.",
-       "There's no way I'm going to do that."
+       "De ninguna manera. Eso no lo hago.",
+       "No way. I'm not doing that."
       ],
       [
        "Lo haré a mi manera.",
        "I'll do it my way."
       ],
       [
-       "Es una manera diferente de vivir.",
-       "It's a different way of living."
+       "Es otra manera de verlo.",
+       "That's another way of looking at it."
       ]
      ]
     },
@@ -3282,8 +3315,8 @@
      },
      {
       "who": "lucia",
-      "t": "Sí. De una manera increíble.",
-      "en": "Yes. In an incredible way.",
+      "t": "Sí. Y de qué manera.",
+      "en": "Yes. And how.",
       "do": [
        "cam lucia mid",
        "mood lucia angry"

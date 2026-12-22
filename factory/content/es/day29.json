@@ -547,7 +547,7 @@
      },
      {
       "who": "prodavets",
-      "t": "Han bajado por la otra puerta. Qué guapo, tu hermano el doctor.",
+      "t": "Han bajado por la otra puerta. Qué guapo tu hermano, el médico.",
       "en": "They got off by the other door. Very handsome, your brother the doctor.",
       "do": [
        "cam prodavets mid",
@@ -557,7 +557,7 @@
      },
      {
       "who": "lucia",
-      "t": "Un momento. Si tú estás aquí, ¿quién conduce?",
+      "t": "Oye. Si tú estás aquí, ¿quién conduce?",
       "en": "Hang on. If you're in here, who's driving?",
       "do": [
        "cam lucia close",
@@ -675,7 +675,7 @@
      },
      {
       "who": "ines",
-      "t": "Ahora son dos.",
+      "t": "Van dos.",
       "en": "That's two now.",
       "do": [
        "cam wide"
@@ -709,7 +709,7 @@
      },
      {
       "who": "mateo",
-      "t": "¿Y por qué no me lo has dicho?",
+      "t": "¿Por qué no me lo has dicho?",
       "en": "Why didn't you tell me?",
       "do": [
        "cam wide",
@@ -804,8 +804,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Ni siquiera se mueven?",
-      "en": "They're not even moving?",
+      "t": "Ni se mueven.",
+      "en": "They're not even moving.",
       "do": [
        "cam wide",
        "sfx splash",
@@ -879,8 +879,8 @@
      },
      {
       "who": "mateo",
-      "t": "Paco, dile algo a la gente.",
-      "en": "Paco, say something to the people.",
+      "t": "Paco, diles algo.",
+      "en": "Paco, say something to them.",
       "do": [
        "cam wide",
        "look mateo paco",
@@ -922,20 +922,20 @@
      }
     ],
     "ask": {
-     "q": "¿Qué hace la gente cuando llega el agua?",
-     "en": "What do the people do when the water comes?",
+     "q": "¿Qué hace la gente bajo la lluvia?",
+     "en": "What do people do in the rain?",
      "a": [
-      "No se mueven",
-      "They don't move"
+      "Se queda esperando",
+      "They stay and wait"
      ],
      "no": [
       [
-       "Se van a casa",
+       "Se va a casa",
        "They go home"
       ],
       [
-       "Piden su dinero",
-       "They ask for their money"
+       "Pide su dinero",
+       "They ask for their money back"
       ]
      ]
     }
@@ -961,8 +961,8 @@
     "say": [
      {
       "who": "carmen",
-      "t": "Métete, Ramón, que cae agua. Aquí no va a mirar nadie.",
-      "en": "Get in, Ramón, it's wet. Nobody's going to look here.",
+      "t": "Ven, Ramón, métete. Aquí no va a mirar nadie.",
+      "en": "Come on, Ramón, get in. Nobody's going to look here.",
       "do": [
        "cam wide",
        "hold carmen umbrella",
@@ -1003,19 +1003,9 @@
       ],
       "after": [
        "sfx steps",
-       "look boris left"
-      ]
-     },
-     {
-      "who": "carmen",
-      "t": "¿Has oído eso?",
-      "en": "Did you hear that?",
-      "do": [
-       "cam carmen close",
+       "look boris left",
+       "look carmen left",
        "mood carmen scared",
-       "look carmen left"
-      ],
-      "after": [
        "cam bar mid",
        "sfx knock",
        "shake carmen"
@@ -1082,6 +1072,32 @@
       ]
      },
      {
+      "who": "ded",
+      "t": "La otra vez no miré aquí.",
+      "en": "Last time I didn't look here.",
+      "do": [
+       "cam ded close",
+       "look ded down",
+       "mood ded sad"
+      ]
+     },
+     {
+      "who": "carmen",
+      "t": "Ya. Te oí pasar. Dos veces. Corriendo.",
+      "en": "I know. I heard you go by. Twice. Running.",
+      "do": [
+       "cam carmen close",
+       "look carmen ded",
+       "mood carmen neutral"
+      ],
+      "after": [
+       "cam wide",
+       "mood ded surprised",
+       "look ded carmen",
+       "look boris ded"
+      ]
+     },
+     {
       "who": "carmen",
       "t": "No voy a volver, Tomás. Te lo digo ya.",
       "en": "I'm not going back, Tomás. I'm telling you now.",
@@ -1105,16 +1121,6 @@
        "sfx knock",
        "look carmen ded",
        "mood carmen surprised"
-      ]
-     },
-     {
-      "who": "carmen",
-      "t": "¿Y has venido hasta aquí para eso?",
-      "en": "And you came all the way here for that?",
-      "do": [
-       "cam carmen mid",
-       "look carmen ded",
-       "mood carmen confused"
       ]
      },
      {
@@ -1280,7 +1286,6 @@
        "cam wide",
        "enter lucia C walk",
        "enter prodavets L walk",
-       "hold mateo umbrella",
        "mood lucia sad",
        "look mateo lucia",
        "mood mateo scared"
@@ -1312,8 +1317,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y todo el mundo qué hace aquí, con la que está cayendo?",
-      "en": "And what's everybody doing out here, when it's pouring?",
+      "t": "¿Qué hace aquí todo el mundo, con la que está cayendo?",
+      "en": "What's everybody doing out here, when it's pouring?",
       "do": [
        "cam lucia mid",
        "look lucia right",
@@ -1322,8 +1327,8 @@
      },
      {
       "who": "mateo",
-      "t": "Están en la luna. Y nadie ha pedido su dinero.",
-      "en": "They think they're on the Moon. And nobody's asked for their money back.",
+      "t": "Están en la Luna. Y nadie ha pedido su dinero.",
+      "en": "They're on the Moon. And nobody's asked for their money back.",
       "do": [
        "cam mateo mid",
        "look mateo right",
@@ -1343,8 +1348,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿A qué cine, Pilar?",
-      "en": "What cinema, Pilar?",
+      "t": "¿Al cine? ¿A cuál?",
+      "en": "The cinema? Which one?",
       "do": [
        "cam wide",
        "look mateo prodavets",
@@ -1373,8 +1378,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Lleva veinte años cerrado.",
-      "en": "It's been shut for twenty years.",
+      "t": "Cerró el siglo pasado.",
+      "en": "It closed last century.",
       "do": [
        "cam prodavets close",
        "look prodavets lucia"
@@ -1382,7 +1387,7 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y para qué lo limpias?",
+      "t": "Entonces, ¿para qué lo limpias?",
       "en": "Then what do you clean it for?",
       "do": [
        "cam lucia mid",
@@ -1476,7 +1481,7 @@
      },
      {
       "who": "mateo",
-      "t": "Ese viene por el jamón.",
+      "t": "Ese viene a por el jamón.",
       "en": "He's here for the ham.",
       "do": [
        "cam mateo mid",
@@ -1653,8 +1658,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y el final?",
-      "en": "What's the ending?",
+      "t": "¿Cómo acaba?",
+      "en": "How does it end?",
       "do": [
        "cam lucia close",
        "look lucia mateo",
@@ -1669,15 +1674,18 @@
        "cam mateo close",
        "look mateo lucia",
        "mood mateo confused"
-      ],
-      "after": [
+      ]
+     },
+     {
+      "do": [
        "cam wide",
        "hold mateo guitar",
        "look mateo down",
        "sfx boing",
        "mood mateo scared",
        "gest lucia cover"
-      ]
+      ],
+      "wait": 1.3
      },
      {
       "who": "dima",
@@ -1799,8 +1807,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Y el caballo?",
-      "en": "And the horse?",
+      "t": "¿Y la otra Lucía?",
+      "en": "And the other Lucía?",
       "do": [
        "cam mateo close",
        "look mateo lucia",
@@ -1813,8 +1821,8 @@
      },
      {
       "who": "lucia",
-      "t": "En casa.",
-      "en": "At home.",
+      "t": "En casa. Es un caballo, Mateo.",
+      "en": "At home. She's a horse, Mateo.",
       "do": [
        "cam lucia close",
        "gest lucia rest",
@@ -2105,8 +2113,8 @@
      },
      {
       "who": "carmen",
-      "t": "Shh. Que no me oigo la voz.",
-      "en": "Shh. I can't hear my voice.",
+      "t": "Shh. Que no me oigo.",
+      "en": "Shh. I can't hear myself.",
       "do": [
        "cam carmen close",
        "look carmen right",

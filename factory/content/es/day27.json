@@ -68,8 +68,8 @@
      },
      {
       "who": "ines",
-      "t": "Dato uno. ¿Dónde estabas durante la canción? Rápido.",
-      "en": "Fact one. Where were you during the song? Quick.",
+      "t": "Pregunta uno. ¿Dónde estabas durante la canción? Rápido.",
+      "en": "Question one. Where were you during the song? Quick.",
       "do": [
        "cam ines close",
        "hold ines notebook",
@@ -104,7 +104,7 @@
      },
      {
       "who": "mateo",
-      "t": "Buscaba un zapato. ¿Y Pilar? Se fue antes del final.",
+      "t": "Buscaba un zapato. ¿Y Pilar? Se ha ido antes del final.",
       "en": "I was looking for a shoe. What about Pilar? She left before the end.",
       "do": [
        "hold mateo sneakers",
@@ -209,7 +209,7 @@
      },
      {
       "who": "lucia",
-      "t": "¿Yo? Yo solo ordené un poco. Esto parecía la guerra.",
+      "t": "¿Yo? Yo solo he ordenado un poco. Esto parecía la guerra.",
       "en": "Me? I just tidied up a bit. It looked like a war zone.",
       "do": [
        "mood lucia smug",
@@ -222,7 +222,7 @@
      },
      {
       "who": "lucia",
-      "t": "A cada caja le puse su nombre: «mío», «vuestro», «Paco»…",
+      "t": "A cada caja le he puesto su nombre: «mío», «vuestro», «Paco»…",
       "en": "I put a name on every box: 'mine', 'yours', 'Paco'…",
       "do": [
        "cam lucia mid",
@@ -241,7 +241,7 @@
      },
      {
       "who": "lucia",
-      "t": "Le pregunté a Carmen qué había dentro.",
+      "t": "Le he preguntado a Carmen qué había dentro.",
       "en": "I asked Carmen what was inside.",
       "do": [
        "cam lucia mid",
@@ -291,7 +291,7 @@
      },
      {
       "who": "lucia",
-      "t": "Así que puse «nada».",
+      "t": "Así que he puesto «nada».",
       "en": "So I wrote 'nothing'.",
       "off": true,
       "do": [
@@ -526,12 +526,11 @@
        "weather": "none",
        "cast": {
         "lucia": "L",
-        "mateo": "C",
         "dima": "R"
        },
        "props": [
-        "cama=bed@CR*1.1",
-        "dib=paper@CR*0.45 on:cama"
+        "cama=bed@C*1.1",
+        "dib=paper@C*0.45 on:cama"
        ]
       }
      },
@@ -540,10 +539,8 @@
       "t": "¿Y esa cama?",
       "en": "What's that bed doing here?",
       "do": [
-       "hold mateo tortilla",
        "hold dima toothbrush",
        "look lucia cama",
-       "look mateo cama",
        "look dima left",
        "mood lucia confused",
        "mood dima scared",
@@ -552,8 +549,8 @@
      },
      {
       "who": "dima",
-      "t": "Es el área de sueños.",
-      "en": "It's the dream area.",
+      "t": "Es el área de los sueños, amiga.",
+      "en": "It's the dream area, my friend.",
       "do": [
        "cam dima mid",
        "mood dima happy",
@@ -587,6 +584,7 @@
       "en": "And this boat?",
       "do": [
        "cam wide",
+       "enter mateo C walk",
        "hold mateo paper",
        "unprop dib",
        "look mateo down",
@@ -1179,8 +1177,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Es de su abuelo. Lo necesita a las dos.",
-      "en": "It's his grandad's. He needs it back by two.",
+      "t": "Es de su abuelo. Lo necesita a las dos, para comer.",
+      "en": "It's his grandad's. He needs it back by two, for lunch.",
       "off": true,
       "do": [
        "cam di mid"
@@ -1385,8 +1383,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Yo? ¿Y cómo actúa una caja?",
-      "en": "Me? And how does a box act?",
+      "t": "¿Yo? ¿Y cómo se hace de caja?",
+      "en": "Me? How do you play a box?",
       "do": [
        "cam mateo mid",
        "gest lucia rest"
@@ -1394,8 +1392,8 @@
      },
      {
       "who": "lucia",
-      "t": "Cerrada.",
-      "en": "Shut.",
+      "t": "Con la boca cerrada.",
+      "en": "With your mouth shut.",
       "do": [
        "cam lucia close"
       ]
@@ -1513,8 +1511,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Y quién suele recogerla los viernes?",
-      "en": "And who usually collects it on Fridays?",
+      "t": "¿Y quién la recoge los viernes?",
+      "en": "And who collects it on Fridays?",
       "do": [
        "cam lucia close",
        "mood lucia scared",
@@ -1716,8 +1714,8 @@
      },
      {
       "who": "carmen",
-      "t": "¡Más rápido! ¿Es que no eres capaz?",
-      "en": "Faster! Can't you manage it?",
+      "t": "¡Más rápido! ¿Esto no corre más?",
+      "en": "Faster! Is this all it can do?",
       "do": [
        "cam carmen close",
        "look carmen mateo"
@@ -1786,8 +1784,8 @@
      },
      {
       "who": "carmen",
-      "t": "Hijo, ¿tú nunca has llegado antes que nadie?",
-      "en": "Son, have you never got anywhere before everybody else?",
+      "t": "Dime una cosa. ¿Tú nunca has llegado el primero?",
+      "en": "Tell me something. Have you never got anywhere first?",
       "do": [
        "cam carmen close",
        "look carmen mateo",
@@ -2477,7 +2475,7 @@
      },
      {
       "who": "carmen",
-      "t": "Incluso el perro actuaba mejor que yo.",
+      "t": "Hasta el perro actuaba mejor que yo.",
       "en": "Even the dog acted better than me.",
       "do": [
        "cam wide",

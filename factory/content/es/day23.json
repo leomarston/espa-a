@@ -678,8 +678,8 @@
        "My brother's taller than me."
       ],
       [
-       "¿Qué hay ahí arriba, tan alto?",
-       "What's that, way up there?"
+       "Soy el más alto de la familia.",
+       "I'm the tallest in the family."
       ],
       [
        "No lo leas en voz alta.",
@@ -2439,8 +2439,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Hay alguna posibilidad de comer algo?",
-      "en": "Is there any possibility of something to eat?",
+      "t": "¿Y algo dulce? ¿Hay alguna posibilidad?",
+      "en": "What about something sweet? Any possibility?",
       "do": [
        "mood carmen neutral",
        "look carmen up",
@@ -3189,8 +3189,8 @@
        },
        {
         "who": "mateo",
-        "t": "Yo anoche dormía.",
-        "en": "I was asleep last night.",
+        "t": "Yo estaba durmiendo.",
+        "en": "I was asleep.",
         "do": [
          "mood mateo scared",
          "look mateo up"
@@ -3634,8 +3634,8 @@
      },
      "more": [
       [
-       "La luz entra a través de la ventana.",
-       "The light comes in through the window."
+       "Nos miraba a través de la ventana.",
+       "He was watching us through the window."
       ],
       [
        "Lo conocí a través de un amigo.",

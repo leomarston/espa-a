@@ -33,8 +33,8 @@
        },
        {
         "who": "dima",
-        "t": "Son todos blancos, amiga.",
-        "en": "They're all white, my friend.",
+        "t": "Pero si son todos blancos.",
+        "en": "But they're all white.",
         "do": [
          "mood dima confused",
          "look dima f2",
@@ -132,8 +132,8 @@
        "Open the bottle for me, I'm not strong enough."
       ],
       [
-       "El marido trajo dos botellas de vino.",
-       "The husband brought two bottles of wine."
+       "Su marido trajo dos botellas de vino.",
+       "Her husband brought two bottles of wine."
       ]
      ]
     },
@@ -191,8 +191,8 @@
      },
      "more": [
       [
-       "Échalo todo encima de la mesa.",
-       "Put it all on the table."
+       "Ponlo todo encima de la mesa.",
+       "Put it all on top of the table."
       ],
       [
        "Llegas tarde y encima sin pan.",
@@ -608,8 +608,8 @@
        "Make three wishes!"
       ],
       [
-       "Es un deseo muy especial.",
-       "It's a very special wish."
+       "¿Cuál es tu mayor deseo?",
+       "What is your greatest wish?"
       ],
       [
        "Si cuentas el deseo, no se cumple.",
@@ -664,8 +664,8 @@
        "What would you like?"
       ],
       [
-       "Solo deseo dormir un rato.",
-       "I only want to sleep for a while."
+       "Lo único que deseo es dormir.",
+       "All I want is to sleep."
       ],
       [
        "Estoy deseando verte bailar.",
@@ -732,8 +732,8 @@
        "I know a game that's more fun."
       ],
       [
-       "Su marido siempre pierde en los juegos.",
-       "Her husband always loses at games."
+       "Su marido pierde a todos los juegos.",
+       "Her husband loses at every game."
       ]
      ]
     },
@@ -1240,8 +1240,8 @@
        },
        {
         "who": "lucia",
-        "t": "¿Con esta lluvia?",
-        "en": "In this rain?",
+        "t": "¿Con la que está cayendo?",
+        "en": "In this downpour?",
         "do": [
          "look lucia up",
          "cam lucia mid"
@@ -1434,8 +1434,8 @@
      },
      {
       "who": "ines",
-      "t": "Es azul.",
-      "en": "It's blue.",
+      "t": "Yo quería uno de verdad.",
+      "en": "I wanted a real one.",
       "do": [
        "cam ines close",
        "hold prodavets none",
@@ -1474,12 +1474,12 @@
      },
      {
       "who": "paco",
-      "t": "Toma, hija. Este sí es verde. En serio.",
-      "en": "Here, love. This one is green. Honestly.",
+      "t": "Toma, hija. El mío también es verde.",
+      "en": "Here, love. Mine's green too.",
       "do": [
        "cam wide",
        "hold paco gift",
-       "mood paco love",
+       "mood paco scared",
        "look paco ines",
        "look ines paco"
       ]
@@ -1504,8 +1504,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Y para qué querías un avión?",
-      "en": "And why did you want a plane?",
+      "t": "¿Y para qué querías uno de verdad?",
+      "en": "And why did you want a real one?",
       "do": [
        "cam wide",
        "hold paco none",
@@ -1624,8 +1624,8 @@
      }
     ],
     "ask": {
-     "q": "¿Para qué quiere Inés un avión?",
-     "en": "What does Inés want a plane for?",
+     "q": "¿Para qué quiere Inés un avión de verdad?",
+     "en": "Why does Inés want a real plane?",
      "a": [
       "Para ver a su madre",
       "To see her mother"
@@ -1701,8 +1701,8 @@
        "We're a very professional band."
       ],
       [
-       "Toda la banda está aquí.",
-       "The whole gang's here."
+       "Ya está aquí toda la banda.",
+       "The whole band is here now."
       ],
       [
        "La banda empieza a tocar a las diez.",
@@ -1937,15 +1937,15 @@
      },
      "more": [
       [
-       "¡Hacéis una pareja genial!",
-       "You two make an awesome couple!"
+       "¡Hacéis muy buena pareja!",
+       "You two make a great couple!"
       ],
       [
        "Yo bailo mejor sin pareja.",
        "I dance better without a partner."
       ],
       [
-       "Esa pareja siempre baja en mi estación.",
+       "Esa pareja siempre se baja en mi estación.",
        "That couple always gets off at my station."
       ]
      ]
@@ -2382,12 +2382,12 @@
        "Don't scare me like that."
       ],
       [
-       "A mí tampoco me asusta nada.",
-       "Nothing scares me either."
+       "A mí no me asusta nada.",
+       "Nothing scares me."
       ],
       [
-       "Me asusté y corrí directo a casa.",
-       "I got scared and ran straight home."
+       "Me asusté y me fui directo a casa.",
+       "I got scared and went straight home."
       ]
      ]
     },
@@ -2463,8 +2463,8 @@
       "say": [
        {
         "who": "dima",
-        "t": "Ese informe había que entregarlo el lunes, amiga.",
-        "en": "That report was due on Monday, my friend.",
+        "t": "Ese informe había que entregarlo el lunes.",
+        "en": "That report had to be handed in on Monday.",
         "do": [
          "hold lucia document",
          "mood dima happy",
@@ -2476,8 +2476,8 @@
        },
        {
         "who": "lucia",
-        "t": "¿Qué lunes?",
-        "en": "Which Monday?",
+        "t": "Sí, sí. El que viene.",
+        "en": "Yes, yes. Next Monday.",
         "do": [
          "look lucia up",
          "mood lucia thinking",
@@ -2592,8 +2592,8 @@
      },
      {
       "who": "ines",
-      "t": "Asustado ya está usted.",
-      "en": "You're the one who's had a fright.",
+      "t": "El que está asustado es usted.",
+      "en": "You're the one who's scared.",
       "do": [
        "cam ines close",
        "look ines ded"
@@ -2703,7 +2703,7 @@
      },
      {
       "who": "boris",
-      "t": "Cada día. Desde el barco.",
+      "t": "Todos los días. Desde el barco.",
       "en": "Every day. From the boat.",
       "do": [
        "cam boris mid",
@@ -2879,8 +2879,8 @@
        "That man was crazy."
       ],
       [
-       "En aquel cine nació el amor.",
-       "Love was born in that cinema."
+       "En aquel cine nos conocimos.",
+       "We met in that cinema."
       ]
      ]
     },
@@ -2931,8 +2931,8 @@
        "His voice sounds familiar."
       ],
       [
-       "Nuestra empresa es familiar.",
-       "Ours is a family business."
+       "Es una empresa familiar.",
+       "It's a family business."
       ],
       [
        "Es un familiar de mi marido.",
@@ -3504,8 +3504,8 @@
        "In general, I'm a calm man."
       ],
       [
-       "En general, es un chico normal.",
-       "In general, he's a normal guy."
+       "El director general no está.",
+       "The managing director isn't in."
       ],
       [
        "En general, las visitas hablan demasiado.",
@@ -3620,8 +3620,8 @@
      },
      {
       "who": "ded",
-      "t": "¿Qué cultura?",
-      "en": "What culture?",
+      "t": "¿Y eso qué es?",
+      "en": "And what's that?",
       "do": [
        "cam ded close"
       ]
@@ -3715,12 +3715,22 @@
      },
      {
       "who": "ded",
-      "t": "Nunca me lo has preguntado.",
-      "en": "You never asked me.",
+      "t": "Te lo escribí. Dos cartas.",
+      "en": "I wrote to you about it. Two letters.",
       "do": [
        "cam ded close",
        "look ded dima",
        "mood ded neutral"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "¿Cartas? ¿De papel?",
+      "en": "Letters? On paper?",
+      "do": [
+       "cam dima close",
+       "mood dima confused",
+       "look dima ded"
       ]
      },
      {
@@ -3854,8 +3864,8 @@
       "say": [
        {
         "who": "dima",
-        "t": "¿Por qué dejaste tu trabajo anterior, amiga?",
-        "en": "Why did you leave your last job, my friend?",
+        "t": "¿Y por qué dejaste tu trabajo anterior?",
+        "en": "So why did you leave your last job?",
         "do": [
          "mood dima happy",
          "look dima prodavets",
@@ -3993,7 +4003,7 @@
        "I'm afraid the appointment's tomorrow."
       ],
       [
-       "Yo no temo a ningún perro.",
+       "Yo no le temo a ningún perro.",
        "I'm not afraid of any dog."
       ],
       [

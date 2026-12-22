@@ -415,8 +415,8 @@
      },
      {
       "who": "dima",
-      "t": "Dos. Que firme. Y que firme.",
-      "en": "Two. She signs. Or she signs.",
+      "t": "Dos: que firme o que firme.",
+      "en": "Two: she signs or she signs.",
       "do": [
        "mood dima happy",
        "gest dima raise",
@@ -529,7 +529,7 @@
         "en": "Look, a boat.",
         "do": [
          "mood mateo happy",
-         "look mateo right",
+         "look mateo left",
          "gest mateo point",
          "cam mateo mid"
         ]
@@ -802,8 +802,8 @@
     "say": [
      {
       "who": "mateo",
-      "t": "¿Cómo que sale tan pronto, Elena?",
-      "en": "What do you mean it's coming out so soon, Elena?",
+      "t": "¿Que ya se lo has dicho a todo el mundo?",
+      "en": "You've already told everybody?",
       "do": [
        "hold mateo phone",
        "mood mateo scared",
@@ -813,8 +813,8 @@
      },
      {
       "who": "mateo",
-      "t": "Que sí, que el tema tiene interés. Pero no está escrito.",
-      "en": "Yes, yes, it's an interesting subject. But it isn't written.",
+      "t": "Que sí, Elena, que el tema tiene interés. Pero me falta un poco.",
+      "en": "Yes, Elena, it's an interesting subject. But I've still got a bit to go.",
       "do": [
        "gest mateo shrug",
        "cam mateo mid"
@@ -822,8 +822,8 @@
      },
      {
       "who": "boris",
-      "t": "Hay una palabra.",
-      "en": "There's one word.",
+      "t": "Tiene una página.",
+      "en": "He's got one page.",
       "do": [
        "look boris hoja",
        "cam boris close"
@@ -1087,9 +1087,9 @@
       },
       "props": [
        "table@C",
-       "jamon@C*0.8 on:table",
-       "t2=tortilla@CL*0.6 on:table",
-       "q2=cheese@CR*0.6 on:table"
+       "j=jamon@C*0.9 on:table",
+       "t2=tortilla@C*0.75 on:j",
+       "q2=cheese@C*0.6 on:t2"
       ],
       "say": [
        {
@@ -1100,7 +1100,7 @@
          "mood paco happy",
          "gest paco point",
          "look paco carmen",
-         "look carmen jamon"
+         "look carmen t2"
         ]
        },
        {
@@ -1184,45 +1184,37 @@
     {
      "id": "central",
      "clip": {
-      "set": "forest",
-      "time": "day",
+      "set": "livingroom",
+      "time": "evening",
       "cast": {
-       "dima": "L",
+       "mateo": "L",
+       "boris": "C",
        "lucia": "R"
       },
-      "props": [
-       "horse@C*1.3"
-      ],
+      "props": [],
       "say": [
        {
-        "who": "dima",
-        "t": "¡Mira, la oficina central!",
-        "en": "Look, the head office!",
+        "who": "mateo",
+        "t": "Al libro le falta un personaje central.",
+        "en": "The book needs a central character.",
         "do": [
-         "mood dima happy",
-         "gest dima raise",
-         "look dima lucia"
-        ]
-       },
-       {
-        "who": "lucia",
-        "t": "Hugo, aquí solo hay un caballo.",
-        "en": "Hugo, there's only a horse here.",
-        "do": [
-         "mood lucia confused",
-         "look lucia horse",
-         "gest lucia point",
+         "hold mateo notebook",
+         "mood mateo thinking",
+         "look mateo up",
+         "mood lucia thinking",
+         "look lucia up",
+         "look boris mateo",
          "cam wide"
         ]
        },
        {
-        "who": "dima",
-        "t": "Es el director.",
-        "en": "He's the director.",
+        "who": "boris",
+        "t": "Estoy en medio.",
+        "en": "I'm right in the middle.",
         "do": [
-         "cam dima mid",
-         "mood dima smug",
-         "look dima horse"
+         "look boris cam",
+         "mood boris smug",
+         "fx sparkle boris"
         ]
        }
       ]
@@ -1233,8 +1225,8 @@
        "The head office is in Madrid."
       ],
       [
-       "El personaje central es un gato.",
-       "The central character is a cat."
+       "La idea central es buena.",
+       "The central idea is good."
       ],
       [
        "Es el tema central de la reunión.",
@@ -1594,7 +1586,7 @@
       "time": "evening",
       "cast": {
        "mateo": "L",
-       "boris": "C"
+       "boris": "OFFR"
       },
       "props": [
        "tv@C*1.7"
@@ -1607,10 +1599,17 @@
         "do": [
          "mood mateo confused",
          "look mateo tv",
-         "gest mateo hips",
-         "look boris cam",
-         "mood boris neutral"
+         "gest mateo hips"
         ]
+       },
+       {
+        "do": [
+         "enter boris C walk",
+         "look boris cam",
+         "mood boris neutral",
+         "look mateo boris"
+        ],
+        "wait": 1.0
        },
        {
         "who": "boris",
@@ -2117,8 +2116,8 @@
        "The house belongs to my mother."
       ],
       [
-       "Siento que no pertenezco a este sitio.",
-       "I feel I don't belong in this place."
+       "Yo no pertenezco a este sitio.",
+       "I don't belong in this place."
       ]
      ]
     },
@@ -3046,43 +3045,62 @@
     {
      "id": "unir",
      "clip": {
-      "set": "cafe",
+      "set": "classroom",
       "time": "day",
       "cast": {
-       "dima": "L",
-       "carmen": "R"
+       "ines": "L",
+       "paco": "R"
       },
       "props": [
-       "t1=table@L*0.6",
-       "t2=table@R*0.6"
+       "p=word:.:.:.@C*1.6"
       ],
       "say": [
        {
-        "who": "dima",
-        "t": "¿Unimos las mesas, amiga?",
-        "en": "Shall we join our tables, my friend?",
+        "who": "ines",
+        "t": "Une los puntos y sale un caballo.",
+        "en": "Join the dots and you get a horse.",
         "do": [
-         "mood dima happy",
-         "gest dima point",
-         "look dima carmen"
+         "gest ines point",
+         "mood ines neutral",
+         "look ines paco",
+         "hold paco pencil",
+         "look paco p",
+         "mood paco thinking"
         ]
        },
        {
-        "who": "carmen",
-        "t": "No. La tuya está muy bien ahí.",
-        "en": "No. Yours is just fine where it is.",
+        "who": "paco",
+        "t": "Ya está.",
+        "en": "There.",
         "do": [
-         "mood carmen neutral",
-         "look carmen dima",
-         "cam carmen mid"
+         "swap p paper",
+         "prop d=dog@C*0.45 pop",
+         "sfx pop",
+         "mood paco smug",
+         "look paco ines",
+         "gest ines rest"
+        ]
+       },
+       {
+        "who": "ines",
+        "t": "Eso es un perro.",
+        "en": "That's a dog.",
+        "do": [
+         "look ines d",
+         "cam d mid"
+        ],
+        "after": [
+         "cam wide",
+         "look paco p",
+         "mood paco confused"
         ]
        }
       ]
      },
      "more": [
       [
-       "Une los puntos y sale un caballo.",
-       "Join the dots and you get a horse."
+       "La música une a la gente.",
+       "Music brings people together."
       ],
       [
        "Nos une el mismo problema.",
@@ -3127,11 +3145,11 @@
        },
        {
         "who": "carmen",
-        "t": "¿Qué resto?",
-        "en": "What rest?",
+        "t": "Eso es el resto.",
+        "en": "That is the rest.",
         "do": [
          "cam carmen mid",
-         "look carmen up",
+         "look carmen paco",
          "mood carmen neutral"
         ]
        }
@@ -3636,47 +3654,54 @@
     {
      "id": "coger",
      "clip": {
-      "set": "busstopset",
+      "set": "livingroom",
       "time": "day",
       "cast": {
        "lucia": "L",
        "mateo": "R"
       },
       "props": [
-       "bus@C*1.1"
+       "table@C",
+       "tel=phone@C*0.6 on:table"
       ],
       "say": [
        {
         "who": "lucia",
-        "t": "¡Corre, que no lo cogemos!",
-        "en": "Run, or we won't catch it!",
+        "t": "¿No lo coges?",
+        "en": "Aren't you going to pick it up?",
         "do": [
-         "mood lucia scared",
-         "gest lucia raise",
-         "look lucia bus"
+         "sfx ring",
+         "fx exclaim tel",
+         "look lucia tel",
+         "mood lucia confused",
+         "mood mateo scared",
+         "look mateo up"
         ]
        },
        {
+        "who": "mateo",
+        "t": "No es para mí.",
+        "en": "It's not for me.",
         "do": [
-         "unprop bus",
-         "sfx whoosh",
-         "cam wide",
-         "look lucia right"
-        ],
-        "wait": 0.7
+         "sfx ring",
+         "look mateo cam",
+         "cam mateo mid"
+        ]
        },
        {
-        "who": "mateo",
-        "t": "Yo cojo el siguiente.",
-        "en": "I'll catch the next one.",
+        "who": "lucia",
+        "t": "Pues lo cojo yo.",
+        "en": "Then I'll take it.",
         "do": [
-         "mood mateo sleepy",
-         "look mateo lucia",
-         "hold mateo icecream",
-         "cam mateo mid"
+         "cam wide",
+         "unprop tel",
+         "hold lucia phone",
+         "mood lucia smug",
+         "look lucia mateo"
         ],
         "after": [
-         "mood lucia angry"
+         "jump mateo",
+         "look mateo lucia"
         ]
        }
       ]
@@ -3751,7 +3776,7 @@
    ],
    "ep": {
     "title": {
-     "t": "Negocios son negocios",
+     "t": "Los negocios son los negocios",
      "en": "Business is business"
     },
     "set": "stairwell",
@@ -3879,7 +3904,7 @@
      },
      {
       "who": "lucia",
-      "t": "Negocios son negocios, ¿no?",
+      "t": "Los negocios son los negocios, ¿no?",
       "en": "Business is business, isn't it?",
       "do": [
        "mood lucia neutral",

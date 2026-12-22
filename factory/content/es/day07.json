@@ -121,8 +121,8 @@
        "Why don't we sit in the sun?"
       ],
       [
-       "El sol ya está saliendo.",
-       "The sun is coming up already."
+       "Ya está saliendo el sol.",
+       "The sun is coming out."
       ]
      ]
     },
@@ -393,8 +393,8 @@
      },
      {
       "who": "carmen",
-      "t": "Os invito yo. Toma, las bolsas.",
-      "en": "It's my treat. Here, the bags.",
+      "t": "Invito yo. Tú, las bolsas.",
+      "en": "It's my treat. You, the bags.",
       "do": [
        "mood carmen smug",
        "look carmen mateo"
@@ -505,7 +505,7 @@
       "say": [
        {
         "who": "dima",
-        "t": "¿Carmen vive aquí?",
+        "t": "¿Vive aquí Carmen?",
         "en": "Does Carmen live here?",
         "do": [
          "mood dima happy",
@@ -623,8 +623,8 @@
        },
        {
         "who": "mateo",
-        "t": "¿Para qué? Ya es tarde.",
-        "en": "What for? It's too late anyway.",
+        "t": "¿Para qué? Si ya llegamos tarde.",
+        "en": "What for? We're already late.",
         "do": [
          "enter mateo CL",
          "mood mateo sleepy"
@@ -699,8 +699,8 @@
        "Can you help me for a second?"
       ],
       [
-       "Vivo en el segundo piso.",
-       "I live on the second floor."
+       "Es en el segundo piso.",
+       "It's on the second floor."
       ],
       [
        "Vuelvo en un segundo.",
@@ -1002,39 +1002,41 @@
     {
      "id": "conocer",
      "clip": {
-      "set": "police",
+      "set": "plaza",
       "time": "day",
       "cast": {
-       "prodavets": "R",
-       "lucia": "C",
-       "mateo": "L"
+       "dima": "C",
+       "lucia": "L",
+       "mateo": "R"
       },
       "props": [],
       "say": [
        {
-        "who": "prodavets",
-        "t": "¿Usted conoce a este chico?",
-        "en": "Do you know this young man?",
+        "who": "dima",
+        "t": "Lucía, Mateo. ¿Os conocéis?",
+        "en": "Lucía, Mateo. Do you know each other?",
         "do": [
-         "hold prodavets notebook",
-         "mood prodavets neutral",
-         "look prodavets mateo",
-         "mood mateo sad",
+         "mood dima happy",
+         "gest dima raise",
+         "mood lucia neutral",
+         "mood mateo neutral",
+         "look lucia mateo",
          "look mateo lucia"
         ]
        },
        {
         "who": "lucia",
-        "t": "No lo conozco de nada.",
-        "en": "I don't know him at all.",
+        "t": "Más de lo que quiero.",
+        "en": "Better than I want to.",
         "do": [
-         "mood lucia neutral",
-         "look lucia up",
+         "mood lucia angry",
+         "look lucia mateo",
          "cam lucia mid"
         ],
         "after": [
          "cam wide",
-         "mood mateo surprised"
+         "mood mateo smug",
+         "mood dima confused"
         ]
        }
       ]
@@ -1077,8 +1079,8 @@
        },
        {
         "who": "lucia",
-        "t": "Es mi cara. No tengo otra.",
-        "en": "It's my face. I don't have another one.",
+        "t": "Es la que tengo.",
+        "en": "It's the only one I've got.",
         "do": [
          "mood lucia angry",
          "cam lucia close"
@@ -1261,8 +1263,8 @@
      },
      {
       "who": "carmen",
-      "t": "Muy bien. Hasta luego.",
-      "en": "Fine. Bye now.",
+      "t": "Me lo llevo. Hasta luego.",
+      "en": "I'll take it. Bye now.",
       "do": [
        "mood carmen neutral",
        "gest carmen wave"
@@ -1419,8 +1421,8 @@
        "What does your father do?"
       ],
       [
-       "Mi padre trabaja en un banco.",
-       "My father works in a bank."
+       "Mi padre nunca está en casa.",
+       "My father is never at home."
       ],
       [
        "Mi padre siempre pierde las llaves.",
@@ -1452,15 +1454,25 @@
        },
        {
         "who": "mateo",
-        "t": "¿Es guapo?",
-        "en": "Is he handsome?",
+        "t": "¿Come mucho?",
+        "en": "Does he eat a lot?",
         "do": [
-         "mood mateo smug",
-         "hold mateo jamon"
+         "mood mateo happy",
+         "look mateo lucia"
+        ]
+       },
+       {
+        "who": "lucia",
+        "t": "Come solo.",
+        "en": "He eats alone.",
+        "do": [
+         "mood lucia neutral",
+         "cam lucia close"
         ],
         "after": [
-         "no lucia",
-         "mood lucia angry"
+         "cam wide",
+         "exit lucia right",
+         "mood mateo sad"
         ]
        }
       ]
@@ -1475,8 +1487,8 @@
        "My sister is married to a doctor."
       ],
       [
-       "¿Ese hombre es tu hermano?",
-       "Is that man your brother?"
+       "¿Es tu hermano o tu novio?",
+       "Is he your brother or your boyfriend?"
       ]
      ]
     },
@@ -1525,8 +1537,8 @@
        "I'm two years older than you."
       ],
       [
-       "Mi novio es mayor que yo.",
-       "My boyfriend is older than me."
+       "¿Quién es mayor, tú o ella?",
+       "Who's older, you or her?"
       ],
       [
        "Mi abuela es mayor, pero corre mucho.",
@@ -1586,8 +1598,8 @@
        "I have a doctor's appointment first thing."
       ],
       [
-       "¿Hay un médico en esta calle?",
-       "Is there a doctor on this street?"
+       "¿A qué hora viene el médico?",
+       "What time does the doctor come?"
       ],
       [
        "Mi madre quiere un hijo médico.",
@@ -1945,24 +1957,26 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¡Qué guapo! ¿Es tu hijo?",
-        "en": "How cute! Is he your son?",
+        "t": "¡Qué pequeño! ¿Es tu hijo?",
+        "en": "He's so little! Is he your son?",
         "do": [
          "mood lucia love",
-         "look lucia baby"
+         "look lucia baby",
+         "hold mateo espresso",
+         "mood mateo neutral"
         ]
        },
        {
         "who": "mateo",
-        "t": "No. ¿No es tuyo?",
-        "en": "No. Isn't he yours?",
+        "t": "No. Es un amigo.",
+        "en": "No. He's a friend.",
         "do": [
-         "mood mateo confused",
-         "look mateo baby"
+         "mood mateo neutral",
+         "look mateo lucia"
         ],
         "after": [
-         "mood lucia surprised",
-         "cam baby close"
+         "cam baby close",
+         "mood lucia confused"
         ]
        }
       ]
@@ -2689,8 +2703,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Qué hombre?",
-      "en": "What man?",
+      "t": "Un hombre en un barco. Hay muchos.",
+      "en": "A man on a boat. There are lots of them.",
       "do": [
        "cam carmen close",
        "mood carmen neutral",
@@ -3248,12 +3262,12 @@
        "Do you live near here?"
       ],
       [
-       "Mi coche está muy cerca.",
-       "My car is very near."
+       "El mar está muy cerca.",
+       "The sea is very close."
       ],
       [
-       "Estamos cerca, pero no llegamos.",
-       "We're close, but we never get there."
+       "¿Ya estamos cerca?",
+       "Are we nearly there?"
       ]
      ]
     },
@@ -3456,8 +3470,8 @@
        },
        {
         "who": "lucia",
-        "t": "Sí. Casi azul.",
-        "en": "Yes. Almost blue.",
+        "t": "Sí. Muy azul.",
+        "en": "Yeah. Very blue.",
         "do": [
          "mood lucia neutral",
          "look lucia mateo",

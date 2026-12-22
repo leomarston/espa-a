@@ -76,8 +76,8 @@
      },
      {
       "who": "lucia",
-      "t": "Lo pequeño, tres veces. Y esto no te pertenece. Es de Carmen.",
-      "en": "The small print, three times. And this place doesn't belong to you. It's Carmen's.",
+      "t": "Lo pequeño, tres veces. Y el bar no es tuyo. Es de Carmen.",
+      "en": "The small print, three times. And the bar isn't yours. It's Carmen's.",
       "do": [
        "cam lucia mid",
        "gest lucia rest"
@@ -85,8 +85,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Cómo que no? Si lo limpio yo solo.",
-      "en": "What do you mean, it doesn't? I clean it all by myself.",
+      "t": "¿Que no es mío? Si lo limpio yo.",
+      "en": "It isn't mine? But I'm the one who cleans it.",
       "do": [
        "cam wide",
        "hold paco none",
@@ -96,8 +96,8 @@
      },
      {
       "who": "lucia",
-      "t": "Pero si es maravilloso, Paco. No has vendido nada.",
-      "en": "But that's wonderful, Paco. You haven't sold a thing.",
+      "t": "Que eso es bueno, Paco. No has vendido nada.",
+      "en": "That's a good thing, Paco. You haven't sold anything.",
       "do": [
        "cam lucia mid",
        "mood lucia happy"
@@ -158,8 +158,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Y yo he pagado alguna vez?",
-      "en": "And have I ever paid?",
+      "t": "¿Y yo te he pagado alguna vez?",
+      "en": "And have I ever paid you?",
       "do": [
        "cam paco close",
        "mood paco scared"
@@ -178,8 +178,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Y eso no se dice?",
-      "en": "And you didn't think to mention it?",
+      "t": "Eso se dice, mujer.",
+      "en": "You could have said something.",
       "do": [
        "cam paco mid",
        "mood paco sad"
@@ -204,8 +204,8 @@
      },
      {
       "who": "paco",
-      "t": "¿Y no hacía falta el dinero?",
-      "en": "And you didn't need the money?",
+      "t": "¿No te hacía falta el dinero?",
+      "en": "Didn't you need the money?",
       "do": [
        "cam paco close",
        "look paco carmen",
@@ -222,12 +222,12 @@
      },
      {
       "who": "carmen",
-      "t": "¿A mí? Qué va. ¿Tortilla?",
+      "t": "¿A mí? Para nada. ¿Tortilla?",
       "en": "Me? Not at all. Tortilla?",
       "do": [
        "cam wide",
        "unprop pl",
-       "prop pl2=tortilla@CR*0.6 on:mesa slide",
+       "prop pl2=tortilla@C*0.8 on:mesa slide",
        "look carmen paco",
        "mood carmen happy"
       ]
@@ -351,7 +351,7 @@
      },
      {
       "who": "prodavets",
-      "t": "El del autobús se lo sabe de memoria. Por eso hoy no llega.",
+      "t": "El del autobús se lo sabe de memoria. Por eso hoy no pasa.",
       "en": "The bus driver knows it by heart. That's why there's no bus today.",
       "do": [
        "cam prodavets close",
@@ -439,8 +439,8 @@
      },
      {
       "who": "mateo",
-      "t": "¿Qué cara tiene?",
-      "en": "What's her face like?",
+      "t": "¿Qué cara pone?",
+      "en": "What face is she making?",
       "do": [
        "cam wide",
        "look mateo prodavets"
@@ -449,7 +449,7 @@
      {
       "who": "prodavets",
       "t": "Ninguna.",
-      "en": "She hasn't got one.",
+      "en": "None.",
       "do": [
        "cam prodavets close",
        "look prodavets carmen",
@@ -524,8 +524,8 @@
      },
      {
       "who": "carmen",
-      "t": "Bueno. Podía ser un diez. ¿Qué haces tú en la foto?",
-      "en": "Well. It could have been a ten. What are you doing in the photo?",
+      "t": "Podía haber sido un diez. ¿Qué haces tú en la foto?",
+      "en": "It could have been a ten. What are you doing in the photo?",
       "do": [
        "hold mateo newspaper",
        "mood mateo happy",
@@ -538,8 +538,8 @@
      },
      {
       "who": "mateo",
-      "t": "Querían publicar la suya. Y no se la di.",
-      "en": "They wanted to print yours. And I didn't give it to them.",
+      "t": "Querían poner la suya. No se la di.",
+      "en": "They wanted to use yours. I didn't give it to them.",
       "do": [
        "cam mateo close",
        "look mateo carmen",
@@ -696,7 +696,7 @@
      },
      {
       "who": "mateo",
-      "t": "Pero si es el director. El director no paga.",
+      "t": "Pero si usted es el director. El director no paga.",
       "en": "But you're the director. The director doesn't pay.",
       "do": [
        "cam mateo close",
@@ -1126,8 +1126,8 @@
      },
      {
       "who": "dima",
-      "t": "No, jefe. No se vende. ¿El motivo? Ahí vive mi abuelo. Casi.",
-      "en": "No, boss. It's not for sale. The reason? My grandad lives there. Almost.",
+      "t": "No, jefe. No se vende. ¿Que por qué? Porque ahí vive mi abuelo. Casi.",
+      "en": "No, boss. It's not for sale. Why? Because my grandad lives there. Almost.",
       "do": [
        "cam dima mid",
        "look dima up",
@@ -1342,7 +1342,7 @@
      },
      {
       "who": "carmen",
-      "t": "¿El huevo soy yo?",
+      "t": "¿Yo soy el huevo?",
       "en": "I'm the egg?",
       "do": [
        "cam carmen close",
@@ -1374,8 +1374,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Qué hotel, Tomás? ¡Que es la luna!",
-      "en": "What hotel, Tomás? It's the moon!",
+      "t": "¿A un hotel? ¡Tomás, que es la luna!",
+      "en": "To a hotel? Tomás, it's the moon!",
       "do": [
        "cam carmen mid",
        "gest carmen raise"
@@ -1383,8 +1383,8 @@
      },
      {
       "who": "carmen",
-      "t": "¿Y por qué se va siempre ella?",
-      "en": "And why is she always the one who leaves?",
+      "t": "¿Por qué se va siempre ella?",
+      "en": "Why is she always the one who leaves?",
       "do": [
        "cam wide",
        "gest carmen hips",
@@ -1478,6 +1478,7 @@
      {
       "do": [
        "cam wide",
+       "hold ded none",
        "eat carmen",
        "look ines carmen",
        "look ded carmen"
@@ -1657,7 +1658,7 @@
      },
      {
       "who": "lucia",
-      "t": "Y no, no voy a ser médica. Ni este año ni el próximo.",
+      "t": "Y no, no voy a ser médica. Ni este año ni el que viene.",
       "en": "And no, I'm not going to be a doctor. Not this year, not next year.",
       "do": [
        "cam lucia close",
@@ -1687,8 +1688,8 @@
      },
      {
       "who": "lucia",
-      "t": "¿Cómo que venís? ¿Todos?",
-      "en": "What do you mean, you're coming? All of you?",
+      "t": "¿Que venís? ¿Todos?",
+      "en": "You're coming? All of you?",
       "do": [
        "cam wide",
        "jump lucia",
@@ -1752,8 +1753,8 @@
      },
      {
       "who": "ded",
-      "t": "¿Medio?",
-      "en": "Half?",
+      "t": "Toma. La mitad.",
+      "en": "Here. Half.",
       "do": [
        "cam wide",
        "look ded lucia",
@@ -1979,8 +1980,8 @@
      },
      {
       "who": "lucia",
-      "t": "Y la luna se cae. Dos veces.",
-      "en": "And the moon falls down. Twice.",
+      "t": "La luna se cae. Dos veces.",
+      "en": "The moon falls down. Twice.",
       "do": [
        "cam lucia close",
        "look lucia carmen"
@@ -2017,8 +2018,8 @@
      },
      {
       "who": "paco",
-      "t": "¡Basta ya! ¡Que molestáis!",
-      "en": "That's enough! You're disturbing people!",
+      "t": "¡Silencio! ¡Que hay gente durmiendo!",
+      "en": "Quiet! There are people sleeping!",
       "off": true,
       "do": [
        "cam wide",
@@ -2127,7 +2128,7 @@
      {
       "who": "lucia",
       "t": "¿Carmen? Café con leche. De la mía.",
-      "en": "Carmen? Coffee with milk. My milk.",
+      "en": "Carmen? White coffee. With my own milk.",
       "do": [
        "hold lucia coffee",
        "mood lucia happy",
@@ -2157,8 +2158,8 @@
      },
      {
       "who": "lucia",
-      "t": "Entonces entro sin llamar. Como usted.",
-      "en": "Then I'm coming in without knocking. Like you do.",
+      "t": "Ya no llamo más. Entro, como usted.",
+      "en": "I'm done knocking. I'm coming in, like you do.",
       "do": [
        "cam lucia close",
        "mood lucia smug",
@@ -2211,8 +2212,8 @@
      },
      {
       "who": "boris",
-      "t": "No ha dormido en ella.",
-      "en": "She hasn't slept in it.",
+      "t": "Ahí no ha dormido nadie.",
+      "en": "Nobody's slept in it.",
       "do": [
        "cam boris close",
        "look boris cama"
@@ -2233,8 +2234,8 @@
      },
      {
       "who": "lucia",
-      "t": "Debe de estar comprando el pan.",
-      "en": "She must be out buying bread.",
+      "t": "Estará comprando el pan.",
+      "en": "She'll be out buying bread.",
       "do": [
        "cam lucia mid",
        "look lucia ines",
@@ -2263,8 +2264,8 @@
      },
      {
       "who": "ines",
-      "t": "¿Carmen? ¿Devolvió algo?",
-      "en": "Carmen? Gave something back?",
+      "t": "¿Carmen? ¿Devolver algo?",
+      "en": "Carmen? Give something back?",
       "do": [
        "cam ines close",
        "mood ines surprised"

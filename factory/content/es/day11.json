@@ -375,13 +375,19 @@
      {
       "do": [
        "cam ines mid",
+       "look ines rojo",
        "swap rojo tomato",
-       "sfx pop",
+       "sfx pop"
+      ],
+      "wait": 0.8
+     },
+     {
+      "do": [
+       "unprop rojo",
        "hold ines tomato",
-       "look ines down",
        "eat ines"
       ],
-      "wait": 1.5
+      "wait": 1.3
      },
      {
       "who": "ines",
@@ -402,7 +408,8 @@
        "mood paco sad",
        "think paco tortilla,trophy",
        "jump lucia",
-       "mood lucia surprised"
+       "mood lucia surprised",
+       "gest lucia rest"
       ]
      },
      {
@@ -499,8 +506,8 @@
       "say": [
        {
         "who": "paco",
-        "t": "¿Qué haces con mi queso?",
-        "en": "What are you doing with my cheese?",
+        "t": "Hija, ese queso es mío.",
+        "en": "Sweetheart, that cheese is mine.",
         "do": [
          "hold ines cheese",
          "look ines microscope",
@@ -784,7 +791,7 @@
     "say": [
      {
       "who": "ines",
-      "t": "El caso es mío. Y tú eres el testigo.",
+      "t": "Este caso es mío. Y tú eres el testigo.",
       "en": "This case is mine. And you're the witness.",
       "do": [
        "hold ines notebook",
@@ -1318,8 +1325,8 @@
      },
      {
       "who": "prodavets",
-      "t": "En el hotel. Y los domingos, en el mar.",
-      "en": "At the hotel. And on Sundays, at the seaside.",
+      "t": "En el hotel. Y a las cinco abro el mercado.",
+      "en": "At the hotel. And at five I open up the market.",
       "do": [
        "hold prodavets key",
        "look prodavets up",
@@ -1562,7 +1569,7 @@
          "gest mateo wave"
         ],
         "after": [
-         "prop huellas=c_brown@CL*0.7 pop",
+         "prop huellas=footprints@CL*0.7 pop",
          "sfx splash",
          "look prodavets huellas"
         ]
@@ -1608,8 +1615,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¿Qué haces?",
-        "en": "What are you doing?",
+        "t": "¿Qué te pasa?",
+        "en": "What's the matter?",
         "do": [
          "hold mateo bottle",
          "shake mateo",
@@ -1846,8 +1853,10 @@
       "en": "Evidence isn't food.",
       "do": [
        "cam wide",
+       "move ines L",
+       "move mateo R",
        "hold ines pencil",
-       "prop papel=word:TORTILLA@L*0.7 pop",
+       "prop papel=word:TORTILLA@C*0.65 pop",
        "look ines papel"
       ]
      },
@@ -1946,8 +1955,8 @@
        },
        {
         "who": "lucia",
-        "t": "¡Primera yo! ¿Verdad, Ramón?",
-        "en": "I was first! Right, Ramón?",
+        "t": "¡No, yo! ¿Verdad, Ramón?",
+        "en": "No, me! Right, Ramón?",
         "do": [
          "mood lucia angry",
          "look lucia boris",
@@ -2119,8 +2128,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¿Qué haces ahí?",
-        "en": "What are you doing there?",
+        "t": "Mateo, son las cuatro.",
+        "en": "Mateo, it's four in the morning.",
         "do": [
          "hold mateo swordshield",
          "mood mateo angry",
@@ -2129,8 +2138,8 @@
        },
        {
         "who": "mateo",
-        "t": "Defender mi queso.",
-        "en": "Defending my cheese.",
+        "t": "Estoy defendiendo mi queso.",
+        "en": "I'm defending my cheese.",
         "do": [
          "gest mateo chest",
          "look mateo lucia",
@@ -2186,7 +2195,7 @@
        },
        {
         "who": "lucia",
-        "t": "Sí hay. La hago yo.",
+        "t": "Sí la hay. La hago yo.",
         "en": "There is. I'm in charge of it.",
         "do": [
          "mood lucia smug",
@@ -2440,8 +2449,8 @@
        },
        {
         "who": "ines",
-        "t": "Como la cárcel. Pero con mala comida.",
-        "en": "Like prison. But with bad food.",
+        "t": "Como la cárcel. Pero allí se come mejor.",
+        "en": "Like prison. But the food's better there.",
         "do": [
          "think ines prison",
          "look ines cam",
@@ -2725,7 +2734,7 @@
      },
      {
       "who": "mateo",
-      "t": "¿Y puedo tomar un baño?",
+      "t": "¿Y me puedo dar un baño?",
       "en": "And can I have a bath?",
       "do": [
        "cam mateo mid",
@@ -3440,8 +3449,8 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¿Qué haces en el suelo?",
-        "en": "What are you doing on the floor?",
+        "t": "¿Otra vez en el suelo?",
+        "en": "On the floor again?",
         "do": [
          "faint mateo",
          "mood lucia confused",
@@ -3859,8 +3868,8 @@
      },
      {
       "who": "ines",
-      "t": "¿La verdadera respuesta? Dos euros.",
-      "en": "The real answer? Two euros.",
+      "t": "Tengo dos respuestas. La verdadera, dos euros.",
+      "en": "I have two answers. The real one's two euros.",
       "do": [
        "cam ines close",
        "look ines lucia"
