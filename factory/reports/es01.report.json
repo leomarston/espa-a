@@ -1,0 +1,20 @@
+[
+ {
+  "at": "w05/more3",
+  "want": "Que sí.",
+  "heard": "Cassie.",
+  "err": 0.8
+ },
+ {
+  "at": "w08/1",
+  "want": "¿Yo?",
+  "heard": "Jo?",
+  "err": 0.5
+ },
+ {
+  "at": "w10/word",
+  "want": "muy.",
+  "heard": "Mui.",
+  "err": 0.33
+ }
+]
