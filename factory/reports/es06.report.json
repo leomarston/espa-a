@@ -2,13 +2,7 @@
  {
   "at": "w10/2",
   "want": "Hoy no.",
-  "heard": "Hoi no.",
-  "err": 0.2
- },
- {
-  "at": "w19/word",
-  "want": "hasta.",
-  "heard": "Asta.",
+  "heard": "Oy no.",
   "err": 0.2
  },
  {
@@ -24,39 +18,9 @@
   "err": 0.6
  },
  {
-  "at": "w28/more1",
-  "want": "El gato tiene veinte años.",
-  "heard": "El gato tiene 20 años.",
-  "err": 0.29
- },
- {
-  "at": "w28/more3",
-  "want": "Solo me quedan veinte euros.",
-  "heard": "Solo me quedan 20 euros.",
-  "err": 0.26
- },
- {
-  "at": "w29/1",
-  "want": "¿A París? Mil euros.",
-  "heard": "A París, 1000 euros.",
-  "err": 0.29
- },
- {
   "at": "w29/word",
   "want": "mil.",
-  "heard": "Mille.",
-  "err": 0.67
- },
- {
-  "at": "w29/more1",
-  "want": "Ella tiene dos mil libros.",
-  "heard": "Ella tiene 2.000 libros.",
-  "err": 0.29
- },
- {
-  "at": "e6/answer",
-  "want": "Veinte mil euros.",
-  "heard": "Veinte.000 euros.",
-  "err": 0.21
+  "heard": "Mill.",
+  "err": 0.33
  }
 ]

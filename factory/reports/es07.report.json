@@ -1,0 +1,20 @@
+[
+ {
+  "at": "w23/word",
+  "want": "el hijo.",
+  "heard": "Elijo.",
+  "err": 0.17
+ },
+ {
+  "at": "w29/word",
+  "want": "hacia.",
+  "heard": "Acia",
+  "err": 0.2
+ },
+ {
+  "at": "e8/6",
+  "want": "¿Ya?",
+  "heard": "Yeah?",
+  "err": 1.0
+ }
+]

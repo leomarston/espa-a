@@ -1,0 +1,32 @@
+[
+ {
+  "at": "w03/word",
+  "want": "encima.",
+  "heard": "Enzima.",
+  "err": 0.17
+ },
+ {
+  "at": "w15/2",
+  "want": "Quita, Ramón.",
+  "heard": "Kitä Ramon.",
+  "err": 0.2
+ },
+ {
+  "at": "e4/10",
+  "want": "¿Y?",
+  "heard": "E",
+  "err": 1.0
+ },
+ {
+  "at": "e5/answer",
+  "want": "Inés.",
+  "heard": "Inez.",
+  "err": 0.25
+ },
+ {
+  "at": "w29/2",
+  "want": "¿Así?",
+  "heard": "Ah see?",
+  "err": 1.0
+ }
+]

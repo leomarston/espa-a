@@ -1,0 +1,32 @@
+[
+ {
+  "at": "e3/11",
+  "want": "Uy.",
+  "heard": "Oi.",
+  "err": 1.0
+ },
+ {
+  "at": "w20/2",
+  "want": "Mm. Mmm mm.",
+  "heard": "Mim mi mim.",
+  "err": 0.43
+ },
+ {
+  "at": "e4/2",
+  "want": "Mm… Nada.",
+  "heard": "Mim, nada.",
+  "err": 0.17
+ },
+ {
+  "at": "e4/8",
+  "want": "Ya. Queso.",
+  "heard": "Yeah.",
+  "err": 0.71
+ },
+ {
+  "at": "w39/word",
+  "want": "tras.",
+  "heard": "Traz.",
+  "err": 0.25
+ }
+]

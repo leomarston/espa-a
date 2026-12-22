@@ -1,0 +1,26 @@
+[
+ {
+  "at": "e1/18",
+  "want": "Corten.",
+  "heard": "Korten.",
+  "err": 0.17
+ },
+ {
+  "at": "e2/13",
+  "want": "¿Y eso?",
+  "heard": "Yes so.",
+  "err": 0.25
+ },
+ {
+  "at": "e8/19",
+  "want": "Sí hay.",
+  "heard": "CI",
+  "err": 0.8
+ },
+ {
+  "at": "e8/20",
+  "want": "Miau.",
+  "heard": "Miaw.",
+  "err": 0.25
+ }
+]

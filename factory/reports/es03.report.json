@@ -8,31 +8,31 @@
  {
   "at": "w03/2",
   "want": "Hoy sí.",
-  "heard": "Oy see.",
-  "err": 0.6
+  "heard": "Oysi.",
+  "err": 0.2
+ },
+ {
+  "at": "w23/word",
+  "want": "creer.",
+  "heard": "Crear.",
+  "err": 0.2
  },
  {
   "at": "w26/word",
   "want": "se.",
-  "heard": "Say.",
-  "err": 1.0
+  "heard": "C",
+  "err": 0.5
  },
  {
   "at": "w30/word",
   "want": "o.",
-  "heard": "Oh.",
+  "heard": "Oh",
   "err": 1.0
- },
- {
-  "at": "w38/2",
-  "want": "Hoy no.",
-  "heard": "Oy no.",
-  "err": 0.2
  },
  {
   "at": "e8/1",
   "want": "Hay luz.",
-  "heard": "Ey Lose.",
-  "err": 0.83
+  "heard": "I lose.",
+  "err": 1.0
  }
 ]

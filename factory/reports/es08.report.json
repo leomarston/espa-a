@@ -1,0 +1,44 @@
+[
+ {
+  "at": "w09/word",
+  "want": "ni.",
+  "heard": "Me.",
+  "err": 1.0
+ },
+ {
+  "at": "e2/8",
+  "want": "¿Y sale?",
+  "heard": "Isale?",
+  "err": 0.2
+ },
+ {
+  "at": "w12/word",
+  "want": "ti.",
+  "heard": "D.",
+  "err": 1.0
+ },
+ {
+  "at": "w13/word",
+  "want": "mí.",
+  "heard": "Me.",
+  "err": 0.5
+ },
+ {
+  "at": "w17/2",
+  "want": "¿Así?",
+  "heard": "A see?",
+  "err": 0.67
+ },
+ {
+  "at": "w19/word",
+  "want": "ahí.",
+  "heard": "Aye.",
+  "err": 0.67
+ },
+ {
+  "at": "e5/5",
+  "want": "¿A mí?",
+  "heard": "A me?",
+  "err": 0.33
+ }
+]

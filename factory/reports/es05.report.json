@@ -1,20 +1,14 @@
 [
  {
-  "at": "e2/2",
-  "want": "A tres euros. ¿Cuánto te pongo?",
-  "heard": "A 3 euros, ¿cuánto te pongo?",
-  "err": 0.17
- },
- {
   "at": "w20/word",
   "want": "nos.",
-  "heard": "Noss.",
+  "heard": "Nose.",
   "err": 0.33
  },
  {
   "at": "e4/5",
   "want": "¿Hay cena? ¿Nos invitáis?",
-  "heard": "Aisena, nos invitáis.",
+  "heard": "Aisena nos invitáis.",
   "err": 0.17
  },
  {
@@ -26,20 +20,20 @@
  {
   "at": "w22/1",
   "want": "¿Así?",
-  "heard": "A see.",
+  "heard": "A see?",
   "err": 0.67
  },
  {
   "at": "w22/2",
   "want": "Mmm… no.",
-  "heard": "Mm, no.",
+  "heard": "Mm no.",
   "err": 0.2
  },
  {
   "at": "w22/3",
   "want": "¿Y así?",
-  "heard": "Y a se",
-  "err": 0.25
+  "heard": "Yes.",
+  "err": 0.5
  },
  {
   "at": "w22/word",
@@ -50,7 +44,13 @@
  {
   "at": "e6/4",
   "want": "Hoy sí.",
-  "heard": "Ois.",
+  "heard": "Ois C.",
   "err": 0.6
+ },
+ {
+  "at": "w35/word",
+  "want": "os.",
+  "heard": "Oz.",
+  "err": 0.5
  }
 ]

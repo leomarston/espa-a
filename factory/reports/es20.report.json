@@ -1,0 +1,20 @@
+[
+ {
+  "at": "w22/3",
+  "want": "¡Voy, voy!",
+  "heard": "Boy boy.",
+  "err": 0.33
+ },
+ {
+  "at": "e5/13",
+  "want": "Trae.",
+  "heard": "Try.",
+  "err": 0.5
+ },
+ {
+  "at": "e7/9",
+  "want": "Salud.",
+  "heard": "Salut.",
+  "err": 0.2
+ }
+]

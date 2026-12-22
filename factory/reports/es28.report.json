@@ -1,0 +1,14 @@
+[
+ {
+  "at": "e1/answer",
+  "want": "De Carmen.",
+  "heard": "The Carmen.",
+  "err": 0.25
+ },
+ {
+  "at": "e3/8",
+  "want": "Uno… Dos…",
+  "heard": "Uno o dos.",
+  "err": 0.17
+ }
+]

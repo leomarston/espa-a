@@ -6,6 +6,12 @@
   "err": 0.5
  },
  {
+  "at": "w14/3",
+  "want": "Uy.",
+  "heard": "Ui.",
+  "err": 0.5
+ },
+ {
   "at": "w17/word",
   "want": "a.",
   "heard": "Uh.",
@@ -14,7 +20,19 @@
  {
   "at": "w34/2",
   "want": "¿Más?",
-  "heard": "Must",
-  "err": 0.67
+  "heard": "Mass.",
+  "err": 0.33
+ },
+ {
+  "at": "w35/word",
+  "want": "lo.",
+  "heard": "Low",
+  "err": 0.5
+ },
+ {
+  "at": "w39/2",
+  "want": "Yo.",
+  "heard": "Jo",
+  "err": 0.5
  }
 ]

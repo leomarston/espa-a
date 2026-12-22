@@ -2,14 +2,32 @@
  {
   "at": "w02/2",
   "want": "Sí. Sí, sí, sí.",
-  "heard": "See, see, si.",
-  "err": 0.62
+  "heard": "See, see, see, see.",
+  "err": 1.0
  },
  {
-  "at": "w03/3",
-  "want": "Uf. Sí.",
-  "heard": "Uffsi.",
+  "at": "w02/more1",
+  "want": "Sí, Paco, sí.",
+  "heard": "See Paco sì.",
   "err": 0.25
+ },
+ {
+  "at": "w02/more2",
+  "want": "Uy, sí, sí.",
+  "heard": "Ui, see.",
+  "err": 0.67
+ },
+ {
+  "at": "w06/word",
+  "want": "ser.",
+  "heard": "Sir.",
+  "err": 0.33
+ },
+ {
+  "at": "w07/word",
+  "want": "quién.",
+  "heard": "Qien",
+  "err": 0.2
  },
  {
   "at": "w08/word",
@@ -20,8 +38,8 @@
  {
   "at": "e2/6",
   "want": "Uy.",
-  "heard": "Oi.",
-  "err": 1.0
+  "heard": "Ui.",
+  "err": 0.5
  },
  {
   "at": "w13/2",
@@ -32,8 +50,8 @@
  {
   "at": "w14/word",
   "want": "y.",
-  "heard": "Yeah.",
-  "err": 3.0
+  "heard": "E.",
+  "err": 1.0
  },
  {
   "at": "e3/4",
@@ -48,22 +66,22 @@
   "err": 0.5
  },
  {
+  "at": "e4/2",
+  "want": "¿Quién?",
+  "heard": "Kien.",
+  "err": 0.4
+ },
+ {
   "at": "w31/2",
   "want": "Hay, hay.",
-  "heard": "Aye aye.",
-  "err": 0.5
+  "heard": "Ay ay",
+  "err": 0.33
  },
  {
   "at": "w31/word",
   "want": "hay.",
-  "heard": "Aye.",
+  "heard": "I aye.",
   "err": 0.67
- },
- {
-  "at": "w32/1",
-  "want": "Inés. Cama.",
-  "heard": "Inez Kama.",
-  "err": 0.25
  },
  {
   "at": "w39/word",

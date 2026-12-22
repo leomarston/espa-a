@@ -1,0 +1,26 @@
+[
+ {
+  "at": "w03/word",
+  "want": "pasar.",
+  "heard": "Passar.",
+  "err": 0.2
+ },
+ {
+  "at": "w20/word",
+  "want": "tan.",
+  "heard": "Done.",
+  "err": 1.0
+ },
+ {
+  "at": "w38/2",
+  "want": "Sí, en casa.",
+  "heard": "See en casa.",
+  "err": 0.25
+ },
+ {
+  "at": "w38/word",
+  "want": "haber.",
+  "heard": "A ver.",
+  "err": 0.4
+ }
+]
