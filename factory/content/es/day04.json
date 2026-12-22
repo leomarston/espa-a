@@ -47,8 +47,8 @@
      },
      "more": [
       [
-       "Puedes entrar ahora.",
-       "You can come in now."
+       "Entra, está abierto.",
+       "Come in, it's open."
       ],
       [
        "No quiere entrar en el agua.",
@@ -63,12 +63,15 @@
     {
      "id": "salir",
      "clip": {
-      "set": "stairwell",
+      "set": "kitchen",
       "time": "day",
       "cast": {
        "lucia": "R",
        "boris": "CL"
       },
+      "props": [
+       "d=door@L*1.7"
+      ],
       "say": [
        {
         "who": "lucia",
@@ -76,12 +79,24 @@
         "en": "Are you going out or not?",
         "do": [
          "mood lucia angry",
-         "gest lucia hips"
+         "gest lucia hips",
+         "look lucia boris",
+         "look boris d"
         ]
        },
        {
         "do": [
-         "move boris L"
+         "exit boris left",
+         "sfx door",
+         "cam wide"
+        ],
+        "wait": 1.1
+       },
+       {
+        "do": [
+         "enter boris CL",
+         "sfx door",
+         "cam wide"
         ],
         "wait": 1.0
        },
@@ -90,8 +105,8 @@
         "t": "No lo sé.",
         "en": "I don't know.",
         "do": [
-         "move boris CL",
-         "mood boris thinking"
+         "mood boris thinking",
+         "look boris cam"
         ],
         "after": [
          "mood lucia sleepy"
@@ -101,8 +116,8 @@
      },
      "more": [
       [
-       "No puedo salir hoy.",
-       "I can't go out today."
+       "Hoy no salgo.",
+       "I'm not going out today."
       ],
       [
        "¿A qué hora sales del trabajo?",
@@ -136,9 +151,10 @@
        },
        {
         "who": "paco",
-        "t": "Ahora está Ramón.",
-        "en": "Ramón's in there right now.",
+        "t": "Está Ramón.",
+        "en": "Ramón's in there.",
         "do": [
+         "sfx meow",
          "mood paco sad",
          "gest paco shrug"
         ],
@@ -421,8 +437,8 @@
      },
      {
       "who": "lucia",
-      "t": "Señora Carmen, usted tiene otro baño.",
-      "en": "Carmen, you've got a bathroom of your own.",
+      "t": "Señora Carmen, ¿y su baño?",
+      "en": "Carmen, what about your own bathroom?",
       "do": [
        "sfx door",
        "mood lucia angry"
@@ -618,8 +634,8 @@
        "We have bread for a week."
       ],
       [
-       "Me gusta el pan con tortilla.",
-       "I like bread with tortilla."
+       "Yo como todo con pan.",
+       "I eat everything with bread."
       ],
       [
        "Este pan todavía está bueno.",
@@ -650,8 +666,8 @@
        },
        {
         "who": "ines",
-        "t": "¿Toda esta comida?",
-        "en": "All this food?",
+        "t": "¿Y toda esta comida?",
+        "en": "What's all this food?",
         "do": [
          "mood ines surprised",
          "prop c=cheese@C*0.6 on:p"
@@ -809,8 +825,8 @@
      },
      {
       "who": "mateo",
-      "t": "No, no. ¿No es tuyo?",
-      "en": "No, no. Isn't it yours?",
+      "t": "¿Mío? Eso es tuyo.",
+      "en": "Mine? That's yours.",
       "do": [
        "mood mateo scared",
        "no mateo"
@@ -864,8 +880,8 @@
      },
      {
       "who": "boris",
-      "t": "Y el pan también es mío.",
-      "en": "And the bread's mine too.",
+      "t": "Y el pan, también.",
+      "en": "And so is the bread.",
       "do": [
        "cam wide",
        "hold lucia none",
@@ -1143,11 +1159,11 @@
       "say": [
        {
         "who": "lucia",
-        "t": "Cada uno come su pan.",
-        "en": "We each eat our own bread.",
+        "t": "Cada uno su pan.",
+        "en": "We each have our own bread.",
         "do": [
-         "hold lucia sandwich",
-         "hold mateo sandwich",
+         "hold lucia bread",
+         "hold mateo bread",
          "mood lucia neutral",
          "look mateo lucia"
         ],
@@ -1163,7 +1179,7 @@
          "mood mateo smug",
          "look mateo lucia",
          "hold lucia none",
-         "hold mateo sandwich",
+         "hold mateo bread",
          "mood lucia surprised"
         ],
         "after": [
@@ -1472,8 +1488,8 @@
        "Can you take me to the office?"
       ],
       [
-       "¿Llevas más dinero?",
-       "Do you have any more money on you?"
+       "¿Llevas dinero?",
+       "Have you got any money on you?"
       ],
       [
        "Le llevo pan a mi vecina.",
@@ -1505,8 +1521,8 @@
        },
        {
         "who": "boris",
-        "t": "Es mi casa.",
-        "en": "It's my house.",
+        "t": "Yo. Es mi casa.",
+        "en": "Me. It's my house.",
         "do": [
          "enter boris R pop",
          "sfx pop",
@@ -1858,8 +1874,8 @@
        "He never drinks coffee."
       ],
       [
-       "¿Tomas algo después del trabajo?",
-       "Are you having a drink after work?"
+       "¿Tomamos algo después del trabajo?",
+       "Shall we get a drink after work?"
       ]
      ]
     },
@@ -1964,8 +1980,8 @@
        "Are you coming or not?"
       ],
       [
-       "Él viene. Ella está cansada.",
-       "He's coming. She's tired."
+       "Hoy no viene nadie.",
+       "Nobody's coming today."
       ],
       [
        "Los vecinos vienen esta noche.",
@@ -2014,8 +2030,8 @@
        "And then what?"
       ],
       [
-       "Después de comer me gusta dormir.",
-       "After lunch I like to sleep."
+       "Después de comer, a dormir.",
+       "After lunch, a nap."
       ],
       [
        "Después de usted, vecino.",
@@ -2029,7 +2045,7 @@
       "set": "street",
       "time": "day",
       "cast": {
-       "mateo": "CR",
+       "mateo": "CL",
        "lucia": "R"
       },
       "say": [
@@ -2053,8 +2069,8 @@
        },
        {
         "who": "mateo",
-        "t": "Es la primera vez hoy.",
-        "en": "It's the first time today.",
+        "t": "La primera de hoy.",
+        "en": "First time today.",
         "do": [
          "mood mateo smug"
         ],
@@ -2267,8 +2283,8 @@
        },
        {
         "who": "boris",
-        "t": "En todos los pisos.",
-        "en": "On every floor.",
+        "t": "En casa de todos.",
+        "en": "At everybody's place.",
         "do": [
          "mood boris smug",
          "think boris flats"
@@ -2563,8 +2579,8 @@
      },
      {
       "who": "prodavets",
-      "t": "Paco no duerme en todo el año.",
-      "en": "Paco doesn't sleep all year.",
+      "t": "Paco lleva un año sin dormir.",
+      "en": "Paco hasn't slept for a year.",
       "do": [
        "look prodavets mateo",
        "mood prodavets thinking",
@@ -2927,15 +2943,24 @@
         ]
        },
        {
-        "who": "ines",
-        "t": "¿Y ahora?",
-        "en": "And now?",
         "do": [
-         "look ines paco",
-         "mood ines neutral"
+         "hold ines tortilla",
+         "eat ines",
+         "mood paco sad",
+         "look paco ines"
+        ],
+        "wait": 1.4
+       },
+       {
+        "who": "ines",
+        "t": "Yo creo que sí.",
+        "en": "I think it is.",
+        "do": [
+         "mood ines smug",
+         "look ines cam"
         ],
         "after": [
-         "mood paco sleepy"
+         "mood paco surprised"
         ]
        }
       ]
@@ -2998,8 +3023,8 @@
      },
      {
       "who": "mateo",
-      "t": "La historia está en esta casa.",
-      "en": "The story is right here in this house.",
+      "t": "La historia está aquí, en esta casa.",
+      "en": "The story is right here, in this house.",
       "do": [
        "mood mateo smug",
        "look mateo down"
@@ -3070,8 +3095,8 @@
      },
      {
       "who": "lucia",
-      "t": "Mi pan. Solo hoy.",
-      "en": "Some of my bread. Just for today.",
+      "t": "Toma mi pan. Solo hoy.",
+      "en": "Have my bread. Just today.",
       "do": [
        "hold lucia bread",
        "mood lucia happy",
@@ -3180,7 +3205,7 @@
       "time": "day",
       "cast": {
        "mateo": "CL",
-       "carmen": "C"
+       "carmen": "CR"
       },
       "say": [
        {
@@ -3191,7 +3216,8 @@
          "mood mateo scared",
          "shake mateo",
          "fx stars mateo",
-         "look mateo down"
+         "look mateo down",
+         "think mateo foot"
         ]
        },
        {
@@ -3409,23 +3435,33 @@
     "say": [
      {
       "do": [
-       "enter lucia CL",
-       "enter mateo CR",
+       "enter lucia L",
        "sfx steps",
        "look lucia cam",
-       "look mateo cam",
        "mood lucia smug",
-       "mood mateo smug",
        "think lucia chocolate",
-       "think mateo bread"
+       "cam wide"
       ],
-      "wait": 2.2
+      "wait": 1.8
+     },
+     {
+      "do": [
+       "enter mateo R",
+       "sfx steps",
+       "look mateo cam",
+       "mood mateo smug",
+       "think mateo bread",
+       "cam wide"
+      ],
+      "wait": 1.8
      },
      {
       "who": "lucia",
       "t": "¡Ay! ¿Quién es?",
       "en": "Ow! Who's there?",
       "do": [
+       "move lucia CL",
+       "move mateo CR",
        "sfx boing",
        "shake lucia",
        "shake mateo",
@@ -3444,8 +3480,8 @@
      },
      {
       "who": "lucia",
-      "t": "Mateo, me tocas el pie.",
-      "en": "Mateo, you're touching my foot.",
+      "t": "Mateo, ¿por qué me tocas el pie?",
+      "en": "Mateo, why are you touching my foot?",
       "do": [
        "mood lucia angry",
        "look lucia mateo",
@@ -3454,8 +3490,8 @@
      },
      {
       "who": "mateo",
-      "t": "No soy yo. ¿Esta mano es tuya?",
-      "en": "That's not me. Is this your hand?",
+      "t": "Yo no toco nada. ¿Esta mano es tuya?",
+      "en": "I'm not touching anything. Is this your hand?",
       "do": [
        "mood mateo confused",
        "look mateo down",
@@ -3474,8 +3510,8 @@
      },
      {
       "who": "mateo",
-      "t": "Tengo miedo. Es una mano grande.",
-      "en": "I'm scared. It's a big hand.",
+      "t": "Tengo miedo. Es una mano muy grande.",
+      "en": "I'm scared. It's a very big hand.",
       "do": [
        "mood mateo scared",
        "shake mateo",

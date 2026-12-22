@@ -75,7 +75,7 @@
       "say": [
        {
         "who": "ines",
-        "t": "¿Esta es la cocina?",
+        "t": "¿Esto es la cocina?",
         "en": "This is the kitchen?",
         "do": [
          "cam wide",
@@ -85,8 +85,8 @@
        },
        {
         "who": "carmen",
-        "t": "La cocina, sí. ¿Por qué?",
-        "en": "The kitchen, yes. Why?",
+        "t": "Eso dicen. ¿Por qué?",
+        "en": "So they say. Why?",
         "do": [
          "mood carmen smug",
          "cam zap close"
@@ -203,7 +203,7 @@
        {
         "who": "mateo",
         "t": "Lo compro yo. ¿Me das dos euros?",
-        "en": "I'm buying it. Can you give me two euros?",
+        "en": "I'll buy it. Can you give me two euros?",
         "do": [
          "mood mateo smug",
          "gest mateo raise"
@@ -220,8 +220,8 @@
        "You're buying the bread today."
       ],
       [
-       "No tengo dinero para comprar ese libro.",
-       "I don't have the money to buy that book."
+       "Siempre compro yo la leche.",
+       "I'm always the one who buys the milk."
       ],
       [
        "Nunca salgo sin comprar algo.",
@@ -295,6 +295,7 @@
      "mateo": "R"
     },
     "props": [
+     "nevera=fridge@C*1.5",
      "table@C"
     ],
     "say": [
@@ -319,8 +320,9 @@
      },
      {
       "do": [
-       "sfx click",
-       "look lucia left",
+       "sfx door",
+       "look lucia nevera",
+       "look mateo nevera",
        "prop egg@C on:table slide",
        "sfx ding",
        "cam egg close"
@@ -395,7 +397,7 @@
       "t": "Grande, por favor.",
       "en": "A big one, please.",
       "do": [
-       "cam mateo close",
+       "cam wide",
        "mood mateo love"
       ]
      },
@@ -412,8 +414,8 @@
      },
      {
       "who": "lucia",
-      "t": "Es la lista de la cocina. ¿Y el huevo?",
-      "en": "This is the kitchen list. Where's the egg?",
+      "t": "Esta lista es para la cocina. ¿Y el huevo?",
+      "en": "This list is for the kitchen. And where's the egg?",
       "do": [
        "mood lucia angry",
        "look lucia table"
@@ -424,7 +426,7 @@
       "t": "¿Qué huevo?",
       "en": "What egg?",
       "do": [
-       "cam mateo close",
+       "cam wide",
        "mood mateo smug",
        "look mateo cam"
       ],
@@ -477,8 +479,8 @@
        },
        {
         "who": "prodavets",
-        "t": "Esto es el mercado.",
-        "en": "This is the market.",
+        "t": "Oye, que esto es el mercado.",
+        "en": "Hey, this is the market.",
         "do": [
          "gest prodavets hips",
          "mood prodavets confused"
@@ -740,7 +742,7 @@
     "say": [
      {
       "who": "lucia",
-      "t": "¿Cuánto es el queso?",
+      "t": "¿A cuánto está el queso?",
       "en": "How much is the cheese?",
       "do": [
        "mood mateo smug",
@@ -750,7 +752,7 @@
      },
      {
       "who": "prodavets",
-      "t": "Tres euros. ¿Cuánto te pongo?",
+      "t": "A tres euros. ¿Cuánto te pongo?",
       "en": "Three euros. How much would you like?",
       "do": [
        "mood prodavets happy"
@@ -776,8 +778,8 @@
      },
      {
       "who": "lucia",
-      "t": "Es un mercado, Mateo. No es tu casa.",
-      "en": "It's a market, Mateo. It's not your house.",
+      "t": "Esto es un mercado, Mateo. No es tu casa.",
+      "en": "This is a market, Mateo. It's not your house.",
       "do": [
        "mood lucia angry",
        "gest lucia hips",
@@ -815,16 +817,16 @@
      },
      {
       "who": "mateo",
-      "t": "¿Y jamón?",
-      "en": "How about ham?",
+      "t": "¿Y el jamón?",
+      "en": "And the ham?",
       "do": [
        "cam mateo mid"
       ]
      },
      {
       "who": "lucia",
-      "t": "No. Jamón, no.",
-      "en": "No. No ham.",
+      "t": "No. El jamón, no.",
+      "en": "No. Not the ham.",
       "do": [
        "cam wide",
        "no lucia",
@@ -1038,8 +1040,8 @@
        "Shall I carry your bag?"
       ],
       [
-       "¿Dónde puedo poner mi bolsa?",
-       "Where can I put my bag?"
+       "¿Dónde pongo la bolsa?",
+       "Where do I put the bag?"
       ]
      ]
     },
@@ -1217,7 +1219,7 @@
       "t": "Es muy caro.",
       "en": "It's very expensive.",
       "do": [
-       "cam lucia mid"
+       "cam lucia close"
       ]
      },
      {
@@ -1254,8 +1256,8 @@
      },
      {
       "who": "mateo",
-      "t": "Shh. Duerme.",
-      "en": "Shh. It's sleeping.",
+      "t": "Shh, que duerme.",
+      "en": "Shh, he's asleep.",
       "do": [
        "cam mateo close",
        "look mateo down"
@@ -1281,8 +1283,8 @@
      },
      {
       "who": "lucia",
-      "t": "Quiere el jamón.",
-      "en": "He wants the ham.",
+      "t": "A ti no. Al jamón.",
+      "en": "Not you. The ham.",
       "do": [
        "cam lucia close",
        "mood lucia neutral"
@@ -1979,7 +1981,7 @@
        {
         "who": "mateo",
         "t": "¿Y esto es cortar bien?",
-        "en": "And this is good cutting?",
+        "en": "You call this good cutting?",
         "do": [
          "cam mini mid",
          "mood mateo confused"
@@ -2091,8 +2093,8 @@
      },
      {
       "who": "mateo",
-      "t": "Solo corto pan.",
-      "en": "I'm only cutting bread.",
+      "t": "Yo corto así.",
+      "en": "This is how I cut.",
       "do": [
        "cam mateo mid",
        "mood mateo confused"
@@ -2237,8 +2239,8 @@
       "say": [
        {
         "who": "paco",
-        "t": "Estás sentado en mi silla.",
-        "en": "You're sitting in my chair.",
+        "t": "Manolo, en esa silla me siento yo.",
+        "en": "Manolo, I sit in that chair.",
         "do": [
          "mood paco sad",
          "gest paco point",
@@ -2820,7 +2822,7 @@
       "say": [
        {
         "who": "boris",
-        "t": "¿Vosotros todavía estáis aquí?",
+        "t": "¿Todavía estáis aquí vosotros?",
         "en": "You two are still here?",
         "do": [
          "mood boris angry",
@@ -3125,8 +3127,8 @@
      },
      {
       "who": "lucia",
-      "t": "Dame mi pan.",
-      "en": "Give me my bread.",
+      "t": "Y dame mi pan.",
+      "en": "And give me my bread.",
       "do": [
        "cam lucia close",
        "mood lucia neutral"
@@ -3234,11 +3236,11 @@
       "say": [
        {
         "who": "lucia",
-        "t": "¡Qué bonito! ¿Es el gato?",
-        "en": "How pretty! Is it the cat?",
+        "t": "¡Qué bonito! ¿Soy yo?",
+        "en": "How pretty! Is it me?",
         "do": [
          "hold ines paper",
-         "think lucia cat",
+         "gest lucia chest",
          "mood lucia love",
          "mood ines happy",
          "look lucia ines"
@@ -3246,11 +3248,12 @@
        },
        {
         "who": "ines",
-        "t": "Eres tú.",
-        "en": "It's you.",
+        "t": "Es el gato.",
+        "en": "It's the cat.",
         "do": [
          "cam ines close",
-         "mood ines neutral"
+         "mood ines neutral",
+         "think ines cat"
         ],
         "after": [
          "cam lucia close",
@@ -3333,8 +3336,8 @@
        "She sounds like a boss."
       ],
       [
-       "Todavía puedo oír tu voz.",
-       "I can still hear your voice."
+       "¡Qué voz más bonita!",
+       "What a lovely voice!"
       ],
       [
        "No me gusta mi voz.",

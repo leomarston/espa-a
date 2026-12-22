@@ -295,7 +295,7 @@
      {
       "who": "ines",
       "t": "Llega un coche. De los caros.",
-      "en": "There's a car coming. One of the expensive ones.",
+      "en": "A car's pulling up. An expensive one.",
       "do": [
        "hold ines notebook",
        "look ines down",
@@ -305,7 +305,7 @@
      {
       "who": "lucia",
       "t": "Inés, eso no se hace.",
-      "en": "Inés, you don't do that.",
+      "en": "Inés, that's rude.",
       "do": [
        "hold lucia coffee",
        "mood lucia angry",
@@ -406,7 +406,7 @@
        "sfx whoosh",
        "mood lucia scared",
        "gest lucia raise",
-       "cam lucia mid"
+       "cam lucia close"
       ],
       "wait": 0.7
      },
@@ -572,8 +572,8 @@
        "Nobody lives in that building."
       ],
       [
-       "¿Qué es ese edificio grande y nuevo?",
-       "What's that big new building?"
+       "¿Qué hay en ese edificio?",
+       "What's in that building?"
       ]
      ]
     },
@@ -625,8 +625,8 @@
      },
      "more": [
       [
-       "Yo trabajo en esta empresa.",
-       "I work at this company."
+       "¿En qué empresa trabajas?",
+       "What company do you work for?"
       ],
       [
        "Esa empresa tiene muy buen nombre.",
@@ -849,7 +849,7 @@
      },
      {
       "who": "prodavets",
-      "t": "¿Viene de una empresa o es que está mal?",
+      "t": "¿Es de una empresa o está mal?",
       "en": "Is he from a company, or is he not well?",
       "do": [
        "move mateo CR",
@@ -962,8 +962,8 @@
        "I'm not selling you my car."
       ],
       [
-       "Vender coches es mi trabajo.",
-       "Selling cars is my job."
+       "¿Me lo vendes?",
+       "Will you sell it to me?"
       ],
       [
        "Voy a vender mi casa.",
@@ -1238,8 +1238,8 @@
      },
      {
       "who": "paco",
-      "t": "Yo vivo muy bien. ¿Tortilla?",
-      "en": "I live very well. Tortilla?",
+      "t": "Ah. Genial, genial. ¿Tortilla?",
+      "en": "Oh. Great, great. Tortilla?",
       "do": [
        "prop t1=tortilla@CL*0.8 on:table",
        "mood paco scared",
@@ -1387,8 +1387,8 @@
        "Is there room in this hotel?"
       ],
       [
-       "¿Cuántos hoteles hay en París?",
-       "How many hotels are there in Paris?"
+       "En este hotel no hay agua.",
+       "There's no water in this hotel."
       ],
       [
        "Te vas a quedar en mi hotel.",
@@ -3301,8 +3301,8 @@
        },
        {
         "who": "ines",
-        "t": "¿Qué dinero?",
-        "en": "What money?",
+        "t": "Hasta hoy, sí.",
+        "en": "Until today, yes.",
         "do": [
          "swap bx boxclosed",
          "hold ines none",
