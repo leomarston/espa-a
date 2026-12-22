@@ -1,0 +1,2015 @@
+[
+ {
+  "id": "causa",
+  "day": 24,
+  "block": 7,
+  "clip": {
+   "set": "station",
+   "time": "evening",
+   "cast": {
+    "mateo": "L",
+    "prodavets": "R"
+   },
+   "props": [
+    "suitcase@CL*0.7"
+   ],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "El tren no sale a causa de un problema personal.",
+     "en": "The train is not leaving because of a personal problem.",
+     "do": [
+      "hold prodavets folder",
+      "look prodavets cam",
+      "mood prodavets neutral",
+      "mood mateo surprised",
+      "look mateo prodavets"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "¿De quién?",
+     "en": "Whose?",
+     "do": [
+      "cam mateo mid",
+      "look mateo prodavets",
+      "mood mateo confused"
+     ]
+    },
+    {
+     "who": "prodavets",
+     "t": "Mío.",
+     "en": "Mine.",
+     "do": [
+      "cam prodavets close",
+      "look prodavets mateo",
+      "mood prodavets sad"
+     ],
+     "after": [
+      "cam wide",
+      "hold prodavets sandwich",
+      "eat prodavets",
+      "look mateo cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "mente",
+  "day": 24,
+  "block": 8,
+  "clip": {
+   "set": "cafe",
+   "time": "day",
+   "cast": {
+    "dima": "L",
+    "carmen": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "dima",
+     "t": "Hay que tener la mente abierta, amiga.",
+     "en": "You have to keep an open mind, my friend.",
+     "do": [
+      "hold dima grass",
+      "mood dima happy",
+      "look dima carmen",
+      "look carmen dima",
+      "mood carmen confused"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "La mente, sí. La boca, no.",
+     "en": "My mind, yes. My mouth, no.",
+     "do": [
+      "cam carmen mid",
+      "look carmen dima",
+      "mood carmen neutral"
+     ],
+     "after": [
+      "gest carmen cover",
+      "look carmen cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "comunidad",
+  "day": 25,
+  "block": 1,
+  "clip": {
+   "set": "patio",
+   "time": "day",
+   "cast": {
+    "ded": "L",
+    "boris": "C",
+    "paco": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "ded",
+     "t": "¿Y este gato de quién es?",
+     "en": "And whose cat is this?",
+     "do": [
+      "look ded boris",
+      "mood ded thinking",
+      "look boris cam",
+      "mood boris sleepy",
+      "look paco ded"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "De la comunidad.",
+     "en": "The community's.",
+     "do": [
+      "cam paco mid",
+      "look paco ded",
+      "mood paco happy"
+     ]
+    },
+    {
+     "who": "boris",
+     "t": "La comunidad es mía.",
+     "en": "The community is mine.",
+     "do": [
+      "cam boris close",
+      "look boris cam",
+      "mood boris smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "apoyar",
+  "day": 25,
+  "block": 1,
+  "clip": {
+   "set": "market",
+   "time": "morning",
+   "cast": {
+    "paco": "L",
+    "carmen": "CL",
+    "prodavets": "R"
+   },
+   "props": [
+    "t=table@CR*0.85",
+    "h=egg@CR*1.1 on:t"
+   ],
+   "say": [
+    {
+     "who": "carmen",
+     "t": "Tú apóyame, Paco.",
+     "en": "Just support me, Paco.",
+     "do": [
+      "look carmen paco",
+      "gest carmen cover",
+      "mood carmen smug",
+      "look paco carmen",
+      "mood paco scared",
+      "look prodavets h"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Este huevo es muy pequeño.",
+     "en": "This egg is very small.",
+     "do": [
+      "cam wide",
+      "look carmen prodavets",
+      "gest carmen point",
+      "mood carmen neutral",
+      "look prodavets carmen",
+      "mood prodavets surprised"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "Muy pequeño. ¿Tortilla?",
+     "en": "Very small. Tortilla?",
+     "do": [
+      "cam paco mid",
+      "hold paco tortilla",
+      "look paco up",
+      "mood paco scared",
+      "fx sweat paco"
+     ],
+     "after": [
+      "cam wide",
+      "look carmen paco",
+      "mood carmen angry",
+      "look prodavets paco",
+      "mood prodavets smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "orden",
+  "day": 25,
+  "block": 2,
+  "clip": {
+   "set": "patio",
+   "time": "day",
+   "cast": {
+    "mateo": "L",
+    "paco": "R"
+   },
+   "props": [
+    "v=barrier@C"
+   ],
+   "say": [
+    {
+     "who": "paco",
+     "t": "No se puede pasar. Son órdenes de arriba.",
+     "en": "Nobody gets past. Orders from above.",
+     "do": [
+      "gest paco raise",
+      "look paco mateo",
+      "mood paco sad",
+      "look mateo paco",
+      "mood mateo confused"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "¿De quién?",
+     "en": "Whose orders?",
+     "do": [
+      "cam mateo mid",
+      "look mateo paco",
+      "gest mateo shrug"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "Del tercero derecha.",
+     "en": "Third floor, on the right.",
+     "do": [
+      "cam wide",
+      "gest paco rest",
+      "look paco up",
+      "mood paco scared"
+     ],
+     "after": [
+      "look mateo up",
+      "mood mateo scared"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "pareja",
+  "day": 25,
+  "block": 2,
+  "clip": {
+   "set": "classroom",
+   "time": "evening",
+   "cast": {
+    "prodavets": "L",
+    "dima": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "Cada uno con su pareja, por favor.",
+     "en": "Everyone with their partner, please.",
+     "do": [
+      "gest prodavets clap",
+      "look prodavets cam",
+      "mood prodavets neutral",
+      "look dima prodavets",
+      "mood dima thinking"
+     ],
+     "after": [
+      "exit dima right"
+     ]
+    },
+    {
+     "who": "dima",
+     "t": "¡Ya estamos, amiga!",
+     "en": "We're ready, my friend!",
+     "do": [
+      "enter dima R hop",
+      "hold dima plant",
+      "mood dima love",
+      "look dima prodavets",
+      "look prodavets dima",
+      "mood prodavets surprised",
+      "cam wide"
+     ],
+     "after": [
+      "sfx music",
+      "dance dima",
+      "fx notes dima",
+      "look prodavets cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "publicar",
+  "day": 25,
+  "block": 3,
+  "clip": {
+   "set": "kitchen",
+   "time": "night",
+   "cast": {
+    "ines": "L",
+    "carmen": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "do": [
+      "hold carmen cake",
+      "look carmen down",
+      "mood carmen love",
+      "hold ines camera",
+      "look ines carmen",
+      "fx sparkle carmen",
+      "sfx click",
+      "jump carmen",
+      "cam wide"
+     ],
+     "wait": 0.8
+    },
+    {
+     "who": "ines",
+     "t": "Un euro, o la publico.",
+     "en": "One euro, or I publish it.",
+     "do": [
+      "hold ines photo",
+      "look ines carmen",
+      "mood ines neutral",
+      "look carmen ines",
+      "mood carmen surprised"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "¿Con esa cara? Haz otra.",
+     "en": "With that face? Take another one.",
+     "do": [
+      "cam carmen mid",
+      "look carmen ines",
+      "mood carmen angry"
+     ],
+     "after": [
+      "cam wide",
+      "look carmen cam",
+      "mood carmen smug",
+      "gest carmen chest",
+      "hold ines camera",
+      "mood ines confused"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "cultura",
+  "day": 25,
+  "block": 3,
+  "clip": {
+   "set": "train_inside",
+   "time": "day",
+   "cast": {
+    "ines": "L",
+    "paco": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "ines",
+     "t": "Cultura general. ¿Cuántos planetas hay?",
+     "en": "General knowledge. How many planets are there?",
+     "do": [
+      "hold ines book",
+      "look ines down",
+      "mood ines neutral",
+      "look paco ines",
+      "mood paco thinking",
+      "think ines planet,planet,planet"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¿Contando este?",
+     "en": "Counting this one?",
+     "do": [
+      "cam paco mid",
+      "look paco down",
+      "mood paco confused"
+     ],
+     "after": [
+      "look paco ines",
+      "cam wide",
+      "look ines cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "unidad",
+  "day": 25,
+  "block": 4,
+  "clip": {
+   "set": "street",
+   "time": "day",
+   "cast": {
+    "lucia": "L",
+    "ines": "C",
+    "mateo": "R"
+   },
+   "props": [
+    "so=sofa@C*1.05"
+   ],
+   "say": [
+    {
+     "do": [
+      "mood lucia angry",
+      "mood mateo angry",
+      "shake lucia",
+      "shake mateo",
+      "fx sweat lucia",
+      "fx sweat mateo",
+      "hold ines notebook",
+      "look ines down",
+      "look lucia mateo",
+      "look mateo lucia",
+      "sfx steps",
+      "cam wide"
+     ],
+     "wait": 1.0
+    },
+    {
+     "who": "ines",
+     "t": "Os falta unidad.",
+     "en": "You two lack unity.",
+     "do": [
+      "cam ines mid",
+      "look ines cam",
+      "mood ines neutral"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "A mí no. A él.",
+     "en": "Not me. Him.",
+     "do": [
+      "cam wide",
+      "gest lucia hips",
+      "look lucia ines",
+      "mood lucia smug",
+      "look mateo lucia",
+      "mood mateo surprised",
+      "look ines mateo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "frente",
+  "day": 25,
+  "block": 5,
+  "clip": {
+   "set": "livingroom",
+   "time": "morning",
+   "cast": {
+    "mateo": "L",
+    "carmen": "R"
+   },
+   "props": [
+    "pu=door@C*1.75"
+   ],
+   "say": [
+    {
+     "do": [
+      "move mateo CL",
+      "look mateo left",
+      "mood mateo sleepy",
+      "look carmen mateo",
+      "mood carmen neutral",
+      "sfx steps",
+      "cam wide"
+     ],
+     "wait": 0.8
+    },
+    {
+     "do": [
+      "jump mateo",
+      "sfx crash",
+      "fx stars mateo",
+      "mood mateo surprised",
+      "cam wide"
+     ],
+     "wait": 0.5
+    },
+    {
+     "who": "mateo",
+     "t": "¡Ay! ¡La frente!",
+     "en": "Ow! My forehead!",
+     "do": [
+      "gest mateo cover",
+      "mood mateo sad",
+      "look mateo up",
+      "cam mateo close",
+      "fx stars mateo"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Hijo, esa puerta lleva ahí cien años.",
+     "en": "Dear, that door has been there for a hundred years.",
+     "do": [
+      "cam wide",
+      "look carmen mateo",
+      "mood carmen neutral",
+      "look mateo carmen"
+     ],
+     "after": [
+      "gest mateo rest"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "respecto",
+  "day": 25,
+  "block": 6,
+  "clip": {
+   "set": "plaza",
+   "time": "day",
+   "cast": {
+    "ded": "L",
+    "paco": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "do": [
+      "gest paco raise",
+      "jump paco",
+      "mood paco happy",
+      "look paco up",
+      "hold ded clapper",
+      "look ded paco",
+      "mood ded thinking",
+      "sfx music",
+      "cam wide"
+     ],
+     "wait": 1.0
+    },
+    {
+     "who": "ded",
+     "t": "Con respecto a los brazos, Paco…",
+     "en": "With regard to the arms, Paco…",
+     "do": [
+      "look ded paco",
+      "look paco ded",
+      "cam ded mid"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¿Más?",
+     "en": "More?",
+     "do": [
+      "cam wide",
+      "gest paco wave",
+      "jump paco",
+      "mood paco happy"
+     ]
+    },
+    {
+     "who": "ded",
+     "t": "Menos.",
+     "en": "Less.",
+     "do": [
+      "cam ded close",
+      "look ded paco",
+      "mood ded neutral"
+     ],
+     "after": [
+      "cam wide",
+      "gest paco rest",
+      "mood paco sad",
+      "look paco down"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "intención",
+  "day": 25,
+  "block": 7,
+  "clip": {
+   "set": "bathroom",
+   "time": "day",
+   "cast": {
+    "mateo": "L",
+    "lucia": "R"
+   },
+   "props": [
+    "v=dress@C*0.35"
+   ],
+   "say": [
+    {
+     "who": "mateo",
+     "t": "La intención era buena.",
+     "en": "The intention was good.",
+     "do": [
+      "hold mateo soap",
+      "mood mateo scared",
+      "look mateo lucia",
+      "look lucia v",
+      "mood lucia surprised"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "El vestido también.",
+     "en": "So was the dress.",
+     "do": [
+      "cam lucia mid",
+      "look lucia mateo",
+      "mood lucia angry"
+     ],
+     "after": [
+      "cam v close"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "regresar",
+  "day": 25,
+  "block": 8,
+  "clip": {
+   "set": "livingroom",
+   "time": "night",
+   "cast": {
+    "paco": "C",
+    "prodavets": "OFFR"
+   },
+   "props": [
+    "tv@R*1.2"
+   ],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "No se vayan. Regresamos en cinco minutos.",
+     "en": "Don't go away. We'll be back in five minutes.",
+     "do": [
+      "look paco tv",
+      "mood paco surprised",
+      "cam wide",
+      "fx notes tv"
+     ],
+     "off": true
+    },
+    {
+     "who": "ines",
+     "t": "Abuelo, la cena.",
+     "en": "Grandpa, dinner.",
+     "do": [
+      "enter ines L walk",
+      "look ines paco",
+      "mood ines neutral",
+      "cam wide"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "No puedo. Ha dicho que no me vaya.",
+     "en": "I can't. She said not to go away.",
+     "do": [
+      "cam paco close",
+      "look paco tv",
+      "mood paco scared"
+     ],
+     "after": [
+      "cam wide",
+      "look ines cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sino",
+  "day": 26,
+  "block": 1,
+  "clip": {
+   "set": "market",
+   "time": "day",
+   "cast": {
+    "lucia": "L",
+    "prodavets": "R"
+   },
+   "props": [
+    "t=table@C*0.9",
+    "r=radio@C*0.7 on:t"
+   ],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "No es vieja, sino antigua.",
+     "en": "It isn't old, it's antique.",
+     "do": [
+      "look prodavets lucia",
+      "gest prodavets raise",
+      "mood prodavets smug",
+      "look lucia r",
+      "mood lucia thinking"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "¿Y cuál es la diferencia?",
+     "en": "And what's the difference?",
+     "do": [
+      "look lucia prodavets",
+      "mood lucia confused",
+      "cam lucia mid"
+     ]
+    },
+    {
+     "who": "prodavets",
+     "t": "Veinte euros.",
+     "en": "Twenty euros.",
+     "do": [
+      "cam prodavets close",
+      "gest prodavets rest",
+      "look prodavets lucia",
+      "mood prodavets neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "organizar",
+  "day": 26,
+  "block": 1,
+  "clip": {
+   "set": "beach",
+   "time": "evening",
+   "weather": "rain",
+   "cast": {
+    "dima": "L",
+    "carmen": "R"
+   },
+   "props": [
+    "t=table@C",
+    "k=bdaycake@C*0.8 on:t",
+    "balloon@LL*0.8"
+   ],
+   "say": [
+    {
+     "who": "dima",
+     "t": "¡Lo he organizado yo solo, amiga!",
+     "en": "I organised it all by myself, my friend!",
+     "do": [
+      "mood dima happy",
+      "gest dima raise",
+      "look dima carmen",
+      "hold carmen umbrella",
+      "mood carmen angry",
+      "look carmen k"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Ya se ve, hijo.",
+     "en": "I can see that, dear.",
+     "do": [
+      "cam carmen mid",
+      "look carmen up",
+      "look carmen dima",
+      "mood carmen neutral"
+     ],
+     "after": [
+      "cam wide",
+      "gest dima rest"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "salvar",
+  "day": 26,
+  "block": 1,
+  "clip": {
+   "set": "livingroom",
+   "time": "day",
+   "cast": {
+    "ines": "L",
+    "paco": "C"
+   },
+   "props": [
+    "s=sofa@L*0.8",
+    "c=chair@R",
+    "j=jamon@R*0.8 on:c"
+   ],
+   "say": [
+    {
+     "who": "ines",
+     "t": "Solo puedes salvar a uno: a mí o al jamón.",
+     "en": "You can only save one: me or the ham.",
+     "do": [
+      "gest ines raise",
+      "look ines paco",
+      "mood ines neutral",
+      "look paco ines",
+      "mood paco scared",
+      "sfx splash"
+     ],
+     "after": [
+      "gest ines rest",
+      "look paco j"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¿Entero o empezado?",
+     "en": "A whole one or one that's been started?",
+     "do": [
+      "cam paco mid",
+      "look paco ines",
+      "mood paco thinking"
+     ],
+     "after": [
+      "cam wide",
+      "look ines cam",
+      "mood ines angry"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "base",
+  "day": 26,
+  "block": 1,
+  "clip": {
+   "set": "stairwell",
+   "time": "day",
+   "cast": {
+    "lucia": "L",
+    "mateo": "R"
+   },
+   "props": [
+    "b1=boxclosed@C*0.9",
+    "b2=boxclosed@C*0.8 on:b1",
+    "b3=boxclosed@C*0.7 on:b2"
+   ],
+   "say": [
+    {
+     "who": "lucia",
+     "t": "¡Esa no, que es la base!",
+     "en": "Not that one, it's the base!",
+     "do": [
+      "move mateo CR",
+      "look mateo b1",
+      "mood mateo happy",
+      "mood lucia scared",
+      "gest lucia raise",
+      "look lucia mateo",
+      "cam wide"
+     ],
+     "after": [
+      "unprop b1",
+      "unprop b2",
+      "unprop b3",
+      "prop f1=boxclosed@CL*0.8 drop",
+      "prop f2=boxclosed@C*0.9 drop",
+      "prop f3=boxclosed@RR*0.7 drop",
+      "sfx crash",
+      "fall mateo",
+      "fx stars mateo"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "¿Cuál no?",
+     "en": "Which one not?",
+     "do": [
+      "cam wide",
+      "look mateo lucia",
+      "mood mateo confused",
+      "gest lucia cover",
+      "mood lucia sad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "simplemente",
+  "day": 26,
+  "block": 2,
+  "clip": {
+   "set": "kitchen",
+   "time": "night",
+   "cast": {
+    "lucia": "OFFL",
+    "carmen": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "do": [
+      "hold carmen tortilla",
+      "look carmen right",
+      "mood carmen happy",
+      "cam wide"
+     ],
+     "wait": 0.6
+    },
+    {
+     "who": "lucia",
+     "t": "¿Qué hace usted aquí?",
+     "en": "What are you doing here?",
+     "do": [
+      "enter lucia L walk",
+      "look lucia carmen",
+      "mood lucia surprised",
+      "cam wide",
+      "look carmen lucia",
+      "mood carmen surprised"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Yo simplemente pasaba por aquí.",
+     "en": "I was simply passing by.",
+     "do": [
+      "cam carmen mid",
+      "mood carmen neutral",
+      "look carmen up"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "¿Por mi cocina?",
+     "en": "Through my kitchen?",
+     "do": [
+      "cam lucia close",
+      "look lucia carmen",
+      "mood lucia angry"
+     ],
+     "after": [
+      "cam wide",
+      "eat carmen"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "asustar",
+  "day": 26,
+  "block": 2,
+  "clip": {
+   "set": "carinside",
+   "time": "day",
+   "cast": {
+    "paco": "L",
+    "prodavets": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "No te asustes, Paco.",
+     "en": "Don't be scared, Paco.",
+     "do": [
+      "look prodavets cam",
+      "mood prodavets neutral",
+      "mood paco happy",
+      "look paco cam"
+     ],
+     "after": [
+      "look paco prodavets",
+      "mood paco scared"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¿Por qué? ¿Qué pasa?",
+     "en": "Why? What's wrong?",
+     "do": [
+      "cam paco mid",
+      "jump paco",
+      "look paco prodavets",
+      "mood paco scared",
+      "fx sweat paco"
+     ]
+    },
+    {
+     "who": "prodavets",
+     "t": "Nada. Se lo digo a todos.",
+     "en": "Nothing. I say it to everyone.",
+     "do": [
+      "cam prodavets mid",
+      "look prodavets paco",
+      "mood prodavets smug"
+     ],
+     "after": [
+      "cam wide",
+      "sfx whoosh",
+      "shake paco",
+      "look prodavets cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "gusto",
+  "day": 26,
+  "block": 2,
+  "clip": {
+   "set": "bartapas",
+   "time": "day",
+   "cast": {
+    "paco": "L",
+    "carmen": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "paco",
+     "t": "Quiero el bar de este color. ¿Qué tal?",
+     "en": "I want the bar in this colour. What do you think?",
+     "do": [
+      "hold paco c_pink",
+      "look paco carmen",
+      "mood paco happy",
+      "look carmen paco",
+      "mood carmen scared"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Para gustos, los colores.",
+     "en": "There's no accounting for taste.",
+     "do": [
+      "cam carmen mid",
+      "look carmen up",
+      "mood carmen neutral"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¿Eso es que sí?",
+     "en": "Is that a yes?",
+     "do": [
+      "cam paco close",
+      "look paco carmen",
+      "mood paco thinking"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "agente",
+  "day": 26,
+  "block": 2,
+  "clip": {
+   "set": "street",
+   "time": "night",
+   "cast": {
+    "ines": "L",
+    "boris": "R"
+   },
+   "props": [
+    "w=restaurantf@C*1.2"
+   ],
+   "say": [
+    {
+     "who": "ines",
+     "t": "Agente Ramón, su informe.",
+     "en": "Agent Ramón, your report.",
+     "do": [
+      "hold ines notebook",
+      "look ines left",
+      "mood ines neutral",
+      "look boris cam",
+      "mood boris sad"
+     ],
+     "after": [
+      "look ines boris",
+      "hold ines pencil"
+     ]
+    },
+    {
+     "who": "boris",
+     "t": "Están comiendo sin mí.",
+     "en": "They're eating without me.",
+     "do": [
+      "cam boris close",
+      "look boris cam",
+      "mood boris sad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "relación",
+  "day": 26,
+  "block": 3,
+  "clip": {
+   "set": "doctor",
+   "time": "morning",
+   "cast": {
+    "mateo": "L",
+    "prodavets": "R"
+   },
+   "props": [
+    "t=table@C*0.8",
+    "m=moka@C*0.7 on:t"
+   ],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "¿Qué relación tiene usted con ella?",
+     "en": "What is your relationship to her?",
+     "do": [
+      "hold prodavets stethoscope",
+      "look prodavets m",
+      "mood prodavets neutral",
+      "mood mateo sad",
+      "look mateo m"
+     ],
+     "after": [
+      "look prodavets mateo"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "Nos vemos todas las mañanas.",
+     "en": "We see each other every morning.",
+     "do": [
+      "cam mateo mid",
+      "look mateo m",
+      "mood mateo sad",
+      "gest mateo chest"
+     ],
+     "after": [
+      "cam wide",
+      "cry mateo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "social",
+  "day": 26,
+  "block": 3,
+  "clip": {
+   "set": "stairwell",
+   "time": "morning",
+   "cast": {
+    "lucia": "L",
+    "boris": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "lucia",
+     "t": "¿Qué horas son estas, Ramón?",
+     "en": "What time do you call this, Ramón?",
+     "do": [
+      "enter boris R walk",
+      "hold lucia cup",
+      "mood lucia angry",
+      "look lucia boris",
+      "mood boris sleepy",
+      "look boris lucia",
+      "cam wide"
+     ]
+    },
+    {
+     "who": "boris",
+     "t": "Uno tiene su vida social.",
+     "en": "One has a social life.",
+     "do": [
+      "cam boris mid",
+      "look boris cam",
+      "mood boris smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "posibilidad",
+  "day": 26,
+  "block": 3,
+  "clip": {
+   "set": "beach",
+   "time": "day",
+   "cast": {
+    "ded": "L",
+    "prodavets": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "Para mañana hay dos posibilidades: sol o lluvia.",
+     "en": "There are two possibilities for tomorrow: sun or rain.",
+     "do": [
+      "hold prodavets newspaper",
+      "look prodavets down",
+      "mood prodavets neutral",
+      "look ded prodavets",
+      "think prodavets sun,raincloud"
+     ]
+    },
+    {
+     "who": "ded",
+     "t": "¿Cuál?",
+     "en": "Which?",
+     "do": [
+      "cam ded mid",
+      "look ded prodavets",
+      "mood ded thinking"
+     ]
+    },
+    {
+     "who": "prodavets",
+     "t": "Una de las dos.",
+     "en": "One of the two.",
+     "do": [
+      "cam prodavets close",
+      "look prodavets ded",
+      "mood prodavets smug"
+     ],
+     "after": [
+      "cam wide",
+      "look ded cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sociedad",
+  "day": 26,
+  "block": 3,
+  "clip": {
+   "set": "balcony",
+   "time": "night",
+   "cast": {
+    "mateo": "L",
+    "lucia": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "lucia",
+     "t": "Mateo, que vivimos en sociedad.",
+     "en": "Mateo, we live in a society.",
+     "do": [
+      "hold mateo guitar",
+      "mood mateo happy",
+      "look mateo up",
+      "fx notes mateo",
+      "mood lucia sleepy",
+      "look lucia mateo",
+      "cam wide"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "¿Y dónde está ahora?",
+     "en": "And where is it now?",
+     "do": [
+      "cam mateo mid",
+      "look mateo left",
+      "mood mateo confused"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "¡Durmiendo!",
+     "en": "Asleep!",
+     "do": [
+      "cam lucia close",
+      "jump lucia",
+      "look lucia mateo",
+      "mood lucia angry"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "pertenecer",
+  "day": 26,
+  "block": 4,
+  "clip": {
+   "set": "kitchen",
+   "time": "morning",
+   "cast": {
+    "mateo": "L",
+    "lucia": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "do": [
+      "hold mateo milk",
+      "mood mateo happy",
+      "drink mateo",
+      "cam mateo mid"
+     ],
+     "wait": 1.1
+    },
+    {
+     "who": "mateo",
+     "t": "«Esta leche pertenece a Lucía».",
+     "en": "'This milk belongs to Lucía.'",
+     "do": [
+      "look mateo down",
+      "mood mateo thinking",
+      "cam mateo close"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "¿Y eso lo lees ahora?",
+     "en": "And you only read it now?",
+     "do": [
+      "enter lucia R walk",
+      "look lucia mateo",
+      "mood lucia angry",
+      "gest lucia hips",
+      "cam wide",
+      "look mateo lucia",
+      "mood mateo scared"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "oficial",
+  "day": 26,
+  "block": 4,
+  "clip": {
+   "set": "livingroom",
+   "time": "day",
+   "cast": {
+    "lucia": "L",
+    "carmen": "OFFR"
+   },
+   "props": [
+    "t=table@R",
+    "v=cup@R*0.6 on:t"
+   ],
+   "say": [
+    {
+     "who": "carmen",
+     "t": "Hoy vengo en visita oficial.",
+     "en": "Today I'm here on an official visit.",
+     "do": [
+      "enter carmen CR walk",
+      "hold carmen flower",
+      "look carmen lucia",
+      "mood carmen neutral",
+      "look lucia carmen",
+      "mood lucia surprised",
+      "cam wide"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "¿Y qué cambia?",
+     "en": "And what's different?",
+     "do": [
+      "cam lucia mid",
+      "look lucia carmen",
+      "mood lucia confused"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Que me siento.",
+     "en": "I sit down.",
+     "do": [
+      "move carmen R",
+      "look carmen lucia",
+      "mood carmen smug",
+      "cam wide"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "lograr",
+  "day": 26,
+  "block": 4,
+  "clip": {
+   "set": "park",
+   "time": "day",
+   "cast": {
+    "ines": "L",
+    "paco": "R"
+   },
+   "props": [
+    "bench@R"
+   ],
+   "say": [
+    {
+     "who": "paco",
+     "t": "¡Lo he logrado! ¡He mandado un mensaje!",
+     "en": "I did it! I sent a message!",
+     "do": [
+      "hold paco phone",
+      "jump paco",
+      "mood paco happy",
+      "look paco ines",
+      "hold ines book",
+      "look ines paco",
+      "sfx ding"
+     ]
+    },
+    {
+     "who": "ines",
+     "t": "¿A quién?",
+     "en": "Who to?",
+     "do": [
+      "cam ines mid",
+      "look ines paco",
+      "mood ines neutral"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¿Se puede elegir?",
+     "en": "You can choose?",
+     "do": [
+      "cam paco close",
+      "look paco down",
+      "mood paco scared"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "especie",
+  "day": 26,
+  "block": 4,
+  "clip": {
+   "set": "forest",
+   "time": "day",
+   "cast": {
+    "mateo": "L",
+    "ines": "CL",
+    "dima": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "ines",
+     "t": "Shh. Es una especie muy rara.",
+     "en": "Shh. It's a very rare species.",
+     "do": [
+      "hold ines notebook",
+      "look ines dima",
+      "mood ines thinking",
+      "look mateo dima",
+      "mood mateo surprised",
+      "hold dima phone",
+      "gest dima raise",
+      "look dima up",
+      "mood dima happy",
+      "cam wide"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "Inés, que es Hugo.",
+     "en": "Inés, that's Hugo.",
+     "do": [
+      "cam mateo mid",
+      "look mateo ines",
+      "mood mateo neutral"
+     ],
+     "after": [
+      "cam dima mid",
+      "fx sparkle dima",
+      "sfx click"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "enfrentar",
+  "day": 26,
+  "block": 5,
+  "clip": {
+   "set": "bartapas",
+   "time": "evening",
+   "cast": {
+    "lucia": "L",
+    "paco": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "paco",
+     "t": "Hoy el Cádiz se enfrenta al Sevilla.",
+     "en": "Today Cádiz face Sevilla.",
+     "do": [
+      "hold paco scarf",
+      "think paco team",
+      "mood paco happy",
+      "look paco lucia",
+      "look lucia paco"
+     ]
+    },
+    {
+     "who": "lucia",
+     "t": "¿Y vamos a ganar?",
+     "en": "And are we going to win?",
+     "do": [
+      "cam lucia mid",
+      "look lucia paco",
+      "mood lucia thinking"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "No, hija. Pero cantamos mejor.",
+     "en": "No, love. But we sing better.",
+     "do": [
+      "cam paco mid",
+      "look paco lucia",
+      "mood paco smug"
+     ],
+     "after": [
+      "cam wide",
+      "gest paco raise",
+      "fx notes paco",
+      "sfx cheer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "peligro",
+  "day": 26,
+  "block": 5,
+  "clip": {
+   "set": "livingroom",
+   "time": "day",
+   "cast": {
+    "dima": "L",
+    "ines": "R"
+   },
+   "props": [
+    "p=door@C*1.5"
+   ],
+   "say": [
+    {
+     "who": "dima",
+     "t": "«Peligro. No entrar». ¿Qué hay dentro, amiga?",
+     "en": "'Danger. Keep out.' What's inside, my friend?",
+     "do": [
+      "hold ines danger",
+      "look dima ines",
+      "mood dima confused",
+      "look ines dima",
+      "mood ines neutral"
+     ],
+     "after": [
+      "look dima p"
+     ]
+    },
+    {
+     "who": "ines",
+     "t": "Ahora, nada. He salido.",
+     "en": "Nothing, right now. I came out.",
+     "do": [
+      "cam ines close",
+      "look ines dima",
+      "mood ines smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "real",
+  "day": 26,
+  "block": 5,
+  "clip": {
+   "set": "cinema",
+   "time": "night",
+   "cast": {
+    "lucia": "L",
+    "mateo": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "lucia",
+     "t": "¿Por qué la vida real no es así?",
+     "en": "Why isn't real life like this?",
+     "do": [
+      "look lucia up",
+      "mood lucia love",
+      "think lucia train,couple",
+      "look mateo up",
+      "mood mateo neutral"
+     ]
+    },
+    {
+     "who": "mateo",
+     "t": "Porque en la vida real pierdes el tren.",
+     "en": "Because in real life you miss the train.",
+     "do": [
+      "cam mateo mid",
+      "look mateo lucia",
+      "mood mateo neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "cabo",
+  "day": 26,
+  "block": 5,
+  "clip": {
+   "set": "kitchen",
+   "time": "day",
+   "cast": {
+    "paco": "L",
+    "boris": "R"
+   },
+   "props": [
+    "t=table@C",
+    "v=vase@C*0.7 on:t"
+   ],
+   "say": [
+    {
+     "do": [
+      "look boris v",
+      "mood boris thinking",
+      "mood paco happy",
+      "look paco left",
+      "cam wide"
+     ],
+     "wait": 0.9
+    },
+    {
+     "do": [
+      "unprop v",
+      "sfx crash",
+      "jump paco",
+      "mood paco scared",
+      "look paco boris",
+      "look boris cam",
+      "fx stars t",
+      "cam wide"
+     ],
+     "wait": 0.7
+    },
+    {
+     "who": "paco",
+     "t": "¡Manolo! ¡Que era de mi madre!",
+     "en": "Manolo! That was my mother's!",
+     "do": [
+      "mood paco sad",
+      "gest paco cover",
+      "look paco boris"
+     ]
+    },
+    {
+     "who": "boris",
+     "t": "Al fin y al cabo, soy un gato.",
+     "en": "When all's said and done, I'm a cat.",
+     "do": [
+      "cam boris mid",
+      "look boris cam",
+      "mood boris neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "proteger",
+  "day": 26,
+  "block": 6,
+  "clip": {
+   "set": "beach",
+   "time": "day",
+   "cast": {
+    "ded": "L",
+    "carmen": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "ded",
+     "t": "Toma. Te protege del sol.",
+     "en": "Here. It protects you from the sun.",
+     "do": [
+      "hold ded umbrella",
+      "look ded carmen",
+      "mood ded love",
+      "look carmen up",
+      "mood carmen neutral"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "¿Y al sol quién lo protege de mí?",
+     "en": "And who protects the sun from me?",
+     "do": [
+      "cam carmen mid",
+      "look carmen cam",
+      "mood carmen smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "paciente",
+  "day": 26,
+  "block": 6,
+  "clip": {
+   "set": "patio",
+   "time": "day",
+   "cast": {
+    "ines": "L",
+    "paco": "R"
+   },
+   "props": [
+    "n=scarf@C*0.8",
+    "h=egg@C*0.6 on:n"
+   ],
+   "say": [
+    {
+     "who": "ines",
+     "t": "Shh. Hay que ser paciente.",
+     "en": "Shh. You have to be patient.",
+     "do": [
+      "look ines h",
+      "mood ines neutral",
+      "think ines chick",
+      "look paco h",
+      "mood paco confused"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "Hija, ese huevo es de la tienda.",
+     "en": "Love, that egg is from the shop.",
+     "do": [
+      "cam paco mid",
+      "look paco ines",
+      "mood paco sad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "principal",
+  "day": 26,
+  "block": 6,
+  "clip": {
+   "set": "livingroom",
+   "time": "evening",
+   "cast": {
+    "mateo": "CL",
+    "carmen": "OFFR"
+   },
+   "props": [
+    "d=door@LL*1.6",
+    "w=window@RR*1.2"
+   ],
+   "say": [
+    {
+     "do": [
+      "enter carmen R pop",
+      "sfx boing",
+      "jump mateo",
+      "mood mateo scared",
+      "look mateo carmen",
+      "look carmen mateo",
+      "mood carmen neutral",
+      "cam wide"
+     ],
+     "wait": 0.7
+    },
+    {
+     "who": "mateo",
+     "t": "Carmen, la puerta principal es esa.",
+     "en": "Carmen, the main door is that one.",
+     "do": [
+      "look mateo carmen",
+      "mood mateo confused",
+      "gest mateo shrug"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Por esa entra cualquiera.",
+     "en": "Just anyone can come in through that one.",
+     "do": [
+      "cam carmen mid",
+      "look carmen cam",
+      "mood carmen smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "contacto",
+  "day": 26,
+  "block": 7,
+  "clip": {
+   "set": "street",
+   "time": "evening",
+   "cast": {
+    "dima": "L",
+    "ines": "CL",
+    "paco": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "dima",
+     "t": "¿De dónde has sacado eso, amiga?",
+     "en": "Where did you get that, my friend?",
+     "do": [
+      "hold ines tortilla",
+      "look ines dima",
+      "mood ines neutral",
+      "look dima ines",
+      "mood dima surprised",
+      "cam wide"
+     ]
+    },
+    {
+     "who": "ines",
+     "t": "Tengo un contacto dentro.",
+     "en": "I have a contact inside.",
+     "do": [
+      "cam ines close",
+      "look ines cam",
+      "mood ines smug"
+     ]
+    },
+    {
+     "who": "paco",
+     "t": "¡Inés, hija, que te dejas el pan!",
+     "en": "Inés, love, you forgot the bread!",
+     "do": [
+      "enter paco R walk",
+      "hold paco bread",
+      "mood paco happy",
+      "look paco ines",
+      "cam wide",
+      "look ines down",
+      "mood ines sad",
+      "look dima paco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "puro",
+  "day": 26,
+  "block": 7,
+  "clip": {
+   "set": "plaza",
+   "time": "day",
+   "cast": {
+    "ines": "L",
+    "boris": "C",
+    "mateo": "R"
+   },
+   "props": [
+    "t=table@C",
+    "d=dice@C*0.6 on:t"
+   ],
+   "say": [
+    {
+     "who": "mateo",
+     "t": "¿Otro seis? ¿Cómo lo haces?",
+     "en": "Another six? How do you do it?",
+     "do": [
+      "look mateo d",
+      "mood mateo surprised",
+      "look ines mateo",
+      "mood ines neutral",
+      "look boris d"
+     ]
+    },
+    {
+     "who": "ines",
+     "t": "Pura suerte.",
+     "en": "Pure luck.",
+     "do": [
+      "cam ines close",
+      "look ines cam",
+      "mood ines smug"
+     ]
+    },
+    {
+     "who": "boris",
+     "t": "Tiene un seis en cada lado.",
+     "en": "It has a six on every side.",
+     "do": [
+      "cam boris close",
+      "look boris cam",
+      "mood boris neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "investigación",
+  "day": 26,
+  "block": 7,
+  "clip": {
+   "set": "shop",
+   "time": "day",
+   "cast": {
+    "carmen": "L",
+    "prodavets": "R"
+   },
+   "props": [
+    "t=table@C",
+    "q=cookie@C*0.6 on:t"
+   ],
+   "say": [
+    {
+     "who": "prodavets",
+     "t": "Carmen, ya ha probado siete.",
+     "en": "Carmen, you've already tried seven.",
+     "do": [
+      "hold carmen cookie",
+      "eat carmen",
+      "look carmen down",
+      "mood carmen love",
+      "look prodavets carmen",
+      "mood prodavets angry"
+     ]
+    },
+    {
+     "who": "carmen",
+     "t": "Y la investigación continúa.",
+     "en": "And the investigation continues.",
+     "do": [
+      "cam carmen mid",
+      "hold carmen cookie",
+      "look carmen prodavets",
+      "mood carmen neutral"
+     ],
+     "after": [
+      "eat carmen"
+     ]
+    }
+   ]
+  }
+ }
+]
